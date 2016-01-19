@@ -1,0 +1,9 @@
+###19/1 2015
+*Vi presenterar oss för varandra
+*Andreas ringde kund, de skickar kravlista ikväll/imorgon
+*En webbapplikation liknande deras app "Sales Scenario" skall skapas
+*Möte 2-3 ggr i veckan, fasta tider, snabba avstämningar
+*Vi gillar PHP
+*Kan vi försöka ses fysiskt? (T.ex. en helg i Växjö). 
+*Roy slänger upp github repo
+*Vi sköter dokumentationen i github wiki
