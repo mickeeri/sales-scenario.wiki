@@ -9,6 +9,6 @@
 * Roy slänger upp github repo
 * Vi sköter dokumentationen i github wiki
 * Vi är ovana att jobba med branches i GH (risk)
-* Nästa möte imorgon onsdag kl 15 (efter föreläsningen i ruby-kursen)
+* Nästa möte imorgon onsdag kl 15 (efter föreläsningen i andra kursen)
 * Alla läser igenom planeringen inför nästa möte
 * Eventuellt möte även på fredag
