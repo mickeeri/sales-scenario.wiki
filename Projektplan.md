@@ -6,7 +6,7 @@
 | Namn | Email | Skype |
 |------|-------|-------|
 | Erik Hamrin | [erik.hmrn@gmail.com](mailto:erik.hmrn@gmail.com) | erik-hamrin |
-|      |       |       |
+| Andreas Anemyr | [aa223ig@student.lnu.se](mailto:aa223ig@student.lnu.se) | andreasanemyr |
 |      |       |       |
 
 ### Bakgrund till projektets uppkomst
