@@ -1,0 +1,1 @@
+[https://docs.google.com/document/d/1j-vneetHKBuFivDuyWzJVfblyztKZ-3H7KuU6qPFKKs/edit] Klottra tankar och idéer!
