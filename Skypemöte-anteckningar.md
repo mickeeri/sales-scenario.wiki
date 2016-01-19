@@ -1,4 +1,5 @@
 ###19/1 2015
+
 *Vi presenterar oss för varandra
 *Andreas ringde kund, de skickar kravlista ikväll/imorgon
 *En webbapplikation liknande deras app "Sales Scenario" skall skapas
