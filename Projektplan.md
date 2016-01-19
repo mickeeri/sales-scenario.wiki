@@ -12,6 +12,9 @@
 ### Bakgrund till projektets uppkomst
 
 ### Syfte med projektet
+Kunden har idag befintlig app vid namn "Sales Scenario".
+Efter samtal med kunden 19/1 återkommer denna med en kravlista senast 20/1.
+Kundkontakten (Rebecca) arbetar idag som systemutvecklare. Däremot saknar företag intern kompetens på att ta fram motsvarande en webbapplikation.
 
 ### Projektets mål
 
@@ -24,3 +27,4 @@
 ### Projektorganisation
 
 ### Ansvarsfördelning
+Kund/Kontakt: Andréas Anemyr & Roy Nilsson
