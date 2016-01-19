@@ -7,6 +7,7 @@
 |------|-------|-------|
 | Erik Hamrin | [erik.hmrn@gmail.com](mailto:erik.hmrn@gmail.com) | erik-hamrin |
 | Andreas Anemyr | [aa223ig@student.lnu.se](mailto:aa223ig@student.lnu.se) | andreasanemyr |
+| Roy Nilsson | [rn222cx@student.lnu.se](mailto:rn222cx@student.lnu.se) | royalswe |
 |      |       |       |
 
 ### Bakgrund till projektets uppkomst
