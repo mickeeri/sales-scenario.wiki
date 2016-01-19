@@ -3,6 +3,11 @@
 ### Kund med kontaktuppgifter
 
 ### Uppdragstagare med kontaktuppgifter
+| Namn | Email | Skype |
+|------|-------|-------|
+| Erik Hamrin | [erik.hmrn@gmail.com](mailto:erik.hmrn@gmail.com) | erik-hamrin |
+|      |       |       |
+|      |       |       |
 
 ### Bakgrund till projektets uppkomst
 
