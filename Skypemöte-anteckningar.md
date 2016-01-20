@@ -1,4 +1,5 @@
 ###19/1 2015
+_Sofia och Frida frånvarande_
 
 * Vi presenterar oss för varandra
 * Andreas ringde kund, de skickar kravlista ikväll/imorgon
