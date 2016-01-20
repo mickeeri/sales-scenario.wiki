@@ -6,9 +6,7 @@ Erik har spelat in en kort video där han demonstrerar hur nedanstående workflo
 ## Ny kod
 1. Skapa en ny branch från master (Det går dock att ha nestlade branches, så om man vill testa en grej man känner sig osäker på när man redan befinner sig i en branch fungerar samma logik). **Namnge branches på ett bra sätt!** "test1" är inte ett bra namn, utan namnet bör ha någonting med den funktionaliteten att göra som man skall utveckla.
 
-2. Skriv din kod, men tänk på att bara hålla dig till den del din branch är avsedd för. Vill du göra andra grejjer? - Skapa en ny branch om det inte finns någon till den delen!
-
-Gör commits och pusha din kod som vanligt, det kommer stanna i din branch. **Gör commits ofta med bra meddelanden**, "Uppdatering" eller "Jag har gjort lite" är inte bra meddelanden.
+2. Skriv din kod, men tänk på att bara hålla dig till den del din branch är avsedd för. Vill du göra andra grejjer? - Skapa en ny branch om det inte finns någon till den delen! Gör commits och pusha din kod som vanligt, det kommer stanna i din branch. **Gör commits ofta med bra meddelanden**, "Uppdatering" eller "Jag har gjort lite" är inte bra meddelanden.
 
 3. Gör en merge från huvud-branchen (master, om du inte jobbar i nestlade branches) till den branch du jobbar i.
   * Lös eventuella konflikter som uppstår
