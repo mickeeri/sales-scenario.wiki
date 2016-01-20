@@ -5,14 +5,15 @@ Finns ingen föregående.
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
 | |Skype möte, introduktion och planering|Klart|2|2|
-| |tilldela och skapa diverse kommunikations medel |klart|1|1|
-| |Div. påläsning kring projekt mm|klart|2|2|
+| |tilldela och skapa diverse kommunikations medel |Klart|1|1|
+| |Div. påläsning kring projekt mm|Klart|2|2|
 | |Första kundkontakt|Klart|1|1|	
 | |Skype möte ang krav, planering, teknik, grupp-indelning|Klart|2|1.5|
-| |Kundkontakt för planering av teknik m.m|ej klart|2| |
-| | |Summa|10| |
+| |Kundkontakt för planering av teknik m.m|Ej klart|2| |
+| |Skype möte ang info från kundkontakt m.m|Ej klart|2| |
+| | |Summa|12| |
 | | |Tid sedan föregående iteration| |0|
-| | |Tid totalt i projektet| |10|
+| | |Tid totalt i projektet| |12|
 
 ### Mål
 Syftet med denna iteration är att lära känna varandra samt våran kund ......
