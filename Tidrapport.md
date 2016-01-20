@@ -26,5 +26,6 @@
 | 19/1    | 2.0   | Div. påläsning kring projekt mm      |
 | 19/1    | 0.5   | Dokumentation mm                     |
 | 19/1    | 1.0   | Hantering av slack m.m   |
-| 19/1    | 1.5   | Skype-möte   |
-|         | 7.0   | Summa totalt                         |
+| 19/1    | 3.0   | Analys kravspec, studerat git...|
+| 20/1    | 1.5   | Skype-möte   |
+|         | 10.0   | Summa totalt                         |
