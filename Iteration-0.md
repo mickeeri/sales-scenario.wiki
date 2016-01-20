@@ -16,7 +16,11 @@ Finns ingen föregående.
 | | |Tid totalt i projektet| |12|
 
 ### Mål
-Syftet med denna iteration är att lära känna varandra samt våran kund ......
+Syftet med denna iteration är att lära känna varandra samt våran kund.
+För att komma igång snabb kommer möte att hållas via skype med anledning
+av den kravspecifaikation som vi mottagit. Ett lycka möte bör innebära att 
+vi förstått vilken produkt som ska utvecklas. Likaså få en hint om kommande teknikval, 
+för att vi ska kunna styra arbetet i rätt riktning från start.
 
 
 ### Personlig tidrapportering
