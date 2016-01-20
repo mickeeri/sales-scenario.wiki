@@ -1,6 +1,7 @@
 ###20/1 2015
 _Alla Närvarande_
-* Matilda är wikianteckningsskypemötesansvarig
+* Matilda är ansvarig att föra anteckningar till wikin
+* Fasta mötestider, förslagsvis onsdag kl 10 och fredag kl 13 + handledning på måndagar (handledare mailar om tid)
 * Nästa möte fredag kl 13
 
 ###19/1 2015
