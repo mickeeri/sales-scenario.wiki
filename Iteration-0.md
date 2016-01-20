@@ -24,13 +24,14 @@ Syftet med denna iteration är att lära känna varandra samt våran kund ......
 #### Andréas Anemyr v.3 
 | Datum | Tim| Arbete |
 |---------|-------|---------------------------------|
+| 19/1    | 1.0   | Föreläsning                     |
 | 19/1    | 2.0   | Skype-möte                      |
 | 19/1    | 2.0   | Div. påläsning kring projekt mm |
 | 19/1    | 1.0   | Dokumentation mm                |
 | 19/1    | 1.0   | Div. kundkontakt "intromail" mm |
 | 20/1    | 3.0   | Analys kravspec, studerat git...|                    
 | 20/1    | 1.5   | Skype-möte                      |
-|         |10.5   | Summa totalt                    |
+|         |11.5   | Summa totalt                    |
 
 #### Roy Nilsson v.3 
 | Datum | Tim| Arbete |
