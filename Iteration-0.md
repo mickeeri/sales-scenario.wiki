@@ -1,0 +1,54 @@
+**Analys av föregående iteration**
+
+Finns ingen föregående.
+
+|Krav|Uppgift|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+| |Skype möte, introduktion och planering|Klart|2|2|
+| |tilldela och skapa diverse kommunikations medel |klart|1|1|
+| |Div. påläsning kring projekt mm|klart|2|2|
+| |Första kundkontakt|Klart|1|1|	
+| |Skype möte ang krav, planering, teknik, grupp-indelning|Klart|2|1.5|
+| |Kundkontakt för planering av teknik m.m|ej klart|2| |
+| | |Summa|10| |
+| | |Tid sedan föregående iteration| |0|
+| | |Tid totalt i projektet| |10|
+
+### Mål
+Syftet med denna iteration är att lära känna varandra samt våran kund ......
+
+
+### Personlig tidrapportering
+
+#### Andréas Anemyr v.3 
+| Datum | Tim| Arbete |
+|---------|-------|---------------------------------|
+| 19/1    | 2.0   | Skype-möte                      |
+| 19/1    | 2.0   | Div. påläsning kring projekt mm |
+| 19/1    | 1.0   | Dokumentation mm                |
+| 19/1    | 1.0   | Div. kundkontakt "intromail" mm |
+| 20/1    | 3.0   | Analys kravspec, studerat git...|                    
+| 20/1    | 1.5   | Skype-möte                      |
+|         |10.5   | Summa totalt                    |
+
+#### Roy Nilsson v.3 
+| Datum | Tim| Arbete |
+|---------|-------|--------------------------------------|
+| 19/1    | 1.0   | Föreläsning                          |
+| 19/1    | 2.0   | Skype-möte                           |
+| 19/1    | 2.0   | Div. påläsning kring projekt mm      |
+| 19/1    | 1.0   | Dokumentation mm                     |
+| 19/1    | 1.0   | Hantering av repo, google docs m.m   |
+| 20/1    | 1.5   | Skype-möte                           |
+|         | 8.5   | Summa totalt                         |
+
+#### Erik Hamrin v.3 
+| Datum | Tim| Arbete |
+|---------|-------|--------------------------------------|
+| 19/1    | 2.0   | Skype-möte                           |
+| 19/1    | 2.0   | Div. påläsning kring projekt mm      |
+| 19/1    | 0.5   | Dokumentation mm                     |
+| 19/1    | 1.0   | Hantering av slack m.m   |
+| 19/1    | 3.0   | Analys kravspec, studerat git...|
+| 20/1    | 1.5   | Skype-möte   |
+|         | 10.0   | Summa totalt                         |
