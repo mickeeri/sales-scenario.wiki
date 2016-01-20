@@ -46,6 +46,7 @@ Syftet med denna iteration är att lära känna varandra samt våran kund ......
 #### Erik Hamrin v.3 
 | Datum | Tim| Arbete |
 |---------|-------|--------------------------------------|
+| 19/1    | 1.0   | Föreläsning                          |
 | 19/1    | 2.0   | Skype-möte                           |
 | 19/1    | 2.0   | Div. påläsning kring projekt mm      |
 | 19/1    | 0.5   | Dokumentation mm                     |
@@ -53,4 +54,4 @@ Syftet med denna iteration är att lära känna varandra samt våran kund ......
 | 19/1    | 3.0   | Analys kravspec, studerat git...|
 | 20/1    | 1.5   | Skype-möte   |
 | 20/1    | 1   | Dokumentation om arbetssätt i Git   |
-|         | 11.0   | Summa totalt                         |
+|         | 12.0   | Summa totalt                         |
