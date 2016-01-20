@@ -52,4 +52,5 @@ Syftet med denna iteration är att lära känna varandra samt våran kund ......
 | 19/1    | 1.0   | Hantering av slack m.m   |
 | 19/1    | 3.0   | Analys kravspec, studerat git...|
 | 20/1    | 1.5   | Skype-möte   |
-|         | 10.0   | Summa totalt                         |
+| 20/1    | 1   | Dokumentation om arbetssätt i Git   |
+|         | 11.0   | Summa totalt                         |
