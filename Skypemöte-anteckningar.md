@@ -1,6 +1,8 @@
 ###20/1
 _Alla Närvarande_
 * Matilda är wikianteckningsskypemötesansvarig
+* Nästa möte fredag kl 13
+
 ###19/1 2015
 _Sofia och Frida frånvarande_
 
