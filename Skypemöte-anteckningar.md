@@ -1,7 +1,15 @@
 ###20/1 2015
 _Alla Närvarande_
 * Matilda är ansvarig att föra anteckningar till wikin
-* Fasta mötestider, förslagsvis onsdag kl 10 och fredag kl 13 + handledning (handledare mailar om tid)
+* Sofia och Roy är projektledare
+* Testansvarig och teknikansvarig vill vi ännu inte tilldela någon
+* Branches och versionshantering. Erik fixar en guide (video) vi andra kan följa
+* Format på tidsrapporten diskuterades och fastställdes
+* Risk - vi snöar in oss på teknik för tidigt
+* Kund använder idag Umbraco, ett asp.net csm. Vi jobbar helst i php - samtal med kund förs under kommande kundmöte
+* Andreas och Roy ska ha skypemöte med kund för att diskutera teknikval, filformat (jpg), lansering och oklarheten kring administratörgränssnittets funktioner
+* Erik styrde mötet bra, och höll oss på rätt kurs. Bra!
+* Fasta mötestider: **onsdag kl 10** och **fredag kl 13** + handledning (handledare mailar om tid)
 * Nästa möte fredag kl 13
 
 ###19/1 2015
