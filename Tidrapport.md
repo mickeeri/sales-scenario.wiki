@@ -18,3 +18,13 @@
 | 19/1    | 1.0   | Dokumentation mm                     |
 | 19/1    | 1.0   | Hantering av repo, google docs m.m   |
 |         | 6.0   | Summa totalt                         |
+
+#### Erik Hamrin v.3 
+| Datum | Tim| Arbete |
+|---------|-------|--------------------------------------|
+| 19/1    | 2.0   | Skype-möte                           |
+| 19/1    | 2.0   | Div. påläsning kring projekt mm      |
+| 19/1    | 0.5   | Dokumentation mm                     |
+| 19/1    | 1.0   | Hantering av slack m.m   |
+| 19/1    | 1.5   | Skype-möte   |
+|         | 7.0   | Summa totalt                         |
