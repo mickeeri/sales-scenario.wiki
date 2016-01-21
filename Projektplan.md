@@ -29,6 +29,15 @@ Kundkontakten (Rebecca) arbetar idag som systemutvecklare. Däremot saknar före
 ### Kommunikationsplan
 
 ### Projektorganisation
+Vi bestämde rollfördelning för kund-/kravansvariga samt projektledare direkt när vi började. Vi har valt att ha två personer som delar ansvaret för respektive roll. Vi tänker oss att det är mindre sårbart vid eventuell frånvaro. Då Roy är med både som kund-/kravansvarig och som projektledare tänker vi även att det ger en närmare koppling mellan projektledning och kund.
+Vi diskuterade kring övriga ansvarsområden och uppdelning i projektgruppen och kom fram till att vi inte ville spika något förrän vi var klara med upplägget av det praktiska arbetet. Vi diskuterade även kring att övriga roller kunde rotera under arbetets gång.
+
+Projektledare: Sofia Johansson & Roy Nilsson
+Kund/Kontakt: Andréas Anemyr & Roy Nilsson
 
 ### Ansvarsfördelning
-Kund/Kontakt: Andréas Anemyr & Roy Nilsson
+Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken innebär det: att fördela arbetsuppgifter, att se till att varje iterations uppgifter blir utförda och att all dokumentation är up-to-date.
+De kundansvariga kommer att vara ansvariga för krav-insamling och kundkontakter. 
+Den testansvarige kommer att ansvara för att tester utförs samt dokumentation kring detta.
+Den tekniskt ansvarige kommer (förmodligen) få ansvara för att publiceringen kommer fungera; att vår applikation fungerar i kundens befintliga webb-hotell.
+
