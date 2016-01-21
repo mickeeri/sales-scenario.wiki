@@ -7,6 +7,8 @@ Ska vi använda oss av ett test-ramverk eller ej?
 
 exempel test
 
+a = Check_if_user_can_upgrade_character_and_saves_in_database()
+
 |Typ av test|Testdata|Metod namn|Kommentar|Resultat|
 |----|-------|------|----------:|----------:|
 |Registrering av användare|Slumpad testdata|a|artificiell användare skapad med Testdummy|Godkänt|
