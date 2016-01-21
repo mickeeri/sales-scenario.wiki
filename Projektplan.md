@@ -33,6 +33,7 @@ Vi bestämde rollfördelning för kund-/kravansvariga samt projektledare direkt 
 Vi diskuterade kring övriga ansvarsområden och uppdelning i projektgruppen och kom fram till att vi inte ville spika något förrän vi var klara med upplägget av det praktiska arbetet. Vi diskuterade även kring att övriga roller kunde rotera under arbetets gång.
 
 Projektledare: Sofia Johansson & Roy Nilsson
+
 Kund/Kontakt: Andréas Anemyr & Roy Nilsson
 
 ### Ansvarsfördelning
