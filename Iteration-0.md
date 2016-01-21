@@ -35,7 +35,9 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 19/1    | 1.0   | Div. kundkontakt "intromail" mm |
 | 20/1    | 3.0   | Analys kravspec, studerat git...|                    
 | 20/1    | 1.5   | Skype-möte                      |
-|         |11.5   | Summa totalt                    |
+| 21/1    | 1.0   | Uppstartsmöte Skype             |
+| 21/1    | 1.0   | Uppfäljningsmöte föreg. m Roy   |
+|         |13.5   | Summa totalt                    |
 
 #### Roy Nilsson v.3 
 | Datum | Tim| Arbete |
