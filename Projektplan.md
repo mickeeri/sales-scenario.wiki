@@ -27,6 +27,14 @@ Kundkontakten (Rebecca) arbetar idag som systemutvecklare. Däremot saknar före
 ### Tidplan för projektet, med milstolpar för deadlines
 
 ### Kommunikationsplan
+Kommunikations medel som används i projektet är främst skype samt slack och även mail för privat kommunikation med varandra.
+Möten genom skype kommer ske med fasta datum. (obs tid och datum kan ändras)
+* Måndagar kl 10:00 med handledare 
+* Fredagar kl 13:00 med handledare 
+
+Roy och Andreas har kundkontakt med kund varje vecka genom skype, återkommer med tid
+
+Slacks syfte är att få realtids uppdateringar genom github samt kommunikation med gruppen.
 
 ### Projektorganisation
 Vi bestämde rollfördelning för kund-/kravansvariga samt projektledare direkt när vi började. Vi har valt att ha två personer som delar ansvaret för respektive roll. Vi tänker oss att det är mindre sårbart vid eventuell frånvaro. Då Roy är med både som kund-/kravansvarig och som projektledare tänker vi även att det ger en närmare koppling mellan projektledning och kund.
