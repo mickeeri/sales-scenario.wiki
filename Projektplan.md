@@ -9,6 +9,7 @@
 | Andreas Anemyr | [aa223ig@student.lnu.se](mailto:aa223ig@student.lnu.se) | andreasanemyr |
 | Roy Nilsson | [rn222cx@student.lnu.se](mailto:rn222cx@student.lnu.se) | royalswe |
 | Matilda Ingman | [ingman.m@gmail.com](mailto:ingman.m@gmail.com) | matilda.ingman |
+| Mikael Eriksson | me222wm@student.lnu.se | me222wm |
 |      |       |       |
 
 ### Bakgrund till projektets uppkomst
