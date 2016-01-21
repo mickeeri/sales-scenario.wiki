@@ -1,5 +1,7 @@
 ##Högriskkrav:
 
+:white_check_mark: = implementerade krav
+
 Tillägg 150607:
 [Risklista](https://github.com/1dv430/aa223ig-project/wiki/Risklista)
 
