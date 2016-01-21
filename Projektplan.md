@@ -10,6 +10,7 @@
 | Roy Nilsson | [rn222cx@student.lnu.se](mailto:rn222cx@student.lnu.se) | royalswe |
 | Matilda Ingman | [ingman.m@gmail.com](mailto:ingman.m@gmail.com) | matilda.ingman |
 | Mikael Eriksson | me222wm@student.lnu.se | me222wm |
+| Sofia Johansson | sj222mk@student.lnu.se | ssalander2 |
 |      |       |       |
 
 ### Bakgrund till projektets uppkomst
