@@ -64,3 +64,15 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 20/1    | 1.5   | Skype-möte   |
 | 20/1    | 1   | Dokumentation om arbetssätt i Git   |
 |         | 12.0   | Summa totalt                         |
+
+#### Matilda Ingman v. 3
+| Datum | Tim| Arbete |
+|---------|-------|--------------------------------------|
+| 19/1    | 1.0   | Föreläsning                          |
+| 19/1    | 2.0   | Skype-möte                           |
+| 19/1    | 2.0   | Div. påläsning kring projekt mm      |
+| 19/1    | 0.5   | Dokumentation mm                     |
+| 20/1    | 1.0   | Skype-möte   |
+| 20/1    | 3.0  | Div. påläsning   |
+| 21/1    | 2.0 | Div. påläsning, dokumentation m.m.  |
+|         | 11.5   | Summa totalt                         |
