@@ -1,0 +1,1 @@
+Här fyller Roy och Andreas i sammanfattning  av viktiga saker och ting som sagt på möte med kunden.
