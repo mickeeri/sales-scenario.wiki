@@ -54,7 +54,8 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 21/1    | 1.0   | Uppstartsmöte med kund Skype         |
 | 21/1    | 1.0   | Uppföljningsmöte föreg. m Andreas    |
 | 22/1    | 1.0   | Uppdaterat projektplanen             |
-|         | 15.0   | Summa totalt                        |
+| 22/1    | 1.5   | Skype-möte                           |
+|         | 16.5   | Summa totalt                        |
 
 #### Erik Hamrin v.3 
 | Datum | Tim| Arbete |
