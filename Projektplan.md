@@ -50,6 +50,7 @@ Alla medlemmar känner att:
 
 
 ### Resursplan
+Projektet har totalt 1260 arbetstimmar fördelat på 7 deltagare. Varje individ har i genomsnitt 20 arbetstimmar per vecka att arbeta med projektet. Arbetsfördelning sker på veckomöten med hänsyn till antalet timmar som ska arbetas. Gruppen har säkerställt rutiner för att inte projektets arbetsuppgifter krockar med andra kurser osv genom att ha fasta tider och rapportering om en individ har andra göromål.
 
 ### Tidplan för projektet, med milstolpar för deadlines
 
