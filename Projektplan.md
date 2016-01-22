@@ -23,10 +23,10 @@ Företag: CRM Competence Industry Solutions AB
 | Matilda Ingman | [ingman.m@gmail.com](mailto:ingman.m@gmail.com) | matilda.ingman |
 | Mikael Eriksson | me222wm@student.lnu.se | me222wm |
 | Sofia Johansson | sj222mk@student.lnu.se | ssalander2 |
-|      |       |       |
+| Frida Holmström | fh222dt@student.lnu.se | fringillas |
 
 ### Bakgrund till projektets uppkomst
-Företaget har en nuvarande app för iphone/ipad vid namnet Sales Scenario, där olika säljare kan registrera sig för att kolla på olika podcast/videoklipp från utvalda experter inom området. podcastens syfte är att ge användarna/säljarna en utbildnings kurva genom affärs området. Beställarens vision är att göra säljarnas yrke mer rättvis då de oftast lever på provision och vill att de ska få en mer kontinuerlig lön.
+Företaget har en nuvarande app för iphone/ipad vid namnet Sales Scenario, där olika säljare kan registrera sig för att kolla på olika podcast/videoklipp från utvalda experter inom området. Podcastens syfte är att ge användarna/säljarna en utbildningskurva genom affärsområdet. Beställarens vision är att göra säljarnas yrke mer rättvis då de oftast lever på provision och vill att de ska få en mer kontinuerlig lön.
 
 Beställaren har idag ingen webbsida förutom en simpel startsida. Våran uppgift är att skapa en webbsida med samma syfte som appen Sales Scenario för att få en bredare kundkrets som.
 
@@ -42,7 +42,7 @@ Kundkontakten (Rebecca) arbetar idag som systemutvecklare. Däremot saknar före
 ### Tidplan för projektet, med milstolpar för deadlines
 
 ### Kommunikationsplan
-Kommunikations medel som används i projektet är främst skype samt slack och även mail för privat kommunikation med varandra.
+Kommunikationsmedel som används i projektet är främst skype samt slack och även mail för privat kommunikation med varandra.
 Möten genom skype kommer ske med fasta datum. (obs tid och datum kan ändras)
 * Måndagar kl 10:00 med handledare 
 * Fredagar kl 13:00 med handledare 
