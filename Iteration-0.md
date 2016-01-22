@@ -79,4 +79,6 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 20/1    | 3.0  | Div. påläsning   |
 | 21/1    | 2.0 | Div. påläsning, dokumentation m.m.  |
 | 21/1    | 1.5 | Div. påläsning, Studera git m.m.  |
-|         | 13.0  | Summa totalt                         |
+| 22/1    | 1.5 | Skypemöte  |
+| 22/1    | 1.5 | Läsa och analysera gamla projektrapporter  |
+|         | 16  | Summa totalt                         |
