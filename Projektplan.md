@@ -39,6 +39,7 @@ Kundkontakten (Rebecca) arbetar idag som systemutvecklare. Däremot saknar före
 Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation som når de krav som finns specificerade i kravlistan, applikationen skall även vara tilltalande och användarvänlig.
 
 Applikationen är någonting kunden känner sig stolt över och gärna publicerar och gör reklam för.
+Den kommer att vara ett viktigt verktyg för att locka investerare. Den är en primär del av affärsidén.
 
 Alla medlemmar känner att:
 * de har presterat sitt bästa för att leverera slutprodukten och det är någonting de gärna visar upp i sin framtida portfolio.
