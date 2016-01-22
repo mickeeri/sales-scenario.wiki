@@ -36,6 +36,17 @@ Efter samtal med kunden 19/1 återkommer denna med en kravlista senast 20/1.
 Kundkontakten (Rebecca) arbetar idag som systemutvecklare. Däremot saknar företag intern kompetens på att ta fram motsvarande en webbapplikation.
 
 ### Projektets mål
+Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation som når de krav som finns specificerade i kravlistan, applikationen skall även vara tilltalande och användarvänlig.
+
+Applikationen är någonting kunden känner sig stolt över och gärna publicerar och gör reklam för.
+
+Alla medlemmar känner att:
+* de har presterat sitt bästa för att leverera slutprodukten och det är någonting de gärna visar upp i sin framtida portfolio.
+
+* de har erhållit ny kunskap som gör att de blir bättre webbutvecklare.
+
+* det har varit ett intressant projekt att jobba med och att de har varit delaktiga.
+
 
 ### Resursplan
 
