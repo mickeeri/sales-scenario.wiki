@@ -45,7 +45,7 @@ Alla medlemmar känner att:
 
 * de har erhållit ny kunskap som gör att de blir bättre webbutvecklare.
 
-* det har varit ett intressant projekt att jobba med och att de har varit delaktiga.
+* det har varit ett intressant projekt att jobba med och att de har varit delaktiga i projektets utförande.
 
 
 ### Resursplan
