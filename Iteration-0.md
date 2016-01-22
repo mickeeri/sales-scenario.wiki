@@ -37,6 +37,7 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 20/1    | 1.5   | Skype-möte                      |
 | 21/1    | 1.0   | Uppstartsmöte Skype             |
 | 21/1    | 1.0   | Uppföljningsmöte föreg. m Roy   |
+| 22/1    | 0.5   | Div. förber. blog radio m. rec? |
 |         |13.5   | Summa totalt                    |
 
 #### Roy Nilsson v.3 
