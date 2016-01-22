@@ -27,4 +27,9 @@
 | Brainstorming (Arbetsupplägg och mockups)            | 10 timmar | XX timmar  | Ej påbörjad |
 
 ##Tidsloggar
-
+| Datum | Tim| Arbete |
+|---------|-------|--------------------------------------|
+| 22/1    | 2.5   | Efterforskning teknik (Laravel) |
+|         | 2.5   | Summa iteration                         |
+|         | 13.5   | Föregående iterationer |
+|         | 16   | Summa totalt                         |
