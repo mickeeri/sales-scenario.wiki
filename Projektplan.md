@@ -54,16 +54,20 @@ Projektet har totalt 1260 arbetstimmar fördelat på 7 deltagare. Varje individ 
 
 ### Tidplan för projektet, med milstolpar för deadlines
 Vecka 3 Uppstart
-Vecka 4 – 5 Inception				
-2016-02-05 Inception Major Milestone 
-Vecka 6 – 7 Elaboration
-2016-02-19 Elaboration Major Milestone
-Vecka 8 – 10 Construction
-2016-03-11 Construction Major Milestone
-Vecka 11 Transition
-Vecka 12 Avslut
-2016-03-31 Deadline för slutinlämning
 
+Vecka 4 – 5 Inception				
+* 2016-02-05 Inception Major Milestone 
+
+Vecka 6 – 7 Elaboration
+* 2016-02-19 Elaboration Major Milestone
+
+Vecka 8 – 10 Construction
+* 2016-03-11 Construction Major Milestone
+
+Vecka 11 Transition
+
+Vecka 12 Avslut
+* 2016-03-31 Deadline för slutinlämning
 
 ### Kommunikationsplan
 Kommunikationsmedel som används i projektet är främst skype samt slack och även mail för privat kommunikation med varandra.
