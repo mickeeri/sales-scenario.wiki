@@ -1,6 +1,18 @@
 ### Projektnamn
-
+Grupp 3 (tillsvidare)
 ### Kund med kontaktuppgifter
+
+Kontakt person: Rebecca Sebernby  
+e-mail: rebecca.sebernby@crmcompetence.se  
+tel: +46 (0)76 172 59 81
+
+Beställare: Stefan Johansson  
+e-mail: Stefan.johansson@crmcompetence.se  
+Tel. +46 (0)70 378 44 70
+
+Företag: CRM Competence Industry Solutions AB
+
+
 
 ### Uppdragstagare med kontaktuppgifter
 | Namn | Email | Skype |
@@ -14,6 +26,9 @@
 |      |       |       |
 
 ### Bakgrund till projektets uppkomst
+Företaget har en nuvarande app för iphone/ipad vid namnet Sales Scenario, där olika säljare kan registrera sig för att kolla på olika podcast/videoklipp från utvalda experter inom området. podcastens syfte är att ge användarna/säljarna en utbildnings kurva genom affärs området. Beställarens vision är att göra säljarnas yrke mer rättvis då de oftast lever på provision och vill att de ska få en mer kontinuerlig lön.
+
+Beställaren har idag ingen webbsida förutom en simpel startsida. Våran uppgift är att skapa en webbsida med samma syfte som appen Sales Scenario för att få en bredare kundkrets som.
 
 ### Syfte med projektet
 Kunden har idag befintlig app vid namn "Sales Scenario".
