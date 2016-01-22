@@ -67,7 +67,8 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 19/1    | 3.0   | Analys kravspec, studerat git...|
 | 20/1    | 1.5   | Skype-möte   |
 | 20/1    | 1   | Dokumentation om arbetssätt i Git   |
-|         | 12.0   | Summa totalt                         |
+| 22/1    | 1.5   | Skype-möte   |
+|         | 13.5   | Summa totalt                         |
 
 #### Matilda Ingman v. 3
 | Datum | Tim| Arbete |
