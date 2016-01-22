@@ -44,13 +44,15 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 |---------|-------|--------------------------------------|
 | 19/1    | 1.0   | Föreläsning                          |
 | 19/1    | 2.0   | Skype-möte                           |
-| 19/1    | 2.0   | Div. påläsning kring projekt mm      |
-| 19/1    | 1.0   | Dokumentation mm                     |
+| 19/1    | 3.0   | Div. påläsning kring projekt mm      |
+| 19/1    | 2.0   | Dokumentation mm                     |
 | 19/1    | 1.0   | Hantering av repo, google docs m.m   |
 | 20/1    | 1.5   | Skype-möte                           |
+| 20/1    | 1.5   | studera git gällande grupp hantering |
 | 21/1    | 1.0   | Uppstartsmöte med kund Skype         |
 | 21/1    | 1.0   | Uppföljningsmöte föreg. m Andreas    |
-|         | 10.5   | Summa totalt                        |
+| 22/1    | 1.0   | Uppdaterat projektplanen             |
+|         | 15.0   | Summa totalt                        |
 
 #### Erik Hamrin v.3 
 | Datum | Tim| Arbete |
