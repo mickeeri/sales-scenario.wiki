@@ -55,9 +55,9 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 21/1    | 1.0   | Uppföljningsmöte föreg. m Andreas    |
 | 22/1    | 1.0   | Uppdaterat projektplanen             |
 | 22/1    | 1.5   | Skype-möte                           |
-| 22/1    | 1.0   | Studerat Laravel Fundamental (7-11)  |
-| 22/1    | 1.0   | Studerat guider på betalningsalternativ      |
-| 22/1    | 1.0   | Skapat UML-diagram                   |
+| 23/1    | 1.0   | Studerat Laravel Fundamental (7-11)  |
+| 23/1    | 1.0   | Studerat guider på betalningsalternativ      |
+| 23/1    | 1.0   | Skapat UML-diagram                   |
 |         | 18.0   | Summa totalt                        |
 
 #### Erik Hamrin v.3 
