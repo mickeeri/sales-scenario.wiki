@@ -47,7 +47,7 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 19/1    | 1.0   | Föreläsning                          |
 | 19/1    | 2.0   | Skype-möte                           |
 | 19/1    | 3.0   | Div. påläsning kring projekt mm      |
-| 19/1    | 2.0   | Dokumentation mm                     |
+| 19/1    | 1.0   | Dokumentation mm                     |
 | 19/1    | 1.0   | Hantering av repo, google docs m.m   |
 | 20/1    | 1.5   | Skype-möte                           |
 | 20/1    | 1.0   | studera git gällande grupp hantering |
@@ -55,7 +55,9 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 21/1    | 1.0   | Uppföljningsmöte föreg. m Andreas    |
 | 22/1    | 1.0   | Uppdaterat projektplanen             |
 | 22/1    | 1.5   | Skype-möte                           |
-|         | 16.0   | Summa totalt                        |
+| 22/1    | 1.0   | Studerat Laravel Fundamental (7-11)                           |
+| 22/1    | 1.0   | Studerat guider på betalningsalternativ                       |
+|         | 17.0   | Summa totalt                        |
 
 #### Erik Hamrin v.3 
 | Datum | Tim| Arbete |
