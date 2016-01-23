@@ -39,7 +39,8 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 21/1    | 1.0   | Uppföljningsmöte föreg. m Roy   |
 | 22/1    | 0.5   | Div. förber. blog radio m. rec? |
 | 22/1    | 1.5   | Fredagsmöte gr. 3               |
-|         |15.5   | Summa totalt                    |
+| 23/1    | 1.0   | Kravspec kontra UML Skype Roy   |
+|         |16.5   | Summa totalt                    |
 
 #### Roy Nilsson v.3 
 | Datum | Tim| Arbete |
