@@ -1,3 +1,5 @@
 [Klottra vad du tänker om projektet!](https://docs.google.com/document/d/1j-vneetHKBuFivDuyWzJVfblyztKZ-3H7KuU6qPFKKs/edit )
 
 [Gratis Laravel tutorial](https://laracasts.com/skills/laravel)
+
+[Projekt modeller](https://www.lucidchart.com/documents/edit/3b9d88cb-56fb-44b1-be12-8b7c3e30a978)
