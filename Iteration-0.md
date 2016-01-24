@@ -16,10 +16,10 @@ Finns ingen föregående.
 | | |Tid totalt i projektet| |12|
 
 ### Mål
-Syftet med denna iteration är att lära känna varandra samt våran kund.
+Syftet med denna iteration är att lära känna varandra samt vår kund.
 För att komma igång snabb kommer möte att hållas via skype med anledning
 av den kravspecifikation som vi mottagit. Ett lyckat möte bör innebära att 
-vi förstått vilken produkt som ska utvecklas. Likaså få en hint om kommande teknikval, 
+vi förstått vilken produkt som ska utvecklas. Likaså att vi får en hint om kommande teknikval, 
 för att vi ska kunna styra arbetet i rätt riktning från start.
 
 
@@ -90,3 +90,17 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 22/1    | 1.5 | Skypemöte  |
 | 22/1    | 1.5 | Läsa och analysera gamla projektrapporter  |
 |         | 16  | Summa totalt                         |
+
+### Mikael Eriksson v. 3
+| Datum | Tim| Arbete |
+|---------|-------|--------------------------------------|
+|19/1|0.45|Kursintroduktion|
+|19/1|1.00|Möte med gruppen|
+|20/1|2.00|Läsning av kursinfo, kravspec etc|
+|20/1|1.45|Möte med gruppen|
+|21/1|1.15|Läsning av tidigare rapporter|
+|22/1|1.00|Studera laravel|
+|24/1|4.30|Studera laravel|
+|24/1|0.30|Tidrapportering, div dokumentation|
+||12.45|Summa totalt|
+
