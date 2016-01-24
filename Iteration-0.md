@@ -40,7 +40,8 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 22/1    | 0.5   | Div. förber. blog radio m. rec? |
 | 22/1    | 1.5   | Fredagsmöte gr. 3               |
 | 23/1    | 1.0   | Kravspec kontra UML Skype Roy   |
-|         |16.5   | Summa totalt                    |
+| 23/1    | 1.0   | Laravel videos @ laracasts      |
+|         |17.5   | Summa totalt                    |
 
 #### Roy Nilsson v.3 
 | Datum | Tim| Arbete |
