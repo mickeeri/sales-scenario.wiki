@@ -90,7 +90,7 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 22/1    | 1.5 | Skypemöte  |
 | 22/1    | 1.5 | Läsa och analysera gamla projektrapporter  |
 | 22/1    | 2 | Läsa på om Laravel  |
-|         | 16  | Summa totalt                         |
+|         | 18  | Summa totalt                         |
 
 ### Mikael Eriksson v. 3
 | Datum | Tim| Arbete |
