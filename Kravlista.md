@@ -18,7 +18,7 @@
      * Användaren är utloggad
      
    * **Användaren loggar in**    
-    * Epost/Användarnamn
+     * Epost/Användarnamn
      * Lösenord
      * Användare kan välja att logga in med alternativet “Kom ihåg mig”
      * Användare kan återställa lösenord med sitt användarnamn
