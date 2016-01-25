@@ -18,7 +18,7 @@
 | Gruppmöten             | 28 timmar | XX timmar  | Ej påbörjad |
 | Handledarmöte                       | 7 timmar | XX timmar  | Ej påbörjad |
 | Visionen påbörjas             | 30 timmar    | XX timmar  | Ej påbörjad |
-| Kravspecifikation skall renskrivas     | 10 timmar | XX timmar  | Ej påbörjad |
+| Kravspecifikation påbörjas     | 10 timmar | XX timmar  | Ej påbörjad |
 | Kontinuerligt arbete med dokumentation | 10 timmar | XX timmar  | Ej påbörjad |
 | Skriva Iterationsplan         | 2 timmar | XX timmar  | Ej påbörjad |
 | Implementationen påbörjas     | 10 timmar | XX timmar  | Ej påbörjad |
