@@ -27,9 +27,12 @@
 | Brainstorming (Arbetsupplägg och mockups)            | 10 timmar | XX timmar  | Ej påbörjad |
 
 ##Tidsloggar
+###Erik Hamrin
 | Datum | Tim| Arbete |
 |---------|-------|--------------------------------------|
 | 22/1    | 2.5   | Efterforskning teknik (Laravel) |
-|         | 2.5   | Summa iteration                         |
+| 23/1    | 2.5   | Efterforskning teknik (Laravel) |
+| 25/1    | 1   | Design mockup |
+|         | 6   | Summa iteration                         |
 |         | 13.5   | Föregående iterationer |
-|         | 16   | Summa totalt                         |
+|         | 19.5   | Summa totalt                         |
