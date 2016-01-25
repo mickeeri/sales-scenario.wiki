@@ -31,7 +31,7 @@
    * Pre: 
      * Krav 1,2
      
-   * **Användaren markerar checkbox “Kom ihåg mig”**
-
+   * **Användaren markerar checkbox**
+     * Användare markera checkbox
    * Post: Användaren är fortsatt inloggad efter att webbläsaren startats om
 ***
