@@ -21,7 +21,7 @@ _Alla närvarande_
 * Roy och Andreas specificerar kraven
 * Kolla upp typsnitt för web med kund (otydligt i grafisk manual)
 * Mikael fixar dokument för tidsrapportering
-* Risk: långa möten
+* Risk: långa möten - vi försöker förebygga genom planering och medvetenhet. Naturligt att möten blir längre i början
 
 ####22/1 2015
 _Mikael frånvarande_
