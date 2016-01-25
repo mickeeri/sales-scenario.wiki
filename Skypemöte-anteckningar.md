@@ -1,3 +1,28 @@
+###25/1 2015
+_Alla närvarande_
+* Brytpunkt för varje iteration - fredagar
+* Diskussioner om tidsrapportering och hur vi ska dela upp den
+* I tidsrapporten rapporterar vi avrundat till halvtimmar
+* Sherif frågar om versionshantering - tipsar om att alla forkar och sedan gör pull request
+* Sherif föreslår att använda Travis för att sätta en kodstandard
+* Sherif frågar om teknikval
+* Sherif frågar om vi kommit igång med projektplanen
+* Sherif föreslår fråga kund när de vill ha deploy, fråga kund om eventuell känslig data och känn på och testa tekniken mycket denna vecka
+* Snack om betallösningen - inget vi vill eller kan ta ansvar över men förbereda för
+* Bra med Sherifs förslag om forks och att en kod behöver kollas igenom och godkännas innan den mergas med master branch
+* Erik har gjort designförslag
+* Brainstorming kör Erik, Sofia, Frida och Matilda - onsdag efter mötet
+* Matilda och Frida börjar på visionen
+* Erik och Mikael börjar göra en stomme till implementationen
+* Frida kollar upp JS-spelare
+* Demo för kund på fredag - Hello World + ljudspelare
+* Var ska vi ladda upp demo, på kundens eller eget webbhotell? - Frida kollar upp om hon kan hosta på sitt webhotell (samma som kund)
+* Undersöka genomförbarhet - alla testar och gör sig bekväma med Laravel
+* Roy och Andreas specificerar kraven
+* Kolla upp typsnitt för web med kund (otydligt i grafisk manual)
+* Mikael fixar dokument för tidsrapportering
+* Risk: långa möten
+
 ####22/1 2015
 _Mikael frånvarande_
 * Sofia är dokumentationsansvarig
