@@ -1,16 +1,4 @@
-### Baskrav
 
-Functionalitet (functionality 
-1. Ej inloggad användare
-* Registrera ny användare
-*Användarnamn
-*Epost
-*Lösenord
-2.Användare kan logga in med sitt användarnamn och lösenord
-*Epost/Användarnamn
-*Lösenord
-*Användare kan välja att logga in med alternativet “Kom ihåg mig”
-*Användare kan återställa lösenord med sitt användarnamn
 
 
 
