@@ -104,3 +104,16 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 |24/1|0.30|Tidrapportering, div dokumentation|
 ||12.45|Summa totalt|
 
+### Sofia Johansson v. 3
+| Datum | Tim| Arbete |
+|---------|-------|--------------------------------------|
+|19/1|0.75|Kursintroduktion|
+|19/1|1.00|Studerat gamla projekt|
+|19/1|2.00|Läsning av kravspec etc|
+|20/1|1.50|Studerat versionshantering i Git|
+|20/1|1.75|Möte med gruppen|
+|21/1|2.00|Dokumentation mm|
+|22/1|1.50|Möte med gruppen|
+|24/1|0.50|Tidrapportering, div dokumentation|
+|24/1|2.00|Studerat Laravel tutorials|
+||13:50|Summa totalt|
