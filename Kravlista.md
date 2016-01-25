@@ -1,4 +1,7 @@
 ##Funktionella krav
+
+//Andréas har börjat peta med detta :)
+
 1. **En ny användare registrerar sig** 
   
   * _Pre:_ 
