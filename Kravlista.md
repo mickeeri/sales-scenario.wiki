@@ -1,18 +1,21 @@
 ##Funktionella krav
-***
-1. **Ny användare registrerar sig** 
-   * Pre: 
+
+1. **En ny användare registrerar sig** 
+   * _Pre:_ 
      * En besökare kommer till webbapplikationen "Sales Scenario"
      * En användare vill bli registrerad i systemt för att få tillgång till dess tjänster
    
-   * **Registrera ny användare**
-       * Användarnamn
-       * Epost
-       * Lösenord
-   
-   * Post: Sales Scenario har en ny user registrerad i systemet
+   * ***Registrera ny användare***
+         * Användarnamn         
+         * Epost 
+         * Lösenord 
+ 
+   * _Post:_ 
+     * Sales Scenario har en ny användare registrerad i systemet
+
 ***
-2. **Befintlig användare loggar in**
+
+2. **En befintlig användare loggar in**
    * Pre: 
      * Krav 1 
      * Användaren är utloggad
@@ -20,6 +23,15 @@
    * **Användaren loggar in**    
      * Epost/Användarnamn
      * Lösenord
-     * Användare kan välja att logga in med alternativet “Kom ihåg mig”
      * Användare kan återställa lösenord med sitt användarnamn
+   
+   * Post: Den befintliga användare är inloggad på eget konto
+***
+3. **Användare kan välja att logga in med alternativet “Kom ihåg mig”**
+   * Pre: 
+     * Krav 1,2
+     
+   * **Användaren markerar checkbox “Kom ihåg mig”**
 
+   * Post: Användaren är fortsatt inloggad efter att webbläsaren startats om
+***
