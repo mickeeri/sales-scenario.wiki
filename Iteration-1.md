@@ -25,6 +25,9 @@
 | Undersöka teknisk storlek        | 5 timmar  |  XX timmar  | Ej påbörjad |
 | Undersöka genomförbarhet     | 28 timmar | XX timmar  | Ej påbörjad |
 | Brainstorming (Arbetsupplägg och mockups)            | 10 timmar | XX timmar  | Ej påbörjad |
+| |Summa|xx| |
+| |Tid sedan föregående iteration| |xx|
+| |Tid totalt i projektet| |xx|
 
 ##Tidsloggar
 ###Erik Hamrin
