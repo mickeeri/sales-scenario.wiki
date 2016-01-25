@@ -116,4 +116,4 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 |22/1|1.50|Möte med gruppen|
 |24/1|0.50|Tidrapportering, div dokumentation|
 |24/1|2.00|Studerat Laravel tutorials|
-||13:50|Summa totalt|
+||13.50|Summa totalt|
