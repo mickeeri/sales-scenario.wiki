@@ -89,6 +89,7 @@ för att vi ska kunna styra arbetet i rätt riktning från start.
 | 21/1    | 1.5 | Div. påläsning, Studera git m.m.  |
 | 22/1    | 1.5 | Skypemöte  |
 | 22/1    | 1.5 | Läsa och analysera gamla projektrapporter  |
+| 22/1    | 2 | Läsa på om Laravel  |
 |         | 16  | Summa totalt                         |
 
 ### Mikael Eriksson v. 3
