@@ -1,3 +1,10 @@
+# Kracspecifikation
+
+Riskkrav
+* Fungerande lokal utvecklingsmiljö för pc och mac.
+* Smidig ”deploying” mot den server som driftar applikation.
+* Hög inlärningskurva med Laravel.
+* Delegera arbetsuppgifter till alla.
 
 
 
