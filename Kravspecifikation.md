@@ -9,7 +9,7 @@
 ### Kompabilitet
 Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter smartphone, tablets, pc. Js förutsätts aktiverat för att nå samtliga funktioner.
 
-###Functionality 
+###Funktionellakrav 
 
 **Ej inloggad användare**
 * Registrera ny användare
