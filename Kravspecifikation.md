@@ -41,7 +41,7 @@ Podcasten ska vara cool.
 1. Användare kan betala en summa för att bli premiumanvändare
 2. Premiumanvändare kan chatta med föreläsare.
 3. Applikationen har cache för att minnas en användare uppspelning som pausats eller avbrytits.
-4. offline first.
+4. Offline first.
 5. Trialfunktion som Premiumanvändare.
 
 
@@ -82,7 +82,11 @@ Podcasten ska vara cool.
 * 05: Redigera användares profil
 * 06: Inaktivera/radera användare (ej bestämt)
 
-### Funktionella krav
+**6. Ljud spelare**
+* 01: Spela upp mp3 samt mp4 format
+* 02: Play/pause/stop ska finnas som val
+* 03: En bild på experten ska visas
+
 :warning: = Ej påbörjat/behandlat/delegerat
 
 |Id  |Ref|Status |Notis|
@@ -105,8 +109,11 @@ Podcasten ska vara cool.
 |3-06|:warning:|:warning:|:grey_question:|
 |4-01|:warning:|:warning:|:grey_question:|
 |5-01|:warning:|:warning:|:grey_question:|
-|5-01|:warning:|:warning:|:grey_question:|
-|5-01|:warning:|:warning:|:grey_question:|
-|5-01|:warning:|:warning:|:grey_question:|
-|5-01|:warning:|:warning:|:grey_question:|
-|5-01|:warning:|:warning:|:grey_question:|
+|5-02|:warning:|:warning:|:grey_question:|
+|5-03|:warning:|:warning:|:grey_question:|
+|5-04|:warning:|:warning:|:grey_question:|
+|5-05|:warning:|:warning:|:grey_question:|
+|5-06|:warning:|:warning:|:grey_question:|
+|6-01|:warning:|:warning:|:grey_question:|
+|6-02|:warning:|:warning:|:grey_question:|
+|6-03|:warning:|:warning:|:grey_question:|
