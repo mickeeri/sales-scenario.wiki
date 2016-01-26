@@ -82,7 +82,7 @@ Podcasten ska vara cool.
 * 05: Redigera användares profil
 * 06: Inaktivera/radera användare (ej bestämt)
 
-### Funktionella krav: 1
+### Funktionella krav
 :warning: = Ej påbörjat/behandlat/delegerat
 
 |Id  |Ref|Status |Notis|
