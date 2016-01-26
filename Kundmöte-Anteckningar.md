@@ -1,6 +1,15 @@
 Här fyller Roy och Andreas i sammanfattning  av viktiga saker och ting som sagt på möte med kunden.
 
-#### 26/9 2005
+### 26/9 2005
+Närvarande:
+Rebecca - Roy - Andréas
+* Rebecca poängterade att Stefan ska ha kontroller över publiceringar. 
+* Andréas föreslog att användare kan inaktiveras av "Admin", men inte raderas.
+* Rebecca är tydlig med att prioritet är utvecklingen av Podcasten.
+* Samtliga premiumfunktioner ligger egentligen utanför detta projekt
+* Vi benämner blogradio som podcast i fortsättningen
+* Stefan ansvarar för uppladdning av mp3
+ * Intressant alternativ är att en Expert kan ladda upp en fil som inte autopubliceras. Administratör    måstegodkänna och ge accept! Detta är dock inte bestämt utan ska diskuteras hos kund. Rebecca återkommer.
 
 ### 21/9 2015
 Närvarande:
