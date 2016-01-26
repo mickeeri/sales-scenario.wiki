@@ -10,6 +10,8 @@ Rebecca - Roy - Andréas
 * Vi benämner blogradio som podcast i fortsättningen
 * Stefan ansvarar för uppladdning av mp3
  * Intressant alternativ är att en Expert kan ladda upp en fil som inte autopubliceras. Administratör    måstegodkänna och ge accept! Detta är dock inte bestämt utan ska diskuteras hos kund. Rebecca återkommer.
+* Ca 20-30 mp3 finns idag. Antal säljare oklart.
+* Rebecca återkommer så vi får tillgång till mp3 och annat "testmtrl"
 
 ### 21/9 2015
 Närvarande:
