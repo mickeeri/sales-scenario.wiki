@@ -49,45 +49,39 @@ Podcasten ska vara cool.
 ###Funktionellakrav 
 
 **1. Ej inloggad användare**
-* 01: Registrera ny användare
-* Användarnamn
-* Epost
-* Lösenord
-* 02: Användare kan logga in med sitt användarnamn och lösenord
-* Epost                                                                      /Användarnamn
-* Lösenord
+* 01: Registrera ny användare  
+  Användarnamn, Epost, Lösenord
+* 02: Användare kan logga in med Epost/användarnamn och lösenord
 * 03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
-* 04: Användare kan återställa lösenord med sitt användarnamn
+* 04: Användare kan återställa lösenord med sin Epost
 
 
 **2. Inloggad user**
-* Användare kan redigera sin epost och lösenord
-* Inloggad användare kan använda ljudspelaren.
-* Ljudspelare minns historik för inloggad användare. Freebasa! Uppmuntrat
-* Användare kan favoritmarkera experter.
-* Användare kan lista alla experter
-* Användare kan sortera experter efter kunskapsområden
+* 01: Användare kan redigera sin epost och lösenord
+* 02: Inloggad användare kan använda ljudspelaren.
+* 03: Ljudspelare minns historik för inloggad användare.
+* 04: Användare kan favoritmarkera experter.
+* 05: Användare kan lista alla experter
+* 06 :Användare kan sortera experter efter kunskapsområden
 
 **3. Inloggad expert**
-* Samma funktionalitet som inloggad user (se krav 2)
-* Kan ladda upp nya ljudfiler // stefan vill godkänna iaf
-* Ändra profilbild
-* Ändra länk till hemsida
-* Expert skall kunna välja 3st kompetensområden
-* Expert skall kunna ändra infotext om sig själv
+* 01: Samma funktionalitet som inloggad user (se krav 2)
+* 02: Ändra profilbild
+* 03: Ändra länk till hemsida
+* 04: Expert skall kunna välja 3st kompetensområden
+* 05: Expert skall kunna ändra infotext om sig själv
+* 06: Kan ladda upp nya ljudfiler // Ej klart, stefan vill godkänna iaf
 
 **4. Ej inloggad administratör (adimn-panel)**
-* Logga in med användarnamn och lösenord.
+* 01: Logga in med användarnamn och lösenord.
 
 **5. Inloggad administratör**
-* Kan ladda upp nya ljudfiler som kopplas till expert
-* En ljudfil har en titel
-* Redigera en experts profilbild
-* Redigera en experts länk till hemsida
-* Redigera en experts 3 st kompetensområden
-* Redigera en experts infotext.
-* Redigera användare
-* Inaktivera användare
+* 01: Skapa nya experter
+* 02: Kan ladda upp nya ljudfiler som kopplas till expert
+* 03: En ljudfil har en titel
+* 04: Redigera en experts profil
+* 05: Redigera användares profil
+* 06: Inaktivera/radera användare (ej bestämt)
 
 ### Funktionella krav: 1
 
@@ -97,4 +91,22 @@ Podcasten ska vara cool.
 |1-02|:warning:|:warning:|:grey_question:|
 |1-03|:warning:|:warning:|:grey_question:|
 |1-04|:warning:|:warning:|:grey_question:|
-
+|2-01|:warning:|:warning:|:grey_question:|
+|2-02|:warning:|:warning:|:grey_question:|
+|2-03|:warning:|:warning:|:grey_question:|
+|2-04|:warning:|:warning:|:grey_question:|
+|2-05|:warning:|:warning:|:grey_question:|
+|2-06|:warning:|:warning:|:grey_question:|
+|3-01|:warning:|:warning:|:grey_question:|
+|3-02|:warning:|:warning:|:grey_question:|
+|3-03|:warning:|:warning:|:grey_question:|
+|3-04|:warning:|:warning:|:grey_question:|
+|3-05|:warning:|:warning:|:grey_question:|
+|3-06|:warning:|:warning:|:grey_question:|
+|4-01|:warning:|:warning:|:grey_question:|
+|5-01|:warning:|:warning:|:grey_question:|
+|5-01|:warning:|:warning:|:grey_question:|
+|5-01|:warning:|:warning:|:grey_question:|
+|5-01|:warning:|:warning:|:grey_question:|
+|5-01|:warning:|:warning:|:grey_question:|
+|5-01|:warning:|:warning:|:grey_question:|
