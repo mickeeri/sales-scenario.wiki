@@ -1,10 +1,58 @@
 # Kracspecifikation
 
-Riskkrav
+### Riskkrav
 * Fungerande lokal utvecklingsmiljö för pc och mac.
 * Smidig ”deploying” mot den server som driftar applikation.
 * Hög inlärningskurva med Laravel.
 * Delegera arbetsuppgifter till alla.
+
+### Kompabilitet
+Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter smartphone, tablets, pc. Js förutsätts aktiverat för att nå samtliga funktioner.
+
+###Functionality 
+
+**Ej inloggad användare**
+* Registrera ny användare
+* Användarnamn
+* Epost
+* Lösenord
+* Användare kan logga in med sitt användarnamn och lösenord
+* Epost                                                                      /Användarnamn
+* Lösenord
+* Användare kan välja att logga in med alternativet “Kom ihåg mig”
+* Användare kan återställa lösenord med sitt användarnamn
+
+
+**Inloggad user**
+* Användare kan redigera sin epost och lösenord
+* Inloggad användare kan använda ljudspelaren.
+* Ljudspelare minns historik för inloggad användare. Freebasa! Uppmuntrat
+* Användare kan favoritmarkera experter.
+* Användare kan lista alla experter
+* Användare kan sortera experter efter kunskapsområden
+
+**Inloggad expert**
+* Samma funktionalitet som inloggad user (se krav 2)
+* Kan ladda upp nya ljudfiler // stefan vill godkänna iaf
+* Ändra profilbild
+* Ändra länk till hemsida
+* Expert skall kunna välja 3st kompetensområden
+* Expert skall kunna ändra infotext om sig själv
+
+**Ej inloggad administratör (adimn-panel)**
+* Logga in med användarnamn och lösenord.
+
+**Inloggad administratör**
+* Kan ladda upp nya ljudfiler som kopplas till expert
+* En ljudfil har en titel
+* Redigera en experts profilbild
+* Redigera en experts länk till hemsida
+* Redigera en experts 3 st kompetensområden
+* Redigera en experts infotext.
+* Redigera användare
+* Inaktivera användare
+
+
 
 
 
