@@ -9,7 +9,7 @@ exempel test
 
 a = Check_if_user_can_upgrade_character_and_saves_in_database()
 
-|Typ av test|Testdata|Metod namn|Kommentar|Resultat|
+|Test ID|Testdata|Metod namn|Kommentar|Resultat|
 |----|-------|------|----------:|----------:|
 |Registrering av användare|Slumpad testdata|a|artificiell användare skapad med Testdummy|Godkänt|
 |Skapa stats table vid registrering|stats table default värdern|b|Körs samtidigt som första testet|Godkänt|
