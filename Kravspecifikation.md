@@ -47,8 +47,8 @@ Podcasten ska vara cool.
 
 ###Funktionellakrav 
 
-**Ej inloggad användare**
-* Registrera ny användare
+**1. Ej inloggad användare**
+* 01: Registrera ny användare
 * :white_check_mark: Så här bockar man av krav.
 * Användarnamn
 * Epost
