@@ -92,7 +92,7 @@ Podcasten ska vara cool.
 ### Funktionellakrav: 1
 
  
-|Id  |Ref|Status |Beskrivning			      |
+|Id  |Ref|Status |Notis			      |
 |----|------------------|------------|--:|-------|-------------------------------|
-|1-01| AA| 100%  |Position ska mha js kunna läsas|
+|1-01| AA| 100%  |Endast design kvar|
 
