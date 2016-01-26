@@ -94,7 +94,7 @@ Podcasten ska vara cool.
 ### Funktionellakrav: 1
 
  
-|Id  |Namn              |Typ	|Ref|Status |Beskrivning			      |
+|Id  |Ref|Status |Beskrivning			      |
 |----|------------------|------------|--:|-------|-------------------------------|
-|1-01|Position init     |Funktionellt| AA| 100%  |Position ska mha js kunna läsas|
+|1-01| AA| 100%  |Position ska mha js kunna läsas|
 
