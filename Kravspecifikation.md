@@ -53,11 +53,11 @@ Podcasten ska vara cool.
 * Användarnamn
 * Epost
 * Lösenord
-* Användare kan logga in med sitt användarnamn och lösenord
+* 02: Användare kan logga in med sitt användarnamn och lösenord
 * Epost                                                                      /Användarnamn
 * Lösenord
-* Användare kan välja att logga in med alternativet “Kom ihåg mig”
-* Användare kan återställa lösenord med sitt användarnamn
+* 03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
+* 04: Användare kan återställa lösenord med sitt användarnamn
 
 
 **Inloggad user**
@@ -94,5 +94,8 @@ Podcasten ska vara cool.
  
 |Id  |Ref|Status |Notis			      |
 |----|------------------|------------|--:|-------|-------------------------------|
-|1-01| AA| 100%  |Endast design kvar|
+|1-01| ??| 0%  |...|
+|1-02| ??| 0%  |...|
+|1-03| ??| 0%  |...|
+|1-04| ??| 0%  |...|
 
