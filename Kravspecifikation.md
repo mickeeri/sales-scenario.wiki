@@ -1,5 +1,7 @@
 # Kracspecifikation
 
+:white_check_mark: = implementerade krav
+
 ### Riskkrav
 * Fungerande lokal utvecklingsmiljö för pc och mac.
 * Smidig ”deploying” mot den server som driftar applikation.
@@ -13,6 +15,7 @@ Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter s
 
 **Ej inloggad användare**
 * Registrera ny användare
+* :white_check_mark: Så här bockar man av krav.
 * Användarnamn
 * Epost
 * Lösenord
@@ -86,8 +89,6 @@ Podcasten ska vara cool.
 5. Trialfunktion som Premiumanvändare.
 
 
-
-:white_check_mark: = implementerade krav
 
 
 ### Funktionellakrav: 1
