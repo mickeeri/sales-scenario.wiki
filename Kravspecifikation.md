@@ -1,7 +1,6 @@
 # Kravspecifikation
 
 :white_check_mark: = implementerade krav
-:warning: = Ej påbörjat/behandlat/delegerat
 
 ### Riskkrav
 * Fungerande lokal utvecklingsmiljö för pc och mac.
@@ -84,6 +83,7 @@ Podcasten ska vara cool.
 * 06: Inaktivera/radera användare (ej bestämt)
 
 ### Funktionella krav: 1
+:warning: = Ej påbörjat/behandlat/delegerat
 
 |Id  |Ref|Status |Notis|
 |----|------------------|------------|--:|
