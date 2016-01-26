@@ -1,7 +1,10 @@
 Här fyller Roy och Andreas i sammanfattning  av viktiga saker och ting som sagt på möte med kunden.
 
-### 21/9 2015
+#### 26/9 2005
 
+### 21/9 2015
+Närvarande:
+Rebecca - Stefan - Roy - Andréas
 * mobile first
 * nyare webbläsare räcker
 * Ok att vi styr tekniken.
