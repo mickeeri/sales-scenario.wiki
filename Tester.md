@@ -2,6 +2,7 @@
 
 ### Testmiljö
 Ska vi använda oss av ett test-ramverk eller ej?
+Laravel erbjuder Unit, Selenium, Intergrated
 
 ### Lista av testfall
 
