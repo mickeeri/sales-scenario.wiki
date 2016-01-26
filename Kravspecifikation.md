@@ -11,6 +11,40 @@
 ### Kompabilitet
 Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter smartphone, tablets, pc. Js förutsätts aktiverat för att nå samtliga funktioner.
 
+###Användbarhet
+Applikationen skall fungera i senaste version av följande webbläsare
+* IE version
+* Edge
+* Firefox
+* Chrome
+* Safari
+* iOS Safari
+* Android Browser
+* Chrome for Android
+
+Enkel navigation av applikationen  
+Podcasten ska vara cool.
+
+###Pålitlighet
+* Applikationen skall ej krascha vid normal användning
+* Om fel inträffar skall användaren presenteras med ett bra meddelande
+* Notis om applikationen ej kan nå servern.
+
+###Prestanda
+* Applikationen ska svara snabbt vid sidförfrågan.
+
+###Supportability(Underhåll)
+* Admin panel som ger en enklare hantering av applikationen.
+* Laravel ger oss ett standardiserad arbetsgång för underlätta underhållning.
+
+###Framtida funktionalitet
+1. Användare kan betala en summa för att bli premiumanvändare
+2. Premiumanvändare kan chatta med föreläsare.
+3. Applikationen har cache för att minnas en användare uppspelning som pausats eller avbrytits.
+4. offline first.
+5. Trialfunktion som Premiumanvändare.
+
+
 ###Funktionellakrav 
 
 **Ej inloggad användare**
@@ -54,42 +88,6 @@ Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter s
 * Redigera en experts infotext.
 * Redigera användare
 * Inaktivera användare
-
-###Användbarhet
-Applikationen skall fungera i senaste version av följande webbläsare
-* IE version
-* Edge
-* Firefox
-* Chrome
-* Safari
-* iOS Safari
-* Android Browser
-* Chrome for Android
-
-Enkel navigation av applikationen  
-Podcasten ska vara cool.
-
-###Pålitlighet
-* Applikationen skall ej krascha vid normal användning
-* Om fel inträffar skall användaren presenteras med ett bra meddelande
-* Notis om applikationen ej kan nå servern.
-
-###Prestanda
-* Applikationen ska svara snabbt vid sidförfrågan.
-
-###Supportability(Underhåll)
-* Admin panel som ger en enklare hantering av applikationen.
-* Laravel ger oss ett standardiserad arbetsgång för underlätta underhållning.
-
-###Framtida funktionalitet
-1. Användare kan betala en summa för att bli premiumanvändare
-2. Premiumanvändare kan chatta med föreläsare.
-3. Applikationen har cache för att minnas en användare uppspelning som pausats eller avbrytits.
-4. offline first.
-5. Trialfunktion som Premiumanvändare.
-
-
-
 
 ### Funktionellakrav: 1
 
