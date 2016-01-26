@@ -49,7 +49,7 @@ Podcasten ska vara cool.
 
 **1. Ej inloggad användare**
 * 01: Registrera ny användare  
-  Användarnamn, Epost, Lösenord
+  * Användarnamn, Epost, Lösenord
 * 02: Användare kan logga in med Epost/användarnamn och lösenord
 * 03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
 * 04: Användare kan återställa lösenord med sin Epost
