@@ -1,6 +1,7 @@
 ##Funktionella krav
 
 //Andréas har börjat peta med detta :)
+Pre och Post tillhör nog usecase-delen....
 
 1. **En ny användare registrerar sig** 
   
