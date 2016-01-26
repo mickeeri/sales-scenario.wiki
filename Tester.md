@@ -11,7 +11,7 @@ a = Check_if_user_can_upgrade_character_and_saves_in_database()
 
 |Test ID|Testdata|Metod namn|Kommentar|Resultat|
 |----|-------|------|----------:|----------:|
-|Registrering av användare|Slumpad testdata|a|artificiell användare skapad med Testdummy|Godkänt|
+|1-01|Slumpad testdata|a|artificiell användare skapad med Testdummy|Godkänt|
 |Skapa stats table vid registrering|stats table default värdern|b|Körs samtidigt som första testet|Godkänt|
 |Försök av registrering av existerande användarnamn och epost|'example' 'example@example.com'|c|artificiell användare skapad av Testdummy|Godkänt|
 |Logga in och testar samtliga uppgraderingar i sidan user tills guldet tar slut|username='testUser' password='password'|d|Förskapad användare|Godkänt|
