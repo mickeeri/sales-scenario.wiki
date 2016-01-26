@@ -87,6 +87,7 @@ Podcasten ska vara cool.
 * 02: Play/pause/stop ska finnas som val
 * 03: En bild på experten ska visas
 
+###Funktionella krav listade
 :warning: = Ej påbörjat/behandlat/delegerat
 
 |Id  |Ref|Status |Notis|
