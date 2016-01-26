@@ -71,9 +71,10 @@ Vecka 12 Avslut
 
 ### Kommunikationsplan
 Kommunikationsmedel som används i projektet är främst skype samt slack och även mail för privat kommunikation med varandra.
-Möten genom skype kommer ske med fasta datum. (obs tid och datum kan ändras)
+Möten genom skype kommer ske med fasta datum.
 * Måndagar kl 10:00 med handledare 
-* Fredagar kl 13:00 med handledare 
+* Onsdagar kl 10:00 med Grupp 
+* Fredagar kl 13:00 med Grupp 
 
 Roy och Andreas har kundkontakt med kund varje vecka genom skype, återkommer med tid
 
