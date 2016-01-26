@@ -52,6 +52,22 @@ Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter s
 * Redigera användare
 * Inaktivera användare
 
+###Användbarhet
+Applikationen skall fungera i senaste version av följande webbläsare
+* IE version
+* Edge
+* Firefox
+* Chrome
+* Safari
+* iOS Safari
+* Android Browser
+* Chrome for Android
+
+Enkel navigation av applikationen  
+Podcasten ska vara cool.
+
+
+
 
 
 
