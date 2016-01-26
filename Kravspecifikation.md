@@ -1,4 +1,4 @@
-# Kracspecifikation
+# Kravspecifikation
 
 :white_check_mark: = implementerade krav
 
@@ -89,7 +89,7 @@ Podcasten ska vara cool.
 * Redigera användare
 * Inaktivera användare
 
-### Funktionellakrav: 1
+### Funktionella krav: 1
 
  
 |Id  |Ref|Status |Notis			      |
