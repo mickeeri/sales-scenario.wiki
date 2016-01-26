@@ -50,7 +50,6 @@ Podcasten ska vara cool.
 
 **1. Ej inloggad användare**
 * 01: Registrera ny användare
-* :white_check_mark: Så här bockar man av krav.
 * Användarnamn
 * Epost
 * Lösenord
@@ -61,7 +60,7 @@ Podcasten ska vara cool.
 * 04: Användare kan återställa lösenord med sitt användarnamn
 
 
-**Inloggad user**
+**2. Inloggad user**
 * Användare kan redigera sin epost och lösenord
 * Inloggad användare kan använda ljudspelaren.
 * Ljudspelare minns historik för inloggad användare. Freebasa! Uppmuntrat
@@ -69,7 +68,7 @@ Podcasten ska vara cool.
 * Användare kan lista alla experter
 * Användare kan sortera experter efter kunskapsområden
 
-**Inloggad expert**
+**3. Inloggad expert**
 * Samma funktionalitet som inloggad user (se krav 2)
 * Kan ladda upp nya ljudfiler // stefan vill godkänna iaf
 * Ändra profilbild
@@ -77,10 +76,10 @@ Podcasten ska vara cool.
 * Expert skall kunna välja 3st kompetensområden
 * Expert skall kunna ändra infotext om sig själv
 
-**Ej inloggad administratör (adimn-panel)**
+**4. Ej inloggad administratör (adimn-panel)**
 * Logga in med användarnamn och lösenord.
 
-**Inloggad administratör**
+**5. Inloggad administratör**
 * Kan ladda upp nya ljudfiler som kopplas till expert
 * En ljudfil har en titel
 * Redigera en experts profilbild
