@@ -1,6 +1,7 @@
 # Kravspecifikation
 
 :white_check_mark: = implementerade krav
+:warning: = Ej påbörjat/behandlat/delegerat
 
 ### Riskkrav
 * Fungerande lokal utvecklingsmiljö för pc och mac.
@@ -91,11 +92,10 @@ Podcasten ska vara cool.
 
 ### Funktionella krav: 1
 
- 
-|Id  |Ref|Status |Notis			      |
-|----|------------------|------------|--:|-------|-------------------------------|
-|1-01| ??| 0%  |...|
-|1-02| ??| 0%  |...|
-|1-03| ??| 0%  |...|
-|1-04| ??| 0%  |...|
+|Id  |Ref|Status |Notis|
+|----|------------------|------------|--:|
+|1-01|:warning:|:warning:|:grey_question:|
+|1-02|:warning:|:warning:|:grey_question:|
+|1-03|:warning:|:warning:|:grey_question:|
+|1-04|:warning:|:warning:|:grey_question:|
 
