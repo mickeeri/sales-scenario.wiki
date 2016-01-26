@@ -1,5 +1,5 @@
 ### Projektnamn
-Grupp 3 (tillsvidare)
+Sales Scenario
 ### Kund med kontaktuppgifter
 
 Kontakt person: Rebecca Sebernby  
