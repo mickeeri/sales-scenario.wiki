@@ -7,9 +7,9 @@ Ska vi använda oss av ett test-ramverk eller ej?
 
 exempel test
 
-1 = Check_if_user_can_login()
-2 = Check_if_user_can_register()
-3 = Check_if_something()
+1 = Check_if_user_can_login()  
+2 = Check_if_user_can_register()  
+3 = Check_if_something()  
 
 |Test ID|Testdata|Metod namn|Kommentar|Resultat|
 |----|-------|------|----------:|----------:|
