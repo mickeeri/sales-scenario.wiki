@@ -39,6 +39,12 @@ Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning
   * Laravel ver 5.2
   * jPlayer ver 2.9.2 (plugin till media spelaren)
 
+### Utvecklingsmiljö
+* Plattformsoberoende Vagrant (Homestead)
+ * IDE: Phpstorm & Webstrom
+ * Versionshantering med git/github
+ * BIBLIOTEK FÖR TESTNING ????????????????
+ * Testdeploy mot subdomän på webhotellet Binero.
 
 
 Roy och Andreas
