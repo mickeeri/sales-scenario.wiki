@@ -57,16 +57,18 @@ Applikationen ska vara användarvänligt och modern
 * 03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
 * 04: Användare kan återställa lösenord med sin Epost
 
-**2. Ljud spelare**
+**2. Blogg radio**
 * 01: Spela upp mp3 samt mp4 format
 * 02: Play/pause/stop ska finnas som val
-* 03: En bild på experten ska visas
+* 03: Bild och namn ska visas av experten
+* 04: Titel på ljudspåret ska visas
+* 05: Lista på inlagda ljudspår
 
 **3. Inloggad user**
 * 01: Användare kan redigera sin epost och lösenord
-* 02: Inloggad användare kan använda ljudspelaren.
-* 03: Användare kan lista alla experter
-* 04 :Användare kan sortera experter efter kunskapsområden
+* 02: Inloggad användare kan använda blogg radion.
+* 03: Användare kan lista alla experter i blogg radion
+* 04 :Användare kan sortera experter i blogg radion efter kunskapsområden
 
 **4. Ej inloggad administratör (admin-panel)**
 * 01: Logga in med Epost och lösenord.
@@ -79,7 +81,6 @@ Applikationen ska vara användarvänligt och modern
   * Epost, Lösenord
 * 05: Redigera en experts profil
    * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text, ljudfil, titel till ljudfil.
-* 06: Admin ska kunna redigera användare
 * 07: Inaktivera användare
 
 **6. Expert**
@@ -97,6 +98,8 @@ Applikationen ska vara användarvänligt och modern
 |2-01|:warning:|:warning:|:grey_question:|
 |2-02|:warning:|:warning:|:grey_question:|
 |2-03|:warning:|:warning:|:grey_question:|
+|2-04|:warning:|:warning:|:grey_question:|
+|2-05|:warning:|:warning:|:grey_question:|
 |3-01|:warning:|:warning:|:grey_question:|
 |3-02|:warning:|:warning:|:grey_question:|
 |3-03|:warning:|:warning:|:grey_question:|
