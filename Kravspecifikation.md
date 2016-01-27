@@ -79,7 +79,7 @@ Podcasten ska vara cool.
 * 04: Redigera en användares profil
   * Epost, Lösenord
 * 05: Redigera en experts profil
-   * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text, ljudfil, title till ljudfil.
+   * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text, ljudfil, titel till ljudfil.
 * 06: Admin ska kunna redigera användare
 * 07: Inaktivera användare
 
