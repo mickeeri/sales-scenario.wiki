@@ -23,8 +23,8 @@ Visionen skall hållas kort och "säljande".
 
 ### Individuellt numrerade baskrav
 
-1. Podcasten på Sales Scenario har ett coolt gränssnitt.
-2. Sales Scenario Podcast har en användarvänlig administrationspanel
+1. Podcasten på Sales Scenario har ett användarvänligt gränssnitt med modern design.
+2. Sales Scenario har en användarvänlig administrationspanel för att kunna administrera applikationen smidigt
 3. En användare kan registrera/logga in för att nå Sales Scenario Podcast
 
 Roy och Andreas
