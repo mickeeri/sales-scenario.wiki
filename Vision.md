@@ -13,8 +13,8 @@ Visionen skall hållas kort och "säljande".
 ### Bakgrund och problembeskrivning
 
 
-### Användargrupper
-
+### Användare/Målgrupp
+Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidra till att säljarna kan känna sig som ett team med delat intresse. De registrerade användarna har nytta av till experter för att själv kunna lyfta sig som säljare
 
 ### Intressenter
 
