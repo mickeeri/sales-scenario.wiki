@@ -7,6 +7,7 @@ Visionen skall hållas kort och "säljande".
     - Speciellt i kommersiella mjukvaror
     - Även anpassade mjukvaror behöver dock ofta också säljas in på olika nivå.
 * 3-10 baskrav
+
 ************************************************************************************
 
 ## Bakgrund och problembeskrivning
