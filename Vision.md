@@ -32,7 +32,7 @@ Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning
 
 ### Teknik
 * Språk: 
-  * Klientsidan: html5, javascript, css 
+  * Klientsidan: html5, javascript, css, Bootstrap för responsiv använding
   * Serversidan: PHP
   * Databas: MySQL
 * Ramverk/bibliotek
