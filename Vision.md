@@ -30,5 +30,14 @@ Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning
 3. En användare kan enkelt registrera/logga in för att nå Sales Scenario Podcast
 4. Applikationen har en modern och responsiv design som fungerar i alla enheter och webbläsare.
 
+### Teknik
+Tekniker
+
+Språk: Klientsidan: html5, javascript, css Serversidan: php
+
+Utvecklingsmiljö
+
+MAC OS X phpStorm (Xdebug) Vagrant (Ubuntu 14.04) php (Xdebug remote debugging enabled i utvecklingsmiljön) Apache2 Mysql Workbench
+
 Roy och Andreas
 Ett baskrav är ett krav på en väldigt hög nivå och innehåller inga detaljer. Sammantaget så skall baskraven lösa problemet i problembeskrivningen och man ska fokusera på det som gör den egna lösningen unik med hänsyn till liknande/konkurrerande lösningar.
