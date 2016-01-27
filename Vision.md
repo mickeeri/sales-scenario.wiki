@@ -14,7 +14,9 @@ Visionen skall hållas kort och "säljande".
 
 
 ### Användare/Målgrupp
-Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidra till att säljarna kan känna sig som ett team med delat intresse. De registrerade användarna har nytta av till experter för att själv kunna lyfta sig som säljare
+Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidra till att säljarna kan känna sig som ett team med delat intresse. De registrerade användarna har nytta av till experter för att själv kunna lyfta sig som säljare och bli ännu bättre.
+
+Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning via Google. Men för att nå Sales Scenario podcast måste man vara en inloggad användare.
 
 ### Intressenter
 
