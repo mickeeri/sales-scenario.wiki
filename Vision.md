@@ -33,7 +33,11 @@ Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning
 ### Teknik
 * Språk: 
   * Klientsidan: html5, javascript, css 
-  * Serversidan: PHP - Ramverk Laravel & Bibliotek jPlayer
+  * Serversidan: PHP
+  * Databas: MySQL
+* Ramverk/bibliotek
+  * Laravel ver 5.2
+  * jPlayer ver 2.9.2 (plugin till media spelaren)
 
 
 
