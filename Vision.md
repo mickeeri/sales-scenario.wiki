@@ -25,14 +25,14 @@ Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning
 
 ### Individuellt numrerade baskrav
 
-1. Podcasten på Sales Scenario har ett användarvänligt gränssnitt med modern design.
+1. Podcasten på Sales Scenario har ett användarvänligt gränssnitt och en enkel inlärningskurva.
 2. Sales Scenario har en användarvänlig administrationspanel för att kunna hantera podcasts och användare effektivt.
 3. En användare kan enkelt registrera/logga in för att nå Sales Scenario Podcast
 4. Applikationen har en modern och responsiv design som fungerar i alla enheter och webbläsare.
 
 ### Teknik
  * Språk: 
-Klientsidan: html5, javascript, css Serversidan: php
+   *Klientsidan: html5, javascript, css Serversidan: php
 
 Utvecklingsmiljö
 
