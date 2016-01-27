@@ -1,3 +1,12 @@
+### 27/1 2015
+_Frida frånvarande_
+* Erik och Mikael har satt upp systemet - använder sig av homestead
+* Alla behöver composer, vagrant och virtualbox, dokument med instruktioner delas på skype och github
+* Att bootstrap, eller icke bootstrap? Det är frågan ... (designen ska vara COOL, bt är likt allt annat)
+* Andréas och Roy har haft kundmöte - anteckningar finns på wiki
+* Genomgång av kraven
+* Diskussion om krav och dokumentation
+
 ###25/1 2015
 _Alla närvarande_
 * Brytpunkt för varje iteration - fredagar
