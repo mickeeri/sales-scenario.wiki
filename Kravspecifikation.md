@@ -111,4 +111,5 @@ Podcasten ska vara cool.
 |5-04|:warning:|:warning:|:grey_question:|
 |5-05|:warning:|:warning:|:grey_question:|
 |5-06|:warning:|:warning:|:grey_question:|
+|5-07|:warning:|:warning:|:grey_question:|
 |6-01|:warning:|:warning:|:grey_question:|
