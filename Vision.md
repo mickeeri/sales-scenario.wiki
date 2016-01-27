@@ -4,15 +4,18 @@ Visionen skall hållas kort och "säljande".
 * ca 1 A4
 * Referera till mer detaljerad information
 * Baskraven ska gärna vara s.k. "Unique Selling Points"
-** Speciellt i kommersiella mjukvaror
-** Även anpassade mjukvaror behöver dock ofta också säljas in på olika nivå.
+    - Speciellt i kommersiella mjukvaror
+    - Även anpassade mjukvaror behöver dock ofta också säljas in på olika nivå.
 * 3-10 baskrav
 ******************************************************************************************************************
 ## Bakgrund och problembeskrivning
 
+
 ## Användargrupper
 
+
 ## Intressenter
+
 
 ## Liknande/Konkurrerande system
 
