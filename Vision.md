@@ -19,17 +19,17 @@ Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidrar
 Administratören ska enkelt kunna lägga till nytt material.
 
 ### Intressenter
-Säljare som vill utvecklas och bli bättre
-Blivande säljare som vill lära sig mer
-Experter som delger sin kunskap
-Administratörer som uppdaterar innehållet
+* Säljare som vill utvecklas och bli bättre
+* Blivande säljare som vill lära sig mer
+* Experter som delger sin kunskap
+* Administratörer som uppdaterar innehållet
 
 ???
-Beställare Rebecca, Stefan
-Projektgruppsmedlemmar
-Andra interna avdelningar hos beställaren, tex pr-avd
-Leverantörer -tänker tex Binero om ökad trafik kan påverka kostnad osv.
-Projektledare och andra roller
+* Beställare Rebecca, Stefan
+* Projektgruppsmedlemmar
+* Andra interna avdelningar hos beställaren, tex pr-avd
+* Leverantörer -tänker tex Binero om ökad trafik kan påverka kostnad osv.
+* Projektledare och andra roller
 
 
 ### Liknande/Konkurrerande system
