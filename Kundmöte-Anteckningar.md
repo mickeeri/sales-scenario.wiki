@@ -1,4 +1,4 @@
-[Extra från kund ang. rättigheter mm.](https://drive.google.com/open?id=13vkcgNiE1YzOralIX8wkOyJA5U5_UbiT8SJw30h3h1o)
+[160126Extra från kund ang. rättigheter mm.](https://drive.google.com/open?id=13vkcgNiE1YzOralIX8wkOyJA5U5_UbiT8SJw30h3h1o)
 
 [Mötesprotokoll 160126 EXTRA KOMMENTARER](https://drive.google.com/open?id=13vkcgNiE1YzOralIX8wkOyJA5U5_UbiT8SJw30h3h1o)
 
