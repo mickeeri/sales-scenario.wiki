@@ -23,8 +23,7 @@ Applikationen skall fungera i senaste version av följande webbläsare
 * Chrome for Android
 * Opera
 
-Enkel navigation av applikationen  
-Podcasten ska vara cool.
+Applikationen ska vara användarvänligt och modern
 
 ###Pålitlighet
 * Applikationen skall ej krascha vid normal användning
