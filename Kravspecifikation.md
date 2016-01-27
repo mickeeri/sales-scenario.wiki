@@ -67,18 +67,10 @@ Podcasten ska vara cool.
 * 05: Användare kan lista alla experter
 * 06 :Användare kan sortera experter efter kunskapsområden
 
-**4. Inloggad expert** // Ej klart, stefan vill godkänna iaf
-* 01: Samma funktionalitet som inloggad user (se krav 2)
-* 02: Ändra profilbild
-* 03: Ändra länk till hemsida
-* 04: Expert skall kunna välja 3st kompetensområden
-* 05: Expert skall kunna ändra infotext om sig själv
-* 06: Kan ladda upp nya ljudfiler, ej aktiverat
+**4. Ej inloggad administratör (admin-panel)**
+* 01: Logga in med Epost och lösenord.
 
-**5. Ej inloggad administratör (admin-panel)**
-* 01: Logga in med användarnamn och lösenord.
-
-**6. Inloggad administratör**
+**5. Inloggad administratör**
 * 01: Skapa nya experter
 * 02: Kan ladda upp nya ljudfiler som kopplas till expert
 * 03: En ljudfil har en titel
@@ -86,6 +78,13 @@ Podcasten ska vara cool.
 * 05: Redigera användares profil
 * 06: Inaktivera/radera användare (ej bestämt)
 
+**6. Inloggad expert** // Ej klart, stefan vill godkänna iaf
+* 01: Samma funktionalitet som inloggad user (se krav 2)
+* 02: Ändra profilbild
+* 03: Ändra länk till hemsida
+* 04: Expert skall kunna välja 3st kompetensområden
+* 05: Expert skall kunna ändra infotext om sig själv
+* 06: Kan ladda upp nya ljudfiler, ej aktiverat
 
 
 ###Funktionella krav listade
