@@ -68,7 +68,6 @@ Podcasten ska vara cool.
 * 02: Inloggad användare kan använda ljudspelaren.
 * 03: Användare kan lista alla experter
 * 04 :Användare kan sortera experter efter kunskapsområden
-* 05 :Användare kan ansöka om att bli en expert
 
 **4. Ej inloggad administratör (admin-panel)**
 * 01: Logga in med Epost och lösenord.
@@ -103,7 +102,6 @@ Podcasten ska vara cool.
 |3-02|:warning:|:warning:|:grey_question:|
 |3-03|:warning:|:warning:|:grey_question:|
 |3-04|:warning:|:warning:|:grey_question:|
-|3-05|:warning:|:warning:|:grey_question:|
 |4-01|:warning:|:warning:|:grey_question:|
 |5-01|:warning:|:warning:|:grey_question:|
 |5-02|:warning:|:warning:|:grey_question:|
