@@ -1,8 +1,4 @@
-[Mötesprotokoll 160126 Bilaga ang.rättigheter mm.](https://drive.google.com/open?id=13vkcgNiE1YzOralIX8wkOyJA5U5_UbiT8SJw30h3h1o)
-
-[Mötesprotokoll 160126 EXTRA KOMMENTARER](https://docs.google.com/a/student.lnu.se/document/d/1aG3_aoA7tu742Cwr6x-j1olg3i1WF8Bc6c8E6Lxn-vc/edit?usp=sharing)
-
-[Mötesprotokoll 160126](https://drive.google.com/open?id=13vkcgNiE1YzOralIX8wkOyJA5U5_UbiT8SJw30h3h1o)
+[Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
 
 ### 21/1 2016
 Närvarande:
