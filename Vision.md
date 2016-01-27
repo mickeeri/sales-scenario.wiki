@@ -33,7 +33,7 @@ Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning
 ### Teknik
 * Språk: 
   * Klientsidan: html5, javascript, css 
-  * Serversidan: php
+  * Serversidan: PHP - Ramverk Laravel & Bibliotek jPlayer
 
 Utvecklingsmiljö
 
