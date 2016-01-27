@@ -19,7 +19,7 @@ Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidra 
 Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning via Google. Men för att nå Sales Scenario podcast måste man vara en inloggad användare.
 
 ### Intressenter
-
+??????????????????? ÄR inte detta målgrupp ovan // Andreas & Roy..
 
 ### Liknande/Konkurrerande system
 
