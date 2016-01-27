@@ -43,22 +43,6 @@ Det finns en rad podcasts som vänder sig till säljare, tex "The Advanced Selli
 2. Sales Scenario har en användarvänlig administrationspanel för att kunna hantera bloggradion och användare effektivt.
 3. En användare kan enkelt registrera sig/logga in för att nå Sales Scenario bloggradio.
 
-### Teknik
-* Språk: 
-  * Klientsidan: html5, javascript, css, Bootstrap för responsiv använding
-  * Serversidan: PHP
-  * Databas: MySQL
-* Ramverk/bibliotek
-  * Laravel ver 5.2
-  * jPlayer ver 2.9.2 (plugin till media spelaren)
-
-### Utvecklingsmiljö
-* Plattformsoberoende Vagrant (Homestead)
- * IDE: Phpstorm & Webstrom
- * Versionshantering med git/github
- * BIBLIOTEK FÖR TESTNING ????????????????
- * Testdeploy mot subdomän på webhotellet Binero.
-
 
 Roy och Andreas
 Ett baskrav är ett krav på en väldigt hög nivå och innehåller inga detaljer. Sammantaget så skall baskraven lösa problemet i problembeskrivningen och man ska fokusera på det som gör den egna lösningen unik med hänsyn till liknande/konkurrerande lösningar.
