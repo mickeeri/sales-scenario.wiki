@@ -35,9 +35,7 @@ Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning
   * Klientsidan: html5, javascript, css 
   * Serversidan: PHP - Ramverk Laravel & Bibliotek jPlayer
 
-Utvecklingsmiljö
 
-MAC OS X phpStorm (Xdebug) Vagrant (Ubuntu 14.04) php (Xdebug remote debugging enabled i utvecklingsmiljön) Apache2 Mysql Workbench
 
 Roy och Andreas
 Ett baskrav är ett krav på en väldigt hög nivå och innehåller inga detaljer. Sammantaget så skall baskraven lösa problemet i problembeskrivningen och man ska fokusera på det som gör den egna lösningen unik med hänsyn till liknande/konkurrerande lösningar.
