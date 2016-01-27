@@ -69,6 +69,15 @@ Vecka 11 Transition
 Vecka 12 Avslut
 * 2016-03-31 Deadline för slutinlämning
 
+###Projektets storlek
+Projektet kommer att bestå utav ca: 20st use cases och till en början beräknar vi att projektet kommer att bestå utav 3 modellklasser: 
+
+* User
+* Expert
+* Podcasts
+
+Vidare kommer applikation bestå utav 6st sidor.
+
 ### Kommunikationsplan
 Kommunikationsmedel som används i projektet är främst skype samt slack och även mail för privat kommunikation med varandra.
 Möten genom skype kommer ske med fasta datum.
@@ -93,4 +102,5 @@ Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken 
 De kundansvariga kommer att vara ansvariga för krav-insamling och kundkontakter. 
 Den testansvarige kommer att ansvara för att tester utförs samt dokumentation kring detta.
 Den tekniskt ansvarige kommer (förmodligen) få ansvara för att publiceringen kommer fungera; att vår applikation fungerar i kundens befintliga webb-hotell.
+
 
