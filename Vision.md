@@ -39,10 +39,10 @@ Det finns en rad podcasts som vänder sig till säljare, tex "The Advanced Selli
  
 ### Individuellt numrerade baskrav
 
-1. Bloggradion på Sales Scenario har ett användarvänligt gränssnitt och en enkel inlärningskurva.
+1. Bloggradion på Sales Scenario har ett användarvänligt och modernt gränssnitt med en enkel inlärningskurva.
 2. Sales Scenario har en användarvänlig administrationspanel för att kunna hantera bloggradion och användare effektivt.
 3. En användare kan enkelt registrera sig/logga in för att nå Sales Scenario bloggradio.
-4. Applikationen har en modern och responsiv design som fungerar i alla enheter och webbläsare.
+4. Applikationen har en responsiv design som fungerar i alla enheter och webbläsare.
 
 ### Teknik
 * Språk: 
