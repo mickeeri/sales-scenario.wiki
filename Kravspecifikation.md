@@ -21,6 +21,7 @@ Applikationen skall fungera i senaste version av följande webbläsare
 * iOS Safari
 * Android Browser
 * Chrome for Android
+* Opera
 
 Enkel navigation av applikationen  
 Podcasten ska vara cool.
@@ -99,9 +100,6 @@ Podcasten ska vara cool.
 |2-01|:warning:|:warning:|:grey_question:|
 |2-02|:warning:|:warning:|:grey_question:|
 |2-03|:warning:|:warning:|:grey_question:|
-|2-04|:warning:|:warning:|:grey_question:|
-|2-05|:warning:|:warning:|:grey_question:|
-|2-06|:warning:|:warning:|:grey_question:|
 |3-01|:warning:|:warning:|:grey_question:|
 |3-02|:warning:|:warning:|:grey_question:|
 |3-03|:warning:|:warning:|:grey_question:|
@@ -118,3 +116,6 @@ Podcasten ska vara cool.
 |6-01|:warning:|:warning:|:grey_question:|
 |6-02|:warning:|:warning:|:grey_question:|
 |6-03|:warning:|:warning:|:grey_question:|
+|6-04|:warning:|:warning:|:grey_question:|
+|6-05|:warning:|:warning:|:grey_question:|
+|6-06|:warning:|:warning:|:grey_question:|
