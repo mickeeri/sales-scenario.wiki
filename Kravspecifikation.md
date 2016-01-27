@@ -44,7 +44,6 @@ Podcasten ska vara cool.
 3. Applikationen har cache för att minnas en användare uppspelning som pausats eller avbrytits.
 4. Offline first.
 5. Trialfunktion som Premiumanvändare.
-6. Admin ska kunna redigera användare
 7. Ljudspelare minns historik för inloggad användare.
 8. Användare kan favoritmarkera experter.
 9. Expert kan ladda upp nya ljudfiler.
@@ -78,12 +77,15 @@ Podcasten ska vara cool.
 * 01: Skapa nya experter
 * 02: Kan ladda upp nya ljudfiler som kopplas till expert
 * 03: En ljudfil har en titel
-* 04: Redigera en experts profil
-* 05: Inaktivera användare
+* 04: Redigera en användares profil
+  * Epost, Lösenord
+* 05: Redigera en experts profil
+   * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text, ljudfil, ljudfil titel
+* 06: Admin ska kunna redigera användare
+* 07: Inaktivera användare
 
 **6. Expert**
-* 01: Kan inte göra någonting
-
+* 01: Samma funktionalitet som user (se punkt 3)
 
 ###Funktionella krav listade
 :warning: = Ej påbörjat/behandlat/delegerat
@@ -108,4 +110,5 @@ Podcasten ska vara cool.
 |5-03|:warning:|:warning:|:grey_question:|
 |5-04|:warning:|:warning:|:grey_question:|
 |5-05|:warning:|:warning:|:grey_question:|
+|5-06|:warning:|:warning:|:grey_question:|
 |6-01|:warning:|:warning:|:grey_question:|
