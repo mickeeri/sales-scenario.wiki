@@ -11,10 +11,10 @@ Visionen skall hållas kort och "säljande".
 ************************************************************************************
 
 ### Bakgrund och problembeskrivning
-
+Sales Scenario är en applikation där säljare kan följa sina mål, lyssna på bloggradio och ta kontakt med experter för tips och råd. Tidigare fanns appen endast till iPad men nu skall systemet göras mer tillgängligt genom en webbapplikation. 
 
 ### Användare/Målgrupp
-Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidra till att säljarna kan känna sig som ett team med delat intresse. De registrerade användarna har nytta av till experter för att själv kunna lyfta sig som säljare och bli ännu bättre.
+Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidra till att säljarna kan känna sig som ett team med ett delat intresse. De registrerade användarna har nytta av experter för att själv kunna lyfta sig som säljare och bli ännu bättre.
 
 Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning via Google. Men för att nå Sales Scenario Bloggradio måste man vara en inloggad användare.
 
