@@ -22,4 +22,5 @@ Visionen skall hållas kort och "säljande".
 ### Liknande/Konkurrerande system
 
 ### Individuellt numrerade baskrav
+Roy och Andreas
 Ett baskrav är ett krav på en väldigt hög nivå och innehåller inga detaljer. Sammantaget så skall baskraven lösa problemet i problembeskrivningen och man ska fokusera på det som gör den egna lösningen unik med hänsyn till liknande/konkurrerande lösningar.
