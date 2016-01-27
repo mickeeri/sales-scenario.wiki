@@ -1,4 +1,4 @@
-### Vision
+# Vision
 ************************************************************************************
 Visionen skall hållas kort och "säljande".
 * ca 1 A4
@@ -10,16 +10,16 @@ Visionen skall hållas kort och "säljande".
 
 ************************************************************************************
 
-## Bakgrund och problembeskrivning
+### Bakgrund och problembeskrivning
 
 
-## Användargrupper
+### Användargrupper
 
 
-## Intressenter
+### Intressenter
 
 
-## Liknande/Konkurrerande system
+### Liknande/Konkurrerande system
 
-## Individuellt numrerade baskrav
+### Individuellt numrerade baskrav
 Ett baskrav är ett krav på en väldigt hög nivå och innehåller inga detaljer. Sammantaget så skall baskraven lösa problemet i problembeskrivningen och man ska fokusera på det som gör den egna lösningen unik med hänsyn till liknande/konkurrerande lösningar.
