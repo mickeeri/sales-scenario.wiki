@@ -19,3 +19,9 @@ Risklistan skall kontinuerligt betas av och uppdateras. Gamla omhändertagna ris
     * Vi känner av med kund om det är möjligt att gå på php ist. för .net.
     * Vi inte lyckas integrera ljudfiler
     * Vi lyckas inte hosta applikationen publikt
+
+|Risk|Sannolikhet 1-5|konsekvens 1-5|Riskvärde s*k =|Riskåtgärd|
+|----|-------|------|-----------|-----------|
+|Hög inlärningskurva med Laravel|2|4|8|Lägga tid på tutorials|
+|Delegera arbetsuppgifter till alla|4|4|16|Gruppledare får delegera|
+|Fungerande lokal utvecklingsmiljö för pc och mac|2|5|19|Homebrew blir ett krav för samtliga|
