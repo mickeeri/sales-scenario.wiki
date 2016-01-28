@@ -14,7 +14,7 @@ Vill kunna genom en administratör panel:
 * Vill kunna marknadsföra sig genom bloggradion
 
 #### Säljare
-* Vill kunna lyssna på de olika experterna genom blogg radion.
+* Vill kunna lyssna på de olika experterna genom bloggradion.
 
 ## Riskkrav
 * Fungerande lokal utvecklingsmiljö för pc och mac.
@@ -71,7 +71,7 @@ Applikationen ska vara användarvänligt och modern
 * 03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
 * 04: Användare kan återställa lösenord med sin Epost
 
-**2. Blogg radio**
+**2. Bloggradio**
 * 01: Spela upp mp3 samt mp4 format
 * 02: Play/pause/stop ska finnas som val
 * 03: Bild och namn ska visas av experten
@@ -80,9 +80,9 @@ Applikationen ska vara användarvänligt och modern
 
 **3. Inloggad user**
 * 01: Användare kan redigera sin epost och lösenord
-* 02: Inloggad användare kan använda blogg radion.
-* 03: Användare kan lista alla experter i blogg radion
-* 04 :Användare kan sortera experter i blogg radion efter kunskapsområden
+* 02: Inloggad användare kan använda bloggradion.
+* 03: Användare kan lista alla experter i bloggradion
+* 04 :Användare kan sortera experter i bloggradion efter kunskapsområden
 
 **4. Ej inloggad administratör (admin-panel)**
 * 01: Logga in med Epost och lösenord.
