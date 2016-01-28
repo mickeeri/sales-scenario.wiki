@@ -32,6 +32,7 @@ På marknaden erbjuds utbildning och rådgivning till säljare via säljcoacher,
 
 
 **Förslag på bk 1 - Mer sammanfattat**
+
 BK 1: Användare skall genom ett användarvänligt, modernt gränssnitt kunna lyssna på podcasts från en rad berömda säljexperter.
 
 BK 1.1: Användare skall på ett enkelt sätt kunna skapa ett konto för att kunna logga in på tjänsten.
@@ -41,6 +42,7 @@ BK 1.2: Användare skall få en designmässigt tilltalande upplevelse av tjänst
 BK 2: Administratören av applikationen skall via en användarvänlig administrationspanel på ett effektivt sätt kunna hantera podcasts, säljexperter och användare.  
 
 **Förslag på bk - Kraven mer separerade**
+
 BK 1: Användare skall genom ett användarvänligt, modernt gränssnitt som fungera i mobil, surfplatta och datorer / på alla enheter / på alla skärmstorlekar.
 
 BK 2: Användaren kan lyssna på podcasts från en rad berömda säljexperter.
