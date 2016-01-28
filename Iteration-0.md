@@ -1,8 +1,6 @@
-**Analys av föregående iteration**
+# Iteration 0, Uppstart
 
-Finns ingen föregående.
-
-## Tidrapport (sammanlagda timmar för gruppen)
+### Tidrapport
 
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|----------:|----------:|
