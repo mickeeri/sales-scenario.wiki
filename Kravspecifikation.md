@@ -2,16 +2,30 @@
 
 :white_check_mark: = implementerade krav
 
-### Riskkrav
+## Primära aktörer
+
+#### Administratör
+Vill kunna genom en administratör panel:  
+* redigera text och bild smidigt och enkelt på webbsidan.
+* registrera nya experter samt ladda upp tillhörande ljudspår till dem.  
+* redigera eller inaktivera säljare och experter vid behov.  
+
+#### Expert
+* Vill kunna marknadsföra sig genom blogg radion
+
+#### Säljare
+* Vill kunna lyssna på de olika experterna genom blogg radion.
+
+## Riskkrav
 * Fungerande lokal utvecklingsmiljö för pc och mac.
 * Smidig ”deploying” mot den server som driftar applikation.
 * Hög inlärningskurva med Laravel.
 * Delegera arbetsuppgifter till alla.
 
-### Kompabilitet
+## Kompabilitet
 Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter smartphone, tablets, pc. Js förutsätts aktiverat för att nå samtliga funktioner.
 
-###Användbarhet
+## Användbarhet
 Applikationen skall fungera i senaste version av följande webbläsare
 * IE version
 * Edge
@@ -25,19 +39,19 @@ Applikationen skall fungera i senaste version av följande webbläsare
 
 Applikationen ska vara användarvänligt och modern
 
-###Pålitlighet
+## Pålitlighet
 * Applikationen skall ej krascha vid normal användning
 * Om fel inträffar skall användaren presenteras med ett bra meddelande
 * Notis om applikationen ej kan nå servern.
 
-###Prestanda
+## Prestanda
 * Applikationen ska svara snabbt vid sidförfrågan.
 
-###Supportability(Underhåll)
+## Supportability(Underhåll)
 * Admin panel som ger en enklare hantering av applikationen.
 * Laravel ger oss ett standardiserad arbetsgång för underlätta underhållning.
 
-###Framtida funktionalitet (ej i ordning)
+## Framtida funktionalitet (ej i ordning)
 1. Användare kan betala en summa för att bli premiumanvändare
 2. Premiumanvändare kan chatta med föreläsare.
 3. Applikationen har cache för att minnas en användare uppspelning som pausats eller avbrytits.
@@ -48,7 +62,7 @@ Applikationen ska vara användarvänligt och modern
 9. Expert kan ladda upp nya ljudfiler.
 
 
-###Funktionellakrav 
+## Funktionellakrav 
 
 **1. Ej inloggad användare**
 * 01: Registrera ny användare  
