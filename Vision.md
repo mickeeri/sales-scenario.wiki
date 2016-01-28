@@ -21,7 +21,8 @@ Beställare. Säljare och grundare av CRM Competence Europe AB som äger varumä
 Producerar podcasts som publiceras via applikationen. 
 
 ### Liknande/Konkurrerande system
-I dagsläget finns en applikation (Sales Scenario) för iPhone och iPad som har funktioner som säljstatistik, blog radio, chat-funktion mm. Men den lider av svårhanterad administration plus att en webblösning skulle nå fler användare. 
+I dagsläget finns en applikation (Sales Scenario) för iPad (och en enklare demo för iPhone) som har funktioner som säljstatistik, blog radio, chat-funktion mm. Men den lider av svårhanterad administration plus att en webblösning skulle nå fler användare. 
+
 Det finns en rad podcasts som vänder sig till säljare, tex "The Advanced Selling Podcast" och "Salesman Podcast".
 På marknaden erbjuds utbildning och rådgivning till säljare via säljcoacher, kurser, seminarium mm. De flesta vänder sig till ett företags säljavdelning i stort, och inte direkt till den enskilde säljaren. Sales Scenario siktar istället på att ge rådgivning och inspiration på helt personlig basis.
  
