@@ -27,3 +27,4 @@ Risklistan skall kontinuerligt betas av och uppdateras. Gamla omhändertagna ris
 |Fungerande lokal utvecklingsmiljö för pc och mac|2|5|19|Homestead blir ett krav för samtliga|
 |Projekttimmar 20 tim/individ ej uppnått|?|?|?|?:|
 |Backup på producerat mtrl/individ (skötsam versionshantering)|?|?|?|
+|Felakktiga tidsskattningar|?|?|?|
