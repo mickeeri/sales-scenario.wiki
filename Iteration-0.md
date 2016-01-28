@@ -12,7 +12,7 @@ Finns ingen föregående.
 | |Div. påläsning kring projekt mm|Klart||41|
 | |Första kundkontakt|Klart||1|	
 | |Kundkontakt för planering av teknik m.m|Klart||2|
-| |Dokumentation|Påbörjat||2|
+| |Dokumentation|Påbörjat||10|
 | | **Summa:**|||**90**|
 | | **Tid sedan föregående iteration:**|||**0**|
 | | **Tid totalt i projektet:**|||**90**|
