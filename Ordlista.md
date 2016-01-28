@@ -1,1 +1,1 @@
-Blogg-radio = podcast?
+Bloggradio = Podcast 
