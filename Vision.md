@@ -10,10 +10,12 @@ Visionen skall hållas kort och "säljande".
 
 ************************************************************************************
 
-### Bakgrund och problembeskrivning
-Sales Scenario är en applikation där säljare kan följa sina mål, lyssna på bloggradio och ta kontakt med experter för tips och råd. Sales Scenario finns idag på en begränsad marknad som app för Ipad. Nu ska steget tas att utveckla en webbapplikation för att nå fler säljare och ge dem inspiration och stöd. En bloggradio ska lanseras där säljare kan lyssna på olika experters råd och tips för att lyfta deras peronliga säljmål. I en förlängning ska även en säljare kunna ta kontakt med en expert för att få personlig rådgivning. Adminstrationen av applikationen ska även bli enklare än vad den är idag. En attraktiv design ska också tas fram. Webblösningen kommer att finnas öppen att nå via exempelvis genom en sökning via Google. Men för att nå Sales Scenario Bloggradio måste man vara en inloggad användare.
+### Bakgrund och problembeskrivning 
+?döpa om t idébeskrivning
+Sales Scenario är en applikation där säljare kan följa sina mål, lyssna på bloggradio och ta kontakt med experter för tips och råd. Sales Scenario finns idag på en begränsad marknad som app för Ipad. Nu ska steget tas att utveckla en webbapplikation för att nå fler säljare och ge dem inspiration och stöd. En bloggradio ska lanseras där säljare kan lyssna på olika experters råd och tips för att lyfta deras peronliga säljmål. I en förlängning ska även en säljare kunna ta kontakt med en expert för att få personlig rådgivning. Adminstrationen av applikationen ska även bli enklare än vad den är idag. En attraktiv design ska också tas fram. Webblösningen kommer finnas publikt publicerad på nätet och gå att nå till exempel via Google. Men för att nå Sales Scenario Bloggradio måste man vara en inloggad användare.
 
 ### Användare/Målgrupp
+???Bör vi lägga t mer om varje anvgrupp, typ ålder, intressen mm
 Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidrar till att säljarna kan känna sig som ett team med ett delat intresse. De registrerade användarna har nytta av experter för att själv kunna lyfta sig som säljare och bli ännu bättre.
 
 Administratören ska enkelt kunna lägga till nytt material.
