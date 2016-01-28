@@ -11,7 +11,7 @@ Vill kunna genom en administratör panel:
 * redigera eller inaktivera säljare och experter vid behov.  
 
 #### Expert
-* Vill kunna marknadsföra sig genom blogg radion
+* Vill kunna marknadsföra sig genom bloggradion
 
 #### Säljare
 * Vill kunna lyssna på de olika experterna genom blogg radion.
