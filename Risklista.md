@@ -25,3 +25,4 @@ Risklistan skall kontinuerligt betas av och uppdateras. Gamla omhändertagna ris
 |Hög inlärningskurva med Laravel|2|4|8|Lägga tid på tutorials|
 |Delegera arbetsuppgifter till alla|4|4|16|Gruppledare får delegera|
 |Fungerande lokal utvecklingsmiljö för pc och mac|2|5|19|Homestead blir ett krav för samtliga|
+|Projekttimmar 20 tim/individ ej uppnått|2|5|10|?:|
