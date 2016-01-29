@@ -22,7 +22,7 @@
 
 13. I projektet finns en fil `.env.example`. Kopiera och döp om den till till bara `.env`. 
 
-14. Fältet `DB_HOST` ska vara `homestad.app`. Fälet `APP_KEY` ska också ändras till ett hemligt värde som alla i gruppen har gemensamt. 
+14. Fältet `DB_HOST` ska vara `homestead.app`. Fälet `APP_KEY` ska också ändras till ett hemligt värde som alla i gruppen har gemensamt. 
 
 15. Logga in i den virituella maskinen genom att skriva `vagrant shh`.
 
