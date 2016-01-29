@@ -57,12 +57,24 @@ Vecka 3 Uppstart
 
 Vecka 4 – 5 Inception				
 * 2016-02-05 Inception Major Milestone 
+    * Vision signerad av kund och alla projektintressenter är överrens
+    * Stora tekniska risker undanröjda
+    * Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser
+    * Skicka material till referentgrupp för Inception
 
 Vecka 6 – 7 Elaboration
 * 2016-02-19 Elaboration Major Milestone
+    * Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen.
+    * Alla tekniska risker undanröjda
+    * Rutiner för testning fastställda
+    * Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen.
+    * Skicka material till referentgrupp för Elaboration
 
 Vecka 8 – 10 Construction
 * 2016-03-11 Construction Major Milestone
+    * Mjukvaran utvecklad och färdig för slutleverans.
+    * Tillvägagångssätt för slutleverans överrenskommen med kund.
+    * Maila referentgrupp material för Construction
 
 Vecka 11 Transition
 
