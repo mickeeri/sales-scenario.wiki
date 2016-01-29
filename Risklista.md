@@ -28,3 +28,12 @@ Risklistan skall kontinuerligt betas av och uppdateras. Gamla omhändertagna ris
 |Projekttimmar 20 tim/individ ej uppnått|?|?|?|?:|
 |Backup på producerat mtrl/individ (skötsam versionshantering)|?|?|?|
 |Felakktiga tidsskattningar|?|?|?|
+
+|Id|Prio|Risk|Sannolikhet 1-5|konsekvens 1-5|Riskvärde s*k =|Riskåtgärd|Kommentar|status|
+|----|----|----|---------|-------|-------|-----------|----|----|
+|1 |10  |Hög inlärningskurva med Laravel|2|4|8|Lägga tid på tutorials|?|?|
+|1 |10  |Hög inlärningskurva med Laravel|2|4|8|Lägga tid på tutorials|?|?|
+
+
+
+
