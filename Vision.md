@@ -38,6 +38,9 @@ I dagsläget finns en applikation (Sales Scenario) för iPad (och en enklare dem
 
 Det finns en rad podcasts som vänder sig till säljare, tex "The Advanced Selling Podcast" och "Salesman Podcast".
 På marknaden erbjuds utbildning och rådgivning till säljare via säljcoacher, kurser, seminarium mm. De flesta vänder sig till ett företags säljavdelning i stort, och inte direkt till den enskilde säljaren. Sales Scenario siktar istället på att ge rådgivning och inspiration på helt personlig basis.
+
+**Enl kund**
+_Vi hade även en diskussion kring konkurrerande system och vi känner inte till något i dagsläget. Det finns en del communities för säljare typ Salesbook.se och på LinkedIn men ingen av dem erbjuder podcasts med närheten till ”de stora experterna” (eller den typ av konsultation vi kommer erbjuda i framtiden)._
  
 ### Baskrav
 1. Bloggradion på Sales Scenario har en enkel inlärningskurva och ett användarvänligt, modernt, och responsivt gränssnitt som fungerar i alla enheter och webbläsare.
