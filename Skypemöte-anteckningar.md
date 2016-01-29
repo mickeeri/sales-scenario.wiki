@@ -1,3 +1,27 @@
+### 29/1 2015
+_Alla närvarande_
+* Ingen ändrar tiden i iterationsplanerina i efterhand
+* Mikael är ansvarig för tiden i dokumentet med iterationsplanen
+* Frida fixar iterationssidorna i wikin
+* Vi ska göra en burndown chart - alla bör veta vad det är - kolla detaljer om det på **handledarmötet** måndag
+* Vision: ett bra utkast klart
+* Vision: Baskrav - designen är väldigt viktig, så det bör stå som ett separat baskrav
+* Vision: Visa för handledare på måndag
+* Vision: Mikael, Frida och Matilda ansvarar för att jobba igenom dokumentet igen
+* Kravspec: Viktigt att separera vad vi hinner göra och vad som är framtida krav tydligt
+* Risklista: Föra in gamla risker som redan är eliminerade
+* Andréas och Roy sätter sig med risklistan efter mötet
+* Möte: Lita på att ansvariga gör det de ska, allt behöver inte tas upp med stora gruppen
+* Sjukdom: Om du känner att du är sjuk och det påverkar din förmåga att slutföra dina uppgifter så pinga alla på Slack
+* Frida skriver iterationssammanfattning för denna veckan, Erik för förra veckan
+* Erik är tekniskt ansvarig
+* Matilda är testansvarig
+* Alla funderar på de ansvarigas roller och vad som förväntas av dem? Respektive ansvariga skriver om sin roll inför **mötet på måndag**
+* Erik har gjort en enkel mockup på interaktionsdesign - skickar till kundansvariga
+* Kundmöte om design och interaktionsdesign på måndag
+* Ny iterationsplan skrivs
+* Nästa möte **måndag kl 10**
+
 ### 27/1 2015
 _Frida frånvarande_
 * Erik och Mikael har satt upp systemet - använder sig av homestead
