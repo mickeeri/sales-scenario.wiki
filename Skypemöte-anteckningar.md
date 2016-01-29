@@ -20,7 +20,7 @@ _Alla närvarande_
 * Erik har gjort en enkel mockup på interaktionsdesign - skickar till kundansvariga
 * Kundmöte om design och interaktionsdesign på måndag
 * Ny iterationsplan skrivs
-* Nästa möte **måndag kl 10**
+* Nästa möte **måndag kl 9.45**
 
 ### 27/1 2015
 _Frida frånvarande_
