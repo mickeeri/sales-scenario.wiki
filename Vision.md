@@ -4,6 +4,19 @@
 Sales Scenario är en applikation där säljare kan följa sina mål, lyssna på bloggradio och ta kontakt med experter för tips och råd. Sales Scenario finns idag på en begränsad marknad som applikation för iPhone och iPad. Nu ska steget tas att utveckla en webbapplikation för att nå fler säljare och ge dem inspiration och stöd. En bloggradio ska lanseras där säljare kan lyssna på olika experters råd och tips för att lyfta deras peronliga säljmål. I en förlängning ska även en säljare kunna ta kontakt med en expert för att få personlig rådgivning. Adminstrationen av applikationen ska även bli enklare än vad den är idag. En attraktiv design ska också tas fram. Webblösningen kommer finnas publikt publicerad på nätet och gå att nå till exempel via Google. För att nå Sales Scenario Bloggradio måste man vara en inloggad användare.
 Applikationen riktar sig mot säljare över hela världen. Sales Scenario bidrar till att säljarna kan känna sig som ett team med ett delat intresse. De registrerade användarna har nytta av experter för att själv kunna lyfta sig som säljare och bli ännu bättre.
 
+
+***
+_**Förslag till alternativ inledning som inte upprepar baskraven och beskriver mer vad Sales Scenario är**_
+
+Sales Scenario är ett varumärke som ägs av CRM Competence Europe AB som under 2016 kommer att etableras som ett amerikanskt bolag. I samband med det är målet att lansera ett Community där säljare kan få råd och tips från experter för att blir bättre och vinna fler affärer. 
+
+I dagsläget finns en applikation till iPad och en enklare demo till iPhone, men enligt Sales Scenario avviker denna från vad som önskas och de har därför valt att börja om från grunden. 
+
+Målet är att nå ut till fler människor och på så sätt locka investerare och säljexperter till projektet. Ett första steg för att nå detta mål, och syftet för detta mjukvaruutvecklingsprojekt är att skapa en plattformsoberoende webbplats för bloggradio (podcasts), där säljare kan utvecklas genom att lyssna på kända säljexperter. Nedan beskrivs i korta drag hur vi föreställer oss användarna och de grundläggande kraven för en sådan tjänst.  
+
+***
+
+
 ### Användargrupper
 **Säljare**
 Fristående säljare, god datorvana, känner till systemet hyfsat, är vana och villiga att använda det  
