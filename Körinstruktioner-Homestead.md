@@ -10,9 +10,9 @@
 
 7. Kör `composer install`. Du behöver ha [Composer](https://getcomposer.org/download/) installerat. 
 
-8. Skapa en Homestead.yaml-fil med `vendor\bin\homestead make` i Windows och `php vendor/bin/homestead make` på mac. 
+8. Skapa en Homestead.yaml-fil med `vendor\bin\homestead make` i Windows och `php vendor/bin/homestead make` på mac. OBS i windows måste kommandotolken (cmd) användas. Övriga kommandon körs nog bäst i git bash. 
 
-9. Öppna filen "C:\Windows\System32\drivers\etc\hosts" i Windows, "/etc/hosts i mac". Öppna den som admin i notepad eller liknande. 
+9. Öppna filen "C:\Windows\System32\drivers\etc\hosts" i Windows, "/etc/hosts i mac". Öppna den som admin i notepad eller liknande.
 
 10. Längst ner, lägg till: "192.168.10.10  homestead.app"
 
