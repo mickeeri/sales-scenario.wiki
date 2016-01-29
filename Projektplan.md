@@ -105,10 +105,10 @@ Slacks syfte är att få realtids uppdateringar genom github samt kommunikation 
 Vi bestämde rollfördelning för kund-/kravansvariga samt projektledare direkt när vi började. Vi har valt att ha två personer som delar ansvaret för respektive roll. Vi tänker oss att det är mindre sårbart vid eventuell frånvaro. Då Roy är med både som kund-/kravansvarig och som projektledare tänker vi även att det ger en närmare koppling mellan projektledning och kund.
 Vi diskuterade kring övriga ansvarsområden och uppdelning i projektgruppen och kom fram till att vi inte ville spika något förrän vi var klara med upplägget av det praktiska arbetet. Vi diskuterade även kring att övriga roller kunde rotera under arbetets gång.
 
-Projektledare: Sofia Johansson & Roy Nilsson
-Testansvarig: Matilda Ingman
-Tekniskt-ansvarig: Erik Hamrin
-Kund/Kontakt: Andréas Anemyr & Roy Nilsson
+Projektledare: Sofia Johansson & Roy Nilsson  
+Testansvarig: Matilda Ingman  
+Tekniskt-ansvarig: Erik Hamrin  
+Kund/Kontakt: Andréas Anemyr & Roy Nilsson  
 
 ### Ansvarsfördelning
 Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken innebär det: att fördela arbetsuppgifter, att se till att varje iterations uppgifter blir utförda och att all dokumentation är up-to-date.
