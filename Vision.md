@@ -12,7 +12,7 @@ Sales Scenario är ett varumärke som ägs av CRM Competence Europe AB som under
 
 I dagsläget finns en applikation till iPad och en enklare demo till iPhone, men enligt Sales Scenario avviker denna från vad som önskas och de har därför valt att börja om från grunden. 
 
-Målet är att nå ut till fler människor och på så sätt locka investerare och säljexperter till projektet. Ett första steg för att nå detta mål, och syftet för detta mjukvaruutvecklingsprojekt är att skapa en plattformsoberoende webbplats för bloggradio (podcasts), där säljare kan utvecklas genom att lyssna på kända säljexperter. Nedan beskrivs i korta drag hur vi föreställer oss användarna och de grundläggande kraven för en sådan tjänst.  
+Målet är att nå ut till fler människor och på så sätt locka investerare och säljexperter till projektet. Ett första steg för att nå detta mål, och syftet för detta mjukvaruutvecklingsprojekt är att skapa en plattformsoberoende webbplats för bloggradio (podcasts), där säljare kan utvecklas genom att lyssna på kända säljexperter. Nedan beskrivs i korta drag hur vi föreställer oss användarna och dem grundläggande kraven för en sådan tjänst.  
 
 ***
 
