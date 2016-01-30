@@ -12,6 +12,7 @@
 * Leverans till kund
 * Kontinuerligt arbete med dokumentation (kravspecifikation, projektplan, risklista, tidsrapporter)
 * Iterationsplan
+
 #### Inception Major Milestone
 * Vision signerad av kund och alla projektintressenter är överrens
 * Stora tekniska risker undanröjda
