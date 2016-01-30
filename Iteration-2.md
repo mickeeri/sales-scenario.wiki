@@ -14,7 +14,7 @@ Denna iteration har Frida, Matilda och Sofia haft frånvaro, vilket till viss de
 * Implementationen fortsätter, fokusera på att undersöka teknisk storlek och genomförbarhet, undersök en möjligt mjukvaruarkitektur
 * Testspecifikation påbörjas
 * Systemtest och testrapport
-* Leverans till kund
+* Veckoleverans till kund
 * Kontinuerligt arbete med dokumentation (kravspecifikation, projektplan, risklista, tidsrapporter)
 * Iterationsplan
 
