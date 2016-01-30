@@ -45,3 +45,5 @@ Denna iteration har Frida, Matilda och Sofia haft frånvaro, vilket till viss de
 | |Summa|140| |
 | |Tid sedan föregående iteration| |227|
 | |Tid totalt i projektet| |xx|
+
+Detaljerad tidsrapport finns i externt dokument
