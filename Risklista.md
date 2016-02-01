@@ -2,17 +2,6 @@
 ### Bevakningsstrategi, hur kan vi bevaka denna risk, vem är ansvarig?
 Kontrolera risklistan vid varje möte. Ansvaret ligger på projektledare att det tas upp
 
-
-
-
-
-
-
-
-
-
-
-
 |Id|Risk|Sannolikhet 1-5|konsekvens 1-5|Riskvärde s*k =|Riskåtgärd|Kommentar|status|
 |----|----|---------|-------|-------|-----------|----|----|
 |1|Hög inlärningskurva med Laravel|2|4|8|Lägga tid på tutorials och dela med kunskap| |pågående|
