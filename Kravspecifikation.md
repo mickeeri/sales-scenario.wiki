@@ -98,7 +98,7 @@ Applikationen ska vara användarvänligt och modern
 * 07: Inaktivera användare
 
 **6. Expert**
-* 01: Samma funktionalitet som user (se punkt 3)
+* 01: Har ingen funktionalitet.
 
 ###Funktionella krav listade
 :warning: = Ej påbörjat/behandlat/delegerat
