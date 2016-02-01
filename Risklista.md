@@ -9,6 +9,6 @@ Kontrolera risklistan vid varje möte.
 |3|Fungerande lokal utvecklingsmiljö för publicerings |1|5|5|Projektledare får större ansvar||pågående|
 |4|Skötsam versionshantering på git|2|2|10|Teknisk ansvarig får hantera git||pågående|
 |5|Bristfällig itterationsplanering|4|1|4|Lägg extra tid på iterations planering||pågående|
-|6|Vi lyckas inte hosta applikationen publikt|1|5|5||Lyckad hosting med Laravel avklarad|pågående|
+|6|Vi lyckas inte hosta applikationen publikt|1|5|5|Teknisk-ansvarig får mer tid till hostning|Lyckad hosting med Laravel avklarad|pågående|
 
 
