@@ -1,3 +1,13 @@
+### 1/2 2015
+_Alla närvarande_
+_Eventuellt missades någon anteckning pga omstart av datorn  - fyll gärna på om jag glömt något_
+* Risk: Fastna i dokumentationsträsket
+* Kund har skickat logotyp i eps-format, läggs i git under dagen
+* Närvaroplikt på fredag kl 9 när tidigare grupp redovisar
+* Ge och få feedback nästa vecka
+* Ansvarsroller genomgådda
+* **Nästa möte onsdag kl 13**
+
 ### 29/1 2015
 _Alla närvarande_
 * Ingen ändrar tiden i iterationsplanerina i efterhand
