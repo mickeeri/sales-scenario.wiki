@@ -1,6 +1,6 @@
  
 ### Bevakningsstrategi, hur kan vi bevaka denna risk, vem är ansvarig?
-Kontrolera risklistan vid varje möte.
+Kontrolera risklistan vid varje möte. Ansvaret ligger på projektledare att det tas upp
 
 |Id|Risk|Sannolikhet 1-5|konsekvens 1-5|Riskvärde s*k =|Riskåtgärd|Kommentar|status|
 |----|----|---------|-------|-------|-----------|----|----|
