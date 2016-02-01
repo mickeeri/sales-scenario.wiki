@@ -11,3 +11,11 @@ Rebecca - Stefan - Roy - Andréas
 * diverse inloggnings uppgifter kommer på mail
 * Befintligt grafsik profil finns. - utlovat mailas 21 jan - placeras i docs
 * Inbjudan fr. kund hälsa på 28/1 14:30, inbjudan finns http://www.crmcompetence.se/ 
+
+### 1/2 2016
+Närvarande:
+Rebecca - Stefan - Roy - Andréas
+* Framtid funktionalitet, klick räknare för säljare.
+* Extremt nöjda med mockupen
+* Rebecca slutar :(
+* De gillar bilden player 2.1 (Rund play/pause knapp)
