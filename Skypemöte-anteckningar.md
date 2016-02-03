@@ -1,4 +1,21 @@
-### 1/2 2015
+### 3/2 2016
+_Alla närvarande_
+* Mail från Rebecka ang fredagspresentation med leverans kl 14.30
+* Tester: PHP unit (Erik och Andréas har erfarenhet)
+* Tester: Gör en dokumentmall
+* Tester: Skriv manuella tester t.ex. "Det går ej att logga in i adminpanelen utan adminrättigheter"
+* Mikael, Matilda och Roy sätter sig med tester imorgon kl 13
+* Risklista: Diskussion om risker, skriv alla risker negativt ("Orättvist arbete" istället för "rättvist arbete")
+* Risklistan kommer ta mer tid än vad vi planerat denna vecka
+* Vision: komplettera med försättsblad. Frida färdigställer
+* Vi har fått mail från gruppen som ska referera oss, Erik svarar att vi skickar materialet på fredag
+* Product backlog - diskussion om dess upplägg
+* Product backlog - Viktigt att vi följer samma upplägg och fyller i alla fält när vi lägger till i product backlog
+* Sofia sätter prioritet i product backlog
+* Erik och Roy fixar mjukvaruarkitektur
+* Alla fyller i enheter i dagordningsdokumentet
+
+### 1/2 2016
 _Alla närvarande_
 _Eventuellt missades någon anteckning pga omstart av datorn  - fyll gärna på om jag glömt något_
 * Risk: Fastna i dokumentationsträsket
@@ -8,7 +25,7 @@ _Eventuellt missades någon anteckning pga omstart av datorn  - fyll gärna på 
 * Ansvarsroller genomgådda
 * **Nästa möte onsdag kl 13**
 
-### 29/1 2015
+### 29/1 2016
 _Alla närvarande_
 * Ingen ändrar tiden i iterationsplanerina i efterhand
 * Mikael är ansvarig för tiden i dokumentet med iterationsplanen
@@ -32,7 +49,7 @@ _Alla närvarande_
 * Ny iterationsplan skrivs
 * Nästa möte **måndag kl 9.45**
 
-### 27/1 2015
+### 27/1 2016
 _Frida frånvarande_
 * Erik och Mikael har satt upp systemet - använder sig av homestead
 * Alla behöver composer, vagrant och virtualbox, dokument med instruktioner delas på skype och github
@@ -41,7 +58,7 @@ _Frida frånvarande_
 * Genomgång av kraven
 * Diskussion om krav och dokumentation
 
-###25/1 2015
+###25/1 2016
 _Alla närvarande_
 * Brytpunkt för varje iteration - fredagar
 * Diskussioner om tidsrapportering och hur vi ska dela upp den
@@ -66,7 +83,7 @@ _Alla närvarande_
 * Mikael fixar dokument för tidsrapportering
 * Risk: långa möten - vi försöker förebygga genom planering och medvetenhet. Naturligt att möten blir längre i början
 
-####22/1 2015
+####22/1 2016
 _Mikael frånvarande_
 * Sofia är dokumentationsansvarig
 * Vad är en kommunikationsplan?
@@ -89,7 +106,7 @@ _Mikael frånvarande_
 * Alla kikar på någon tutorial om Laravel och börjar bekanta sig med det
 * Nästa möte måndag kl 9.45 (inför möte med handledare)
 
-###20/1 2015
+###20/1 2016
 _Alla Närvarande_
 * Matilda är ansvarig att föra anteckningar till wikin
 * Sofia och Roy är projektledare
@@ -103,7 +120,7 @@ _Alla Närvarande_
 * Fasta mötestider: **onsdag kl 10** och **fredag kl 13** + handledning (handledare mailar om tid)
 * Nästa möte fredag kl 13
 
-###19/1 2015
+###19/1 2016
 _Sofia och Frida frånvarande_
 
 * Vi presenterar oss för varandra
