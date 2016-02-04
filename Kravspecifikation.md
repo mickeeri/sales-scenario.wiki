@@ -62,7 +62,7 @@ Applikationen ska vara användarvänligt och modern
 9. Expert kan ladda upp nya ljudfiler.
 
 
-## Funktionellakrav 
+## Funktionella krav 
 
 **1. Ej inloggad användare**
 * 01: Registrera ny användare  
