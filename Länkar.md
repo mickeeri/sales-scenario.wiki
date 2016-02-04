@@ -7,3 +7,5 @@
 [Tidrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
 
 [Iterativ mjukvaruutveckling LNU 2013](https://coursepress.lnu.se/kurs/iterativ-mjukvaruutveckling-ht13/)
+
+[Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
