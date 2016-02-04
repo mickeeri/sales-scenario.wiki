@@ -14,9 +14,12 @@ https://docs.google.com/document/d/12YXIYxiQpARsV1KAs28c30gm0hvcVhgrClsh0txpOfE/
 Automatiska tester kommer finnas från en länk här till google excell
 
 Nedanför är ett exempel på hur det kommer ser ut i excell
+
 |Test ID|Testdata|Metod namn|Kommentar|Resultat|
 |----|-------|------|-----------|-----------|
-|2-01|Slumpad testdata|Check_if_user_can_register()|Körs samtidigt som första testet|Godkänt|
-|1-01|username: Roy, password: 1234|Check_if_user_can_login() |artificiell användare skapad med Testdummy|Godkänt|
+|2-01|Slumpad testdata|Check_if_user_can_register()|artificiell data med faker|Godkänt|
+|1-01|username: Roy, password: 1234|Check_if_user_can_login() |Körs samtidigt som första testet|Godkänt|
+
+
 
 
