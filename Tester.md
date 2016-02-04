@@ -15,5 +15,5 @@ https://docs.google.com/document/d/12YXIYxiQpARsV1KAs28c30gm0hvcVhgrClsh0txpOfE/
 |Test ID|Testdata|Metod namn|Kommentar|Resultat|
 |----|-------|------|-----------|-----------|
 |1-01|Slumpad testdata|Check_if_user_can_login() |artificiell användare skapad med Testdummy|Godkänt|
-|1-01|stats table default värdern|Check_if_user_can_register()|Körs samtidigt som första testet|Godkänt|
+|2-01|Slumpad testdata|Check_if_user_can_register()|Körs samtidigt som första testet|Godkänt|
 
