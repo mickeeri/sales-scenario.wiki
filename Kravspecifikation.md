@@ -84,7 +84,7 @@ Applikationen ska vara användarvänligt och modern
 * 03: Användare kan lista alla experter i bloggradion
 * 04 :Användare kan sortera experter i bloggradion efter kunskapsområden
 
-**4. Ej inloggad administratör (admin-panel)**
+#### 4. Ej inloggad administratör (admin-panel)
 * 01: Logga in med Epost och lösenord.
 
 **5. Inloggad administratör**
