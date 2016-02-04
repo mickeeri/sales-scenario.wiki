@@ -12,6 +12,6 @@
 
 [Risklista](https://github.com/rn222cx/1DV411_Grupp3/wiki/Risklista)
 
-[Testrapport](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)
+[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)
 
 [Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)
