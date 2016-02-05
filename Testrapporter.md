@@ -1,4 +1,4 @@
-## Iteration 3
+## Iteration 2
 **Datum:** 2016-02-05
 
 
@@ -6,16 +6,21 @@
 
 **Befintliga manuella tester**: test id m1 - m5
 
-
 #### Systemtest
 Länk eller bild på veckans skärmdump
 
 #### Testmiljö
-(OBS endast exempel text)  
-Testerna är testade i samtliga webbläsare från kraven och fungerar prima.  
-Android fungerar fin fint men iphone är admin panelen bedrövlig  
-Test M3 ser konstig ut med ipad  
+Mac
+* Chrome ver.48.0
 
+PC
+* Chrome ver.48.0
+* Firefox ver.?
+
+Android Nexus 6.0
+* Chrome ver.48.0
+
+Listade tester fungerar som planerat
 
 #### Analys
 Samtliga tester fungerar som planerat  
