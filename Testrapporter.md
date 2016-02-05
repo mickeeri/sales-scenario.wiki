@@ -14,10 +14,11 @@ Länk eller bild på veckans skärmdump
 (OBS endast exempel text)
 Testerna är testade i samtliga webbläsare från kraven och fungerar prima.
 Android fungerar fin fint men iphone är admin panelen bedrövlig
+Test M3 ser konstig ut med ipad
 
 
 #### Analys
-Samtliga tester fungerar som planerat
+Samtliga tester fungerar som planerat  
 Test M2 fungerar ej
 
 ## Iteration 4
