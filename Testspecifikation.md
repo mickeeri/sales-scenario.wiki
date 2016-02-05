@@ -18,7 +18,7 @@ Exempel på lyckat test gällande registrering av användare visas nedan.
 
 De tre ensamma punkterna över texten "Time:" har en betydelse, varje punkt indikerar lyckat test och vid misslyckat test indikeras ett rött "F" eller "E" istället för punkt samt ett felmeddelande.
 
-Automatiska tester kommer att finnas från en länk här till google excell
+Länk till automatiska tester inkluderat med manuella https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=1320472906
 
 
 
