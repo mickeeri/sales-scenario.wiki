@@ -13,6 +13,9 @@ Länk eller bild på veckans skärmdump
 Testerna är testade i samtliga webbläsare från kraven och fungerar prima.
 Android fungerar fin fint men iphone är admin panelen bedrövlig
 
+#### Analys
+Samtliga tester fungerar som planerat
+
 ## Iteration 4
 **Datum:** 2016-02-12
 
@@ -27,3 +30,5 @@ Länk eller bild på veckans skärmdump
 (OBS endast exempel text)
 Allt är kaos
 
+#### Analys
+Samtliga tester fungerar som planerat
