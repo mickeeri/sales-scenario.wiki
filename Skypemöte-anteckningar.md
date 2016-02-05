@@ -1,3 +1,15 @@
+### 5/2 2016
+_Alla närvarande_
+* Allt klart i inceptionfasen, bra jobbat!
+* Tester: Sortera tester bättre
+* Vy 8 klar visuellt och integrerad med uppspelning av ljudfiler
+* Roy och Matilda gör en karta över routes
+* Tidsplanen, ska varje litet delmoment få en egen tidsplan, eller ska de buntas ihop?
+* Matilda fortsatt testansvarig
+* Mikael, Matilda och Andréas fixar peer review
+* När vi har leverans i andra kursen är det lika bra att planera färre timmar i projektet
+* Dokumentation: Hur vill vill vi ha den? Kan vi optimera den mera? Dokumenterar vi för vår skull, eller för att vi måste?
+
 ### 3/2 2016
 _Alla närvarande_
 * Mail från Rebecka ang fredagspresentation med leverans kl 14.30
