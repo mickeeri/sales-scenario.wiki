@@ -46,7 +46,7 @@ Testfallet undersöker om det går att göra en enkel inloggning och nå adminis
 
 ## Testfall m3: Inloggning som administratör med felaktiga uppgifter
 
-#### Beskrivning 
+### Beskrivning 
 Testfallet undersöker vad som händer om man använder felaktiga inloggningsuppgifter i inloggningen till administratörspanelen. 
 
 ## Krav som testas
@@ -58,9 +58,32 @@ Testfallet undersöker vad som händer om man använder felaktiga inloggningsupp
 ## Indata
  * E-post: admin@salesscenario.com
  * Lösenord: abc
- * Utdata
+
+## Utdata
  * Felmeddelande. “Either Password or username is not correct!!”. 
  * Ej inloggad. 
 
 ## Genomförande
 Fyll i e-postadress och lösenord. Klicka på “Login”. 
+
+***
+
+## Testfall m4: 
+Inloggad Administratör kan skapa nya experter
+### Beskrivning
+Testfallet undersöker om den inloggade administratören kan skapa en ny expert
+
+## Krav som testas
+ * 5.1
+
+## Förkrav
+ * Testfall m2
+
+## Indata
+ * Klicka på knapp för att skapa ny expert
+
+## Utdata
+ * Den registrerade experten visas i lista.
+
+##Genomförande
+ * Klicka på knappen för att skapa en ny expert.
