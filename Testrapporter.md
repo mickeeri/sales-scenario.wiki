@@ -4,7 +4,7 @@
 
 **Version:** 0.1
 
-**Befintliga manuella tester**: 1 - 5
+**Befintliga manuella tester**: test id 1 - 5
 
 
 #### Systemtest
