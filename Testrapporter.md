@@ -10,7 +10,7 @@ Länk eller bild på veckans test
 
 #### Testmiljö
 (OBS endast exempel text)
-Testerna är testade i samtliga webbläsare från kraven.
+Testerna är testade i samtliga webbläsare från kraven och fungerar prima.
 Android fungerar fin fint men iphone är admin panelen bedrövlig
 
 ## Iteration 4
