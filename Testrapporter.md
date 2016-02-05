@@ -5,7 +5,7 @@
 **Version:** 0.1
 
 #### Systemtest
-Länk eller bild på veckans skärmdump
+![testfall](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test-rapporter/Screen%20Shot%202016-02-05%20at%2011.35.04.png)
 
 #### Testmiljö
 Mac
