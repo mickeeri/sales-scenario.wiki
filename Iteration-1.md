@@ -2,6 +2,8 @@
 
 ##Hur gick föregående vecka/reflektion
 
+Uppstartsveckan har används till att etablera kundkontakt, lära känna varandra i gruppen, och ta till sig allt material och sätta sig in i projektet. Vi har haft flera möten i gruppen samt påbörjat dokumentationen. En första iterationsplan har också skapats.
+
 ##Vad är målen för denna iteration
 
 * Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.
@@ -13,20 +15,4 @@
 
 ###Uppgifter
 
-| Uppgift                                 | Skattad tid | Verklig tid | Status |
-|-----------------------------------------|-------------|-------------|--------|
-| Gruppmöten             | 28 timmar | 35,5timmar  | Klart |
-| Handledarmöte                       | 7 timmar | 3,5timmar  | Klart  |
-| Visionen påbörjas             | 30 timmar    | 11timmar  | Klart  |
-| Kravspecifikation påbörjas     | 10 timmar | 13,5timmar  | Klart  |
-| Kontinuerligt arbete med dokumentation | 10 timmar | 9,5timmar  | Klart  |
-| Skriva Iterationsplan         | 2 timmar | 0 timmar  | Klart  |
-| Implementationen påbörjas     | 10 timmar | 12,5timmar  | Klart  |
-| Undersöka teknisk storlek        | 5 timmar  |  5 timmar  | Klart  |
-| Undersöka genomförbarhet     | 28 timmar | 35 timmar  | Klart  |
-| Brainstorming (Arbetsupplägg och mockups)            | 10 timmar | 11,5 timmar  | Klart  |
-| **Summa**|**140** | **137** | |
-| |Tid sedan föregående iteration| |90|
-| |Tid totalt i projektet| |227|
-
-Detaljerad tidsrapport finns i externt dokument
+[Detaljerad tidsrapport & product backlog finns i externt dokument](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
