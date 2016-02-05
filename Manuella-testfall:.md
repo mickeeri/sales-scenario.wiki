@@ -87,3 +87,23 @@ Testfallet undersöker om den inloggade administratören kan skapa en ny expert
 
 ### Genomförande
  * Klicka på knappen för att skapa en ny expert.
+
+***
+
+## Testfall m5: 
+Inloggad Administratör kan ladda upp nya ljudfiler
+
+### Beskrivning
+Testfallet undersöker om den inloggade administratören ladda upp en ljudfil  som associeras till vald expert.
+
+### Krav som testas
+5.2
+### Förkrav
+ * Testfall m2
+
+Indata
+Klicka på knapp för att skapa ny expert
+Utdata
+Den registrerade experten visas i lista.
+Genomförande
+Gå till administrationspanelen. Därefter klicka på knappen för att skapa en ny expert.
