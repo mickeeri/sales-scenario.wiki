@@ -7,7 +7,7 @@
 
 [Iteration 3](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-3)
 
-[Iteration 4](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-4)
+[Iteration mall](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-4)
 
 ##Viktiga dokument
 [Kravspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation)
