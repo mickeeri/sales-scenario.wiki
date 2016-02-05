@@ -4,7 +4,7 @@
 
 **Version:** 0.1
 
-**Befintliga manuella tester**: test id 1 - 5
+**Befintliga manuella tester**: test id M1 - M5
 
 
 #### Systemtest
@@ -18,7 +18,7 @@ Android fungerar fin fint men iphone är admin panelen bedrövlig
 
 #### Analys
 Samtliga tester fungerar som planerat
-Manuell test 2 fungerar ej
+Test M2 fungerar ej
 
 ## Iteration 4
 **Datum:** 2016-02-12
