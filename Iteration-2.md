@@ -27,23 +27,4 @@ Denna iteration har Frida, Matilda och Sofia haft frånvaro, vilket till viss de
 
 ### Uppgifter
 
-| Uppgift                                 | Skattad tid | Verklig tid | Status |
-|-----------------------------------------|-------------|-------------|--------|
-| Handledarmöte           				 | 3,5 timmar | XX timmar  | Ej påbörjad |
-| Gruppmöten               				 | 28 timmar | XX timmar  | Ej påbörjad |
-| Kundkontakt               			 | 8 timmar    | XX timmar  | Ej påbörjad |
-| Vision     							 | 3 timmar | XX timmar  | Ej påbörjad |
-| Testning 					  			 | 29,5 timmar | XX timmar  | Ej påbörjad |
-| Kravspecifikation        				 | 0 timmar | XX timmar  | Ej påbörjad |
-| Risklista     						 | 1 timmar | XX timmar  | Ej påbörjad |
-| Övrig dokumentation       			 | 14 timmar  |  XX timmar  | Ej påbörjad |
-| Förbereda inför presentation    		 | 2 timmar | XX timmar  | Ej påbörjad |
-| Mjukvaruarkitektur           			 | 4 timmar | XX timmar  | Ej påbörjad |
-| Inlärning Laravel            			 | 40 timmar | XX timmar  | Ej påbörjad |
-| Implemenation          				 | 6 timmar | XX timmar  | Ej påbörjad |
-| Skicka material t. referentgrupp   	 | 1 timmar | XX timmar  | Ej påbörjad |
-| |Summa|140| |
-| |Tid sedan föregående iteration| |227|
-| |Tid totalt i projektet| |xx|
-
-Detaljerad tidsrapport finns i externt dokument
+[Detaljerad tidsrapport & product backlog finns i externt dokument](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
