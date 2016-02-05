@@ -64,21 +64,21 @@ Applikationen ska vara användarvänligt och modern
 
 ## Funktionella krav 
 
-**1. Ej inloggad användare**
+#### 1. Ej inloggad användare**
 * 01: Registrera ny användare  
   * Användarnamn, Epost, Lösenord
 * 02: Användare kan logga in med Användarnamn och lösenord
 * 03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
 * 04: Användare kan återställa lösenord med sin Epost
 
-**2. Bloggradio**
+#### 2. Bloggradio
 * 01: Spela upp mp3 samt mp4 format
 * 02: Play/pause/stop ska finnas som val
 * 03: Bild och namn ska visas av experten
 * 04: Titel på ljudspåret ska visas
 * 05: Lista på inlagda ljudspår
 
-**3. Inloggad user**
+#### 3. Inloggad user
 * 01: Användare kan redigera sin epost och lösenord
 * 02: Inloggad användare kan använda bloggradion.
 * 03: Användare kan lista alla experter i bloggradion
@@ -87,7 +87,7 @@ Applikationen ska vara användarvänligt och modern
 #### 4. Ej inloggad administratör (admin-panel)
 * 01: Logga in med Epost och lösenord.
 
-**5. Inloggad administratör**
+#### 5. Inloggad administratör
 * 01: Skapa nya experter
 * 02: Kan ladda upp nya ljudfiler som kopplas till expert
 * 03: En ljudfil har en titel
@@ -97,7 +97,7 @@ Applikationen ska vara användarvänligt och modern
    * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text, ljudfil, titel till ljudfil.
 * 07: Inaktivera användare
 
-**6. Expert**
+#### 6. Expert
 * 01: Styrs helt av admin
 
 ###Funktionella krav listade
