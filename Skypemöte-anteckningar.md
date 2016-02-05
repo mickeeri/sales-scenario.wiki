@@ -9,6 +9,9 @@ _Alla närvarande_
 * Mikael, Matilda och Andréas fixar peer review
 * När vi har leverans i andra kursen är det lika bra att planera färre timmar i projektet
 * Dokumentation: Hur vill vill vi ha den? Kan vi optimera den mera? Dokumenterar vi för vår skull, eller för att vi måste?
+* Genomgång av testning, automatiska tester dokumenteras ej.
+* Testansvarig uppdatera testrapport i slutet på veckan.
+* Fortsättning med iterationen tills på måndag
 
 ### 3/2 2016
 _Alla närvarande_
