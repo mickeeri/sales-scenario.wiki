@@ -4,7 +4,7 @@
 Testningen av projektet kommer att genomföras med testfall där mindre delar av systemet testas, men också av systemtester där vi med hjälp av flera testfall testar en specifik del av systemet, exempelvis ett baskrav. Särskild vikt kommer då att läggas vid kvalitetskrav.
 
 ### Testmiljö
-Testerna kommer att bestå dels av manuella tester, dels av automatiska tester där vi använder testramverket Integrated. 
+Testerna kommer att bestå dels av manuella tester, dels av automatiska tester där vi använder testramverket Integrated. Vi kommer givetvis att testa såväl i lokal som publik miljö. Testningen kommer att ske i moderna webbläsare på en mängd olika enheter: mobiler, surfplattor, datorer etc. 
 
 ### Manuella testfall
 [Se dokument](https://docs.google.com/document/d/12YXIYxiQpARsV1KAs28c30gm0hvcVhgrClsh0txpOfE/edit#heading=h.r0a7hatkrmew)
