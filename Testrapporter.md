@@ -29,14 +29,9 @@ Samtliga tester fungerar som planerat.
 
 **Version:** 0.1
 
-**Befintliga manuella tester**: 1 - 10
-
 #### Systemtest
 Länk eller bild på veckans skärmdump
 
 #### Testmiljö
-(OBS endast exempel text)
-Allt är kaos
 
 #### Analys
-Samtliga tester fungerar som planerat
