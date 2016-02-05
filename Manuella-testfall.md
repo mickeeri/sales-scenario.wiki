@@ -7,11 +7,13 @@ Testet säkerställer i sin enkelhet att det visas en sida när användaren bes�
 
 ### Förkrav 
  * En version av applikationen finns publicerad på ett webbhotell. 
+
 ### Indata
  * Navigera till http://utbildning.fridaholmstrom.se/.
+
 ### Utdata
  * En sida med texten “Welcome” visas.
  * En länk “Login” visas. 
- *En länk “Register” visas. 
+ * En länk “Register” visas. 
 
 ***
