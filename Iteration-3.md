@@ -12,7 +12,7 @@
 * Kontinuerligt arbete med dokumentation (projektplan, risklista, kravspec, testspec, tidsrapporter)
 * Systemtest och testrapport
 * Leverans till kund
-* Ny projektledare, ny iterationsplan, nytt handledarmöte bokas
+* Nya ansvar, ny iterationsplan, nytt handledarmöte bokas
 * Skicka material till kursledning för Inception
 
 
