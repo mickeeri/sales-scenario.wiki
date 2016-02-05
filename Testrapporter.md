@@ -4,7 +4,7 @@
 
 **Version:** 0.1
 
-**Befintliga manuella tester**: test id M1 - M5
+**Befintliga manuella tester**: test id m1 - m5
 
 
 #### Systemtest
@@ -19,7 +19,7 @@ Test M3 ser konstig ut med ipad
 
 #### Analys
 Samtliga tester fungerar som planerat  
-Test M2 fungerar ej
+Test m2 fungerar ej
 
 ## Iteration 4
 **Datum:** 2016-02-12
