@@ -20,13 +20,5 @@ De tre ensamma punkterna över texten "Time:" har en betydelse, varje punkt indi
 
 Automatiska tester kommer att finnas från en länk här till google excell
 
-Nedanför är ett exempel på hur det kommer ser ut i excell (artificiell data)
-
-|Test Id|Skapare|Testdata|Metod namn|Kommentar|Resultat|
-|----|-------|-------|------|-----------|-----------|
-|2-01|RN|Slumpad testdata|Check_if_user_can_register()|artificiell data med faker|Godkänt|
-|1-01|RN|username: Roy, password: 1234|Check_if_user_can_login() |Körs samtidigt som första testet|Godkänt|
-
-
 
 
