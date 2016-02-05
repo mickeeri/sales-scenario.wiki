@@ -11,10 +11,10 @@
 Länk eller bild på veckans skärmdump
 
 #### Testmiljö
-(OBS endast exempel text)
-Testerna är testade i samtliga webbläsare från kraven och fungerar prima.
-Android fungerar fin fint men iphone är admin panelen bedrövlig
-Test M3 ser konstig ut med ipad
+(OBS endast exempel text)  
+Testerna är testade i samtliga webbläsare från kraven och fungerar prima.  
+Android fungerar fin fint men iphone är admin panelen bedrövlig  
+Test M3 ser konstig ut med ipad  
 
 
 #### Analys
