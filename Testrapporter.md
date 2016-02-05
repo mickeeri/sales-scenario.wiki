@@ -4,8 +4,6 @@
 
 **Version:** 0.1
 
-**Befintliga manuella tester**: test id m1 - m5
-
 #### Systemtest
 Länk eller bild på veckans skärmdump
 
