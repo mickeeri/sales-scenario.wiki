@@ -23,8 +23,7 @@ Android Nexus 6.0
 Listade tester fungerar som planerat
 
 #### Analys
-Samtliga tester fungerar som planerat  
-Test m2 fungerar ej
+Samtliga tester fungerar som planerat.
 
 ## Iteration 4
 **Datum:** 2016-02-12
