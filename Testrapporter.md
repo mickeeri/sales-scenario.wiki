@@ -6,7 +6,7 @@
 
 
 #### Systemtest
-Länk eller bild på veckans test
+Länk eller bild på veckans skärmdump
 
 #### Testmiljö
 (OBS endast exempel text)
@@ -21,7 +21,7 @@ Android fungerar fin fint men iphone är admin panelen bedrövlig
 
 
 #### Systemtest
-Länk eller bild på veckans test
+Länk eller bild på veckans skärmdump
 
 #### Testmiljö
 (OBS endast exempel text)
