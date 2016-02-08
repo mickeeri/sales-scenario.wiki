@@ -1,3 +1,14 @@
+### 8/2 2016 
+_Alla närvarande_
+* Handledning med Sherif
+* Sherif: Elaboration handlar om ett varv till genom dokumentation, viktiga delar i arkitekturen ska vara på plats, största riskerna lösta, majoriteten av krav i product backlog (bryt ner i bitar och få in i sprints)
+* Sherif: Visionen är ett levande dokument. Kund har godkänt nuvarande vision, men den kan komma att förändras
+* Sherif: Lägg krut på implementationsmässiga risker - undvik oväntade överraskningar under construction
+* Sherif: Behövs tydligare koppling mellan planering och product backlog
+* Peer reveiew: Ett hopplock är bra - vi visar vad vi gjort och den andra gruppen kommenterar på det
+* Material till kursledning: Samma som vi skickat till peer review
+* 
+
 ### 5/2 2016
 _Alla närvarande_
 * Allt klart i inceptionfasen, bra jobbat!
@@ -9,8 +20,8 @@ _Alla närvarande_
 * Mikael, Matilda och Andréas fixar peer review
 * När vi har leverans i andra kursen är det lika bra att planera färre timmar i projektet
 * Dokumentation: Hur vill vill vi ha den? Kan vi optimera den mera? Dokumenterar vi för vår skull, eller för att vi måste?
-* Genomgång av testning, automatiska tester dokumenteras ej.
-* Testansvarig uppdatera testrapport i slutet på veckan.
+* Genomgång av testning, automatiska tester dokumenteras ej
+* Testansvarig uppdatera testrapport i slutet på veckan
 * Fortsättning med iterationen tills på måndag
 
 ### 3/2 2016
