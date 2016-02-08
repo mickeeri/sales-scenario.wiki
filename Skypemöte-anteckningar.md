@@ -7,7 +7,11 @@ _Alla närvarande_
 * Sherif: Behövs tydligare koppling mellan planering och product backlog
 * Peer reveiew: Ett hopplock är bra - vi visar vad vi gjort och den andra gruppen kommenterar på det
 * Material till kursledning: Samma som vi skickat till peer review
-* 
+* Sofia läser referensgranskning vi får, om någon annan får det - skicka till Sofia
+* Genomgång av tidsrapporten
+* Matilda och Roy som gör routes implementerar dem även i filen
+* Mikael och Sofia jobbar med tester
+* Tidsrapporten i backloggen fylls i automatiskt - så vi fyller bara i i tidsrapporten
 
 ### 5/2 2016
 _Alla närvarande_
