@@ -1,10 +1,12 @@
 # Iteration 3 Elaboration
 
 ## Hur gick föregående vecka/reflektion
+Vi har klarat av Inceptionfasen! Denna iteration har vi arbetat mer med tester och risker. Visionen är signerad av kund. Vi har även kunna göra en första delleverans till kund och vi har bestämt fasta tider för fortsatta leveranser. Gruppen har också tagit fram en product backlog efter diskussion med handledaren. 
 
+Arbetet har fortskridit framåt och alla har bidragit. Denna iteration har Matilda haft frånvaro.   
 
 ## Vad är målen för denna iteration
-* Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter. Er gemensama vision skall presenteras och ni skall aktivt påvisa att ni klarat inceptionfasen.
+* Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter. Er gemensam vision skall presenteras och ni skall aktivt påvisa att ni klarat inceptionfasen.
 * Genomför granskning och besvara frågor innan Onsdag 12:00
 * Feedback från referentgrupp för Inception.
 * Implementationen fortsätter, fokusera på er mjukvaruarkitektur var särskilt uppmärksamma på ev. kvalitetskrav och hur dessa skall uppfyllas.
