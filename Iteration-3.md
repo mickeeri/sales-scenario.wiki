@@ -1,7 +1,7 @@
 # Iteration 3 Elaboration
 
 ## Hur gick föregående vecka/reflektion
-Vi har klarat av Inceptionfasen! Denna iteration har vi arbetat mer med tester och risker. Visionen är signerad av kund. Vi har även kunna göra en första delleverans till kund och vi har bestämt fasta tider för fortsatta leveranser. Gruppen har också tagit fram en product backlog efter diskussion med handledaren. 
+Vi har klarat av Inceptionfasen! Denna iteration har vi arbetat mer med tester och risker. Visionen är signerad av kund. En första delleverans till kund är genomförd och vi har bestämt fasta tider för fortsatta leveranser. Gruppen har också tagit fram en product backlog efter diskussion med handledaren. 
 
 Arbetet har fortskridit framåt och alla har bidragit. Denna iteration har Matilda haft frånvaro.   
 
