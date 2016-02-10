@@ -4,7 +4,7 @@
 Testningen av projektet kommer att genomföras med testfall där mindre delar av systemet testas, men också av systemtester där vi med hjälp av flera testfall testar en specifik del av systemet, exempelvis ett baskrav. Särskild vikt kommer då att läggas vid kvalitetskrav.
 
 #####Testfördelning
-För att skriva tester effektivt kommer den kodat funktionalitet även att testa sin kod. Testerna kommer dock att granskas och godkännas,
+För att skriva tester effektivt kommer den kodat funktionalitet även att testa sin kod. Testerna kommer dock att granskas och godkännas på gemensamt möte efter implementation i slutet av veckan innan ny iterationsplanering.
 
 ### Testmiljö
 Testerna kommer att bestå dels av manuella tester, dels av automatiska tester där vi använder testramverket Integrated. Vi kommer givetvis att testa såväl i lokal som publik miljö. Testningen kommer att ske i moderna webbläsare på en mängd olika enheter: mobiler, surfplattor, datorer etc. 
