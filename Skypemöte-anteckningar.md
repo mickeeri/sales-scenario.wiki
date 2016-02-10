@@ -14,6 +14,7 @@ _Alla närvarande_
 * Matilda har ännu ingen lokal utvecklingsmiljö, fixar snarast
 * Snack om arbetsflöde
 * Routes: Ska vi använda slugs istället? 
+* Från och med nästa vecka skall automatiska tester skrivas av de som implementerar koden
 * Typsnitt på sidan: Myriad Pro kräver licens, vi köp Open Sans så länge
 
 ### 8/2 2016 
