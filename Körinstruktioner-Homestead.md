@@ -8,7 +8,7 @@
 
 6. Öppna kommandotolken (om du har windows) och navigera till mappen /sales-scenario där koden ligger. 
 
-7. Kör `composer install`. Du behöver ha [Composer](https://getcomposer.org/download/) installerat. 
+7. Kör `composer update`. Du behöver ha [Composer](https://getcomposer.org/download/) installerat. 
 
 8. Skapa en Homestead.yaml-fil med `vendor\bin\homestead make` i Windows och `php vendor/bin/homestead make` på mac. OBS i windows måste kommandotolken (cmd) användas. Övriga kommandon körs nog bäst i git bash. 
 
@@ -30,4 +30,6 @@
 
 17. Kör `php artisan migrate` och databastabellerna som finns i projektets migration files bör skapas. 
 
-18. `exit` följt av `Vagrant halt` för att avsluta. 
+18. Kör `php artisan panel:install` och databastabellerna som finns i adminpanelens migration files bör skapas. 
+
+19. `exit` följt av `Vagrant halt` för att avsluta. 
