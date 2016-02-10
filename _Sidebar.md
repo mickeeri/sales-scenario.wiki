@@ -21,3 +21,5 @@
 
 [Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)
 
+[Teknisk Specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)
+
