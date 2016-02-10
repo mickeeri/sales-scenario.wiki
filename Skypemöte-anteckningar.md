@@ -1,3 +1,21 @@
+### 10/2 2016
+_Alla närvarande_
+* Genomgång av arbetsflödet på Git. Committa endast de filer som gäller den uppgiften. T.ex. i committen "remove bootstrap" skall endast filer där bootstrap tagit bort ska commitas.
+* Merge files i samband med möten
+* Erik har koll på git och vårt workflow
+* Genomgång av ljudspelaren. Frida fortsätter på player-branchen och stylar spelaren
+* Genomgång av referentgranskningen
+* Product backlog checkas på fredagen
+* Andréas ser till att wikin är synkad med våra externa dokument
+* Vår granskning: Andra gruppen saknar spårbarhet pga att vi ej skickade alla dokument
+* Vår granskning: Vi har inga tydliga kvalitétskrav (prestanda, användarvänlighet, säkerhet)
+* Vision: Bk1 och Bk2.2 är väldigt lika, läge att ta bort Bk2.2? 
+* Mikael uppdaterar projektplanen så den är up to date
+* Matilda har ännu ingen lokal utvecklingsmiljö, fixar snarast
+* Snack om arbetsflöde
+* Routes: Ska vi använda slugs istället? 
+* Typsnitt på sidan: Myriad Pro kräver licens, vi köp Open Sans så länge
+
 ### 8/2 2016 
 _Alla närvarande_
 * Handledning med Sherif
