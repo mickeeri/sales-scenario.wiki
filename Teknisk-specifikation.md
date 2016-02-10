@@ -1,4 +1,3 @@
-#Teknisk specifikation
 ##Server
 Projektet bygger på en serverapplikation som skrivs i PHP (version 7.*) och utgår ifrån ramverket [Laravel](https://laravel.com/) som följer en MVC-struktur. Därför begränsas applikationen helt och hållet till hur ramverket är uppbyggt.
 
