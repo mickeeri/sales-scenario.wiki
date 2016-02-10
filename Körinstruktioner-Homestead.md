@@ -12,12 +12,11 @@
 
 8. Skapa en Homestead.yaml-fil:
  
-* PC (OBS i windows måste kommandotolken (cmd) användas. Övriga kommandon körs nog bäst i git bash.)
-   * `vendor\bin\homestead make`
-* MAC   
-   * `php vendor/bin/homestead make`
-
-   * _Existerar filen redan innan kommandot har problem uppstått. Inträffar detta så börja om och radera filen php vendor/bin/homestead innan `composer update`_
+    * PC (OBS i windows måste kommandotolken (cmd) användas. Övriga kommandon körs nog bäst i git bash.)
+       * `vendor\bin\homestead make`
+    * MAC   
+       * `php vendor/bin/homestead make`
+       * _Existerar filen redan innan kommandot har problem uppstått. Inträffar detta så börja om och radera filen php vendor/bin/homestead innan `composer update`_
 
 9. Öppna filen "C:\Windows\System32\drivers\etc\hosts" i Windows, "/etc/hosts i mac". Öppna den som admin i notepad eller liknande.
 
