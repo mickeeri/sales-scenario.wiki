@@ -49,6 +49,10 @@ administrationspanel, på ett effektivt sätt kunna hantera podcasts, säljexper
 
 # Förslag till omarbetad version påbörjad 10/2 -16 av Andréas
 
+Syftet att omarbeta den:
+ *Påpeka om konversationen angående konkurrerande system.
+ *bk 2.2 är upprepning av bk 1 ?? Skriv om eller radera?
+
 ### Bakgrund och idébeskrivning 
 Sales Scenario är ett varumärke som ägs av CRM Competence Europe AB, som under 2016 kommer att etableras som ett amerikanskt bolag. I samband med det är målet att lansera ett community, där säljare kan få råd och tips från experter, för att blir bättre och vinna fler affärer.
 I dagsläget finns en applikation till iPad och en enklare demo till iPhone, men enligt kunden avviker denna från vad som önskas och de har därför valt att börja om från grunden.
