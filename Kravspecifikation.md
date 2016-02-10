@@ -51,6 +51,9 @@ Applikationen ska vara användarvänligt och modern
 * Admin panel som ger en enklare hantering av applikationen.
 * Laravel ger oss ett standardiserad arbetsgång för underlätta underhållning.
 
+## Kvalitétskrav
+* Sales Scenarios grafiska profil ska i möjligaste mån efterföljas.
+
 ## Framtida funktionalitet (ej i ordning)
 1. Användare kan betala en summa för att bli premiumanvändare
 2. Premiumanvändare kan chatta med föreläsare.
