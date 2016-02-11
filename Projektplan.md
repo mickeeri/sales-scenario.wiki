@@ -103,7 +103,7 @@ Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets g�
 Projektledare: Sofia Johansson & Roy Nilsson  
 Testansvarig: Matilda Ingman  
 Tekniskt-ansvarig: Frida Holmström  
-Kund/Kontakt: Andréas Anemyr & Roy Nilsson  
+Kund-/kravansvariga: Andréas Anemyr & Roy Nilsson  
 
 ### Ansvarsfördelning
 Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken innebär det: 
@@ -112,7 +112,7 @@ Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken 
 * Säkerställa att all dokumentation är uppdaterad. 
 * Ha ansvar för Product backlog.
 
-Krav-/Kundansvariga kommer att ansvara för kravinsamling och kundkontakt. 
+Kund-/kravansvariga kommer att ansvara för kravinsamling och kundkontakt. 
 
 Den testansvarige kommer att ansvara för att tester utförs och för att dokumentationen kring tester förs. 
 
