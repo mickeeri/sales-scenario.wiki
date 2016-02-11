@@ -3,7 +3,7 @@ Sales Scenario
 
 ### Kund med kontaktuppgifter
 
-Kontakt person: Rebecca Sebernby  
+Kontaktperson: Rebecca Sebernby  
 e-mail: rebecca.sebernby@crmcompetence.se  
 tel: +46 (0)76 172 59 81
 
