@@ -26,14 +26,15 @@ Företag: CRM Competence Industry Solutions AB
 | Frida Holmström | fh222dt@student.lnu.se | fringillas |
 
 ### Bakgrund till projektets uppkomst
-Företaget har en nuvarande app för iphone/ipad vid namnet Sales Scenario, där olika säljare kan registrera sig för att kolla på olika podcast/videoklipp från utvalda experter inom området. Podcastens syfte är att ge användarna/säljarna en utbildningskurva genom affärsområdet. Beställarens vision är att göra säljarnas yrke mer rättvis då de oftast lever på provision och vill att de ska få en mer kontinuerlig lön.
+Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario, där säljare kan registrera sig för att bland annat komma åt Sales Scenario's "Blog Radio" där man kan lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst med större tillgänglighet än tidigare. 
 
-Beställaren har idag ingen webbsida förutom en simpel startsida. Våran uppgift är att skapa en webbsida med samma syfte som appen Sales Scenario för att få en bredare kundkrets som.
+
+_Podcastens syfte är att ge säljarna en utbildningskurva genom affärsområdet. Beställarens vision är att göra säljarnas yrke mer rättvis då de oftast lever på provision och vill att de ska få en mer kontinuerlig lön._
+
+_Beställaren har idag ingen webbsida förutom en enkel startsida. Vår uppgift är att skapa en webbsida med samma syfte som applikationen Sales Scenario för att få en bredare kundkrets som._
 
 ### Syfte med projektet
-Kunden har idag befintlig app vid namn "Sales Scenario".
-Efter samtal med kunden 19/1 återkommer denna med en kravlista senast 20/1.
-Kundkontakten (Rebecca) arbetar idag som systemutvecklare. Däremot saknar företag intern kompetens på att ta fram motsvarande en webbapplikation.
+Projektets syfte blir att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in för att ta del av podcasts från ett antal berömda säljexperter. Tanken är att användaren via den [befintliga webbsidan]( http://salesscenario.com/) ska komma åt tjänsten via en länk "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
 Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation som når de krav som finns specificerade i kravlistan, applikationen skall även vara tilltalande och användarvänlig.
@@ -115,5 +116,4 @@ Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken 
 De kundansvariga kommer att vara ansvariga för krav-insamling och kundkontakter. 
 Den testansvarige kommer att ansvara för att tester utförs samt dokumentation kring detta.
 Den tekniskt ansvarige kommer (förmodligen) få ansvara för att publiceringen kommer fungera; att vår applikation fungerar i kundens befintliga webb-hotell.
-
 
