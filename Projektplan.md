@@ -103,7 +103,7 @@ Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets g�
 ##### Ansvarsfördelning iteration 3 
 Projektledare: Sofia Johansson & Roy Nilsson  
 Testansvarig: Matilda Ingman  
-Tekniskt-ansvarig: Frida Holmström  
+Tekniskt-ansvarig: Erik Hamrin  
 Kund-/kravansvariga: Andréas Anemyr & Roy Nilsson  
 
 ### Ansvarsfördelning
