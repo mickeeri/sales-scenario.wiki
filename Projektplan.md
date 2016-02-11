@@ -76,11 +76,12 @@ Vecka 12 Avslut
 * 2016-03-31 Deadline för slutinlämning.
 
 ### Projektets storlek
-Projektet kommer att bestå utav cirka 20 användningsfall. Till en början beräknar vi att projektet kommer att bestå av 3 modellklasser: 
+Projektet kommer att bestå utav cirka 20 användningsfall. Projektet beräknas bestå av 4 modellklasser: 
 
 * User
 * Expert
-* Podcasts
+* Podcast
+* Tag
 
 Vidare kommer applikationen bestå av 8 webbsidor (vyer). 
 
