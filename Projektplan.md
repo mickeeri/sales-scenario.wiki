@@ -37,7 +37,7 @@ Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation som
 
 Målsättningen är att kunden känner sig nöjd med och gärna gör reklam för applikationen, samt att den blir ett viktigt vertkyg för att locka investerare. Förhoppningen är att tjänsten blir en primär del av företagets affärsidé. 
 
-När projektet är avslutat är målet att alla medlemmar upplever att:
+Målet är att alla medlemmar upplever att:
 * de har presterat sitt bästa för att leverera slutprodukten och det är någonting de gärna visar upp i sin framtida portfolio.
 
 * de har erhållit ny kunskap som gör att de blir bättre webbutvecklare.
