@@ -26,7 +26,7 @@ Företag: CRM Competence Industry Solutions AB
 | Frida Holmström | fh222dt@student.lnu.se | fringillas |
 
 ### Bakgrund till projektets uppkomst
-Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario, där säljare kan registrera sig för att bland annat komma åt Sales Scenario's "Blog Radio" där man kan lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst med större tillgänglighet än tidigare. 
+Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario, där säljare kan registrera sig för att bland annat komma åt en så kallad "Blog Radio" där registerade användare kan lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst med större tillgänglighet än tidigare. 
 
 
 _Podcastens syfte är att ge säljarna en utbildningskurva genom affärsområdet. Beställarens vision är att göra säljarnas yrke mer rättvis då de oftast lever på provision och vill att de ska få en mer kontinuerlig lön._
@@ -37,12 +37,11 @@ _Beställaren har idag ingen webbsida förutom en enkel startsida. Vår uppgift 
 Projektets syfte blir att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in för att ta del av podcasts från ett antal berömda säljexperter. Tanken är att användaren via den [befintliga webbsidan]( http://salesscenario.com/) ska komma åt tjänsten via en länk "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
-Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation som når de krav som finns specificerade i kravlistan, applikationen skall även vara tilltalande och användarvänlig.
+Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation som når de krav som finns specificerade i visionen och kravspecifikationen.
 
-Applikationen är någonting kunden känner sig stolt över och gärna publicerar och gör reklam för.
-Den kommer att vara ett viktigt verktyg för att locka investerare. Den är en primär del av affärsidén.
+Målsättningen är att kunden känner sig nöjd med och gärna gör reklam för applikationen, samt att den blir ett viktigt vertkyg för att locka investerare och att att den blir en primär del av företagets affärsidé. 
 
-Alla medlemmar känner att:
+När projektet är avslutat är målet att alla medlemmar upplever att:
 * de har presterat sitt bästa för att leverera slutprodukten och det är någonting de gärna visar upp i sin framtida portfolio.
 
 * de har erhållit ny kunskap som gör att de blir bättre webbutvecklare.
@@ -51,69 +50,77 @@ Alla medlemmar känner att:
 
 
 ### Resursplan
-Projektet har totalt 1260 arbetstimmar fördelat på 7 deltagare. Varje individ har i genomsnitt 20 arbetstimmar per vecka att arbeta med projektet. Arbetsfördelning sker på veckomöten med hänsyn till antalet timmar som ska arbetas. Gruppen har säkerställt rutiner för att inte projektets arbetsuppgifter krockar med andra kurser osv genom att ha fasta tider och rapportering om en individ har andra göromål.
+Projektet har totalt 1260 arbetstimmar fördelat på 7 deltagare. Varje individ har i genomsnitt 20 arbetstimmar per vecka att arbeta med projektet. Arbetsfördelning sker på veckomöten med hänsyn till antalet timmar som ska arbetas. Gruppen har säkerställt rutiner för att inte projektets arbetsuppgifter krockar med andra kurser genom att ha fasta tider, samt att en gruppmedlemm rapporterar om denne har andra göromål.
 
 ### Tidplan för projektet, med milstolpar för deadlines
 Vecka 3 Uppstart
 
 Vecka 4 – 5 Inception				
 * 2016-02-05 Inception Major Milestone 
-    * Vision signerad av kund och alla projektintressenter är överrens
-    * Stora tekniska risker undanröjda
-    * Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser
-    * Skicka material till referentgrupp för Inception
+    * Vision signerad av kund och alla projektintressenter är överrens.
+    * Stora tekniska risker undanröjda.
+    * Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser.
+    * Skicka material till referentgrupp för Inception.
 
 Vecka 6 – 7 Elaboration
 * 2016-02-19 Elaboration Major Milestone
     * Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen.
-    * Alla tekniska risker undanröjda
-    * Rutiner för testning fastställda
+    * Alla tekniska risker undanröjda.
+    * Rutiner för testning fastställda.
     * Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen.
-    * Skicka material till referentgrupp för Elaboration
+    * Skicka material till referentgrupp för Elaboration.
 
 Vecka 8 – 10 Construction
-* 2016-03-11 Construction Major Milestone
+* 2016-03-11 Construction Major Milestone.
     * Mjukvaran utvecklad och färdig för slutleverans.
     * Tillvägagångssätt för slutleverans överrenskommen med kund.
-    * Maila referentgrupp material för Construction
+    * Maila referentgrupp material för Construction.
 
 Vecka 11 Transition
 
 Vecka 12 Avslut
-* 2016-03-31 Deadline för slutinlämning
+* 2016-03-31 Deadline för slutinlämning.
 
-###Projektets storlek
-Projektet kommer att bestå utav ca: 20st use cases och till en början beräknar vi att projektet kommer att bestå utav 3 modellklasser: 
+### Projektets storlek
+Projektet kommer att bestå utav cirka 20 användningsfall. Till en början beräknar vi att projektet kommer att bestå utav 3 modellklasser: 
 
 * User
 * Expert
 * Podcasts
 
-Vidare kommer applikation bestå utav 6st sidor.
+Vidare kommer applikationen bestå av 8 webbsidor (vyer). 
 
 ### Kommunikationsplan
-Kommunikationsmedel som används i projektet är främst skype samt slack och även mail för privat kommunikation med varandra.
-Möten genom skype kommer ske med fasta datum.
+Möten kommer att ske med Skype. För skriftlig kommunikation har gruppen en egen kanal i Slack. Där publiceras även realtidsuppdateringar från Github. Slack tillåter också privat kommunikation mellan två medlemmar. 
+
+Möten genom Skype kommer ske med fasta datum:
 * Måndagar kl 10:00 med handledare 
 * Onsdagar kl 10:00 med Grupp 
 * Fredagar kl 13:00 med Grupp 
 
-Roy och Andreas har kundkontakt med kund varje vecka genom skype, återkommer med tid
-
-Slacks syfte är att få realtids uppdateringar genom github samt kommunikation med gruppen.
+Kundansvariga har kontakt med kund varje vecka via Skype. 
 
 ### Projektorganisation
-Vi bestämde rollfördelning för kund-/kravansvariga samt projektledare direkt när vi började. Vi har valt att ha två personer som delar ansvaret för respektive roll. Vi tänker oss att det är mindre sårbart vid eventuell frånvaro. Då Roy är med både som kund-/kravansvarig och som projektledare tänker vi även att det ger en närmare koppling mellan projektledning och kund.
-Vi diskuterade kring övriga ansvarsområden och uppdelning i projektgruppen och kom fram till att vi inte ville spika något förrän vi var klara med upplägget av det praktiska arbetet. Vi diskuterade även kring att övriga roller kunde rotera under arbetets gång.
+Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes från början. Tanken är att ha två personer som delar på dessa ansvar, eftersom det blir mindre sårbart för eventuell frånvaro. För att få närmare koppling mellan projektledning och kund är Roy både kund-/kravansvarig och en av projektledarna. 
 
+Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets gång. 
+
+##### Ansvarsfördelning iteration 3 
 Projektledare: Sofia Johansson & Roy Nilsson  
 Testansvarig: Matilda Ingman  
 Tekniskt-ansvarig: Erik Hamrin  
 Kund/Kontakt: Andréas Anemyr & Roy Nilsson  
 
 ### Ansvarsfördelning
-Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken innebär det: att fördela arbetsuppgifter, att se till att varje iterations uppgifter blir utförda och att all dokumentation är up-to-date.
-De kundansvariga kommer att vara ansvariga för krav-insamling och kundkontakter. 
-Den testansvarige kommer att ansvara för att tester utförs samt dokumentation kring detta.
-Den tekniskt ansvarige kommer (förmodligen) få ansvara för att publiceringen kommer fungera; att vår applikation fungerar i kundens befintliga webb-hotell.
+Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken innebär det: 
+* Fördelning av arbetsuppgifter. 
+* Se till att varje iterations uppgifter blir utförda. 
+* Säkerställa att all dokumentation är uppdaterad. 
+* Ha ansvar för Product backlog.
+
+Krav-/Kundansvariga kommer att ansvara för kravinsamling och kundkontakt. 
+
+Den testansvariga kommer att ansvara för att tester utförs och för att dokumentationen kring tester förs. 
+
+Den tekniskt ansvariga får ansvar för att applikationen varje iteration publiceras och fungerar på ett webb-hotell. 
 
