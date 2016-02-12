@@ -33,8 +33,10 @@ Samtliga tester fungerar som planerat.
 **Version:** 0.1
 
 #### Systemtest
-####[Iteration 3](./testrapport_iteration_3.png)
-![testfall](./testrapport_iteration_3.png)
+
+[![testfall][2]][2]
+  [2]: ./testrapport_iteration_3.png (testfall)
+
 
 #### Testmiljö
 
