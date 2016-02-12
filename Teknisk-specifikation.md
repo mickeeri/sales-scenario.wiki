@@ -10,7 +10,7 @@ Applikationen hostas publikt på Bineros webbhotell.
 ##Klient
 Serverapplikationen svarar med HTML-sidor som kan presenteras i webbläsare hos användarna. För detta används HTML5- och CSS3-standarder.
 
-För att förbättra användarupplevelsen används JavaScript för att modifiera innehåll på sidan tillsammans med ramverket jQuery(verion 2.1.4).
+För att förbättra användarupplevelsen används JavaScript för att modifiera innehåll på sidan tillsammans med biblioteket jQuery(verion 2.1.4).
 
 ##Utvecklingsmiljö
 Som utvecklingsmiljö har vi valt att använda oss utav Homestead som är en Vagrantmaskin. Detta ger en likadan utvecklingsmiljö till alla i projektet oavsett om utvecklarna använder Mac/Windows/Linux. För dokumentation om hur man kommer igång med homestead med applikationen, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
