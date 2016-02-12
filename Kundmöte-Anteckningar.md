@@ -9,7 +9,8 @@ Rebecca - Stefan - Roy - Andréas
   * CRUD för experter
   * Stefan ska kunna ladda upp ljudklipp
   * Spelaren kan läsa mp3 dynamiskt eft. uppladdning
-  * Kund har inte egen synpunkt på bildforma på experter
+  * Kund har inte egen synpunkt för lämpligt bildformat (foto expert)
+   * Vi nämner att vi kommer att filtrera så att inte för stora bilder kan laddas upp.
    * Vi bestämde/föreslog jpg och png som lämpligt åt kunden
    * Rebecca deltar även näst fredag under leverans. Troligen sista gången hon är med
 
