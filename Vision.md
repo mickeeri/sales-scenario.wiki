@@ -86,7 +86,7 @@ På marknaden erbjuds utbildning och rådgivning till säljare via säljcoacher,
  
 ### Baskrav
 BK 1: Användares intryck av applikationen skall vara designmässigt modernt (cool).
- * 1.1: Applikationens design ska fungerar i såväl mobil, surfplatta som dator.
+ * BK 1.1: Applikationens design ska fungerar i såväl mobil, surfplatta som dator.
 
 BK 2: Användare kan lyssna på podcasts från en rad berömda säljexperter.
  * BK 2.1: Användare skall på ett enkelt sätt kunna skapa ett konto för att kunna logga in på tjänsten.
