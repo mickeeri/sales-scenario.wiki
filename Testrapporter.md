@@ -24,7 +24,7 @@ Listade tester fungerar som planerat
 Samtliga tester fungerar som planerat.
 
 ## Iteration 3
-**Datum:** 2016-02-12
+**Datum:** 2016-02-xx
 
 
 **Version:** 0.1
