@@ -11,7 +11,7 @@
 
 ####Iteration 3
 ![testfall](./testrapport_iteration_3.png)
- * [![Högupplöst](./testrapport_iteration_3.png)
+[![Högupplöst](./testrapport_iteration_3.png)
 
 #### Testmiljö
 Mac
