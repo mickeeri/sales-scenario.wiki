@@ -1,3 +1,15 @@
+### 12/2 2016
+__Alla närvarande__ (Matilda lämnade mötet efter 15 minuter)
+* Genomgång av hur testdokumenten är strukturerade
+* PHPUnit krånglar med composer
+* Open Sans gäller som font
+* Uppdatering risklista
+* Bilder till ljudspelaren behöver fixas till och förstoras
+* Implementationer har deadline 08.00 fredag morgon
+* Publicera till utvecklingsserver 08.30 meddela testansvarig när detta är färdigt
+* Skicka teknisk specifikation till Emil? Vi frågar på handledarmötet
+
+
 ### 10/2 2016
 _Alla närvarande_
 * Genomgång av arbetsflödet på Git. Committa endast de filer som gäller den uppgiften. T.ex. i committen "remove bootstrap" skall endast filer där bootstrap tagit bort ska commitas.
