@@ -1,4 +1,6 @@
 ##Server
+Kunden har idag en befintlig hemsida på Binero som är skapad i Umbraco som är byggt på ASP.NET. Kunden har inget krav på vilken teknik som används utan vi valde att byta kodspråk och ramverk.
+
 Projektet bygger på en serverapplikation som skrivs i PHP (version 7.*) och utgår ifrån ramverket [Laravel](https://laravel.com/) som följer en MVC-struktur. Därför begränsas applikationen helt och hållet till hur ramverket är uppbyggt.
 
 Applikationen använder sig utav en MySQL-databas för att hantera persistent lagring av data. Se databasmodell [här](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/database/DatabaseModel.pdf).
