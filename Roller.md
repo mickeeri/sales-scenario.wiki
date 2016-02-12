@@ -1,4 +1,4 @@
-###Tetsansvarig
+###Testansvarig
 * Ansvarig att testdokumentationen är klar innan fredagsmötet
 * Ser till att tester planeras, skrivs och genomförs
 * Agerar bollplank och hjälp om oklarheter och strul med tester
