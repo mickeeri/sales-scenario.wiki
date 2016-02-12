@@ -25,17 +25,17 @@ Företag: CRM Competence Industry Solutions AB
 | Frida Holmström | fh222dt@student.lnu.se | fringillas |
 
 ### Bakgrund till projektets uppkomst
-Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario, där säljare kan registrera sig för att bland annat komma åt en så kallad "Blog Radio" där det går att lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst med större tillgänglighet än tidigare. 
+Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario, där säljare kan registrera sig för att bland annat komma åt en så kallad "Blog Radio", där det går att lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst, med större tillgänglighet än tidigare. 
 
 Projektet ingår i kursen Webbprojekt I (1DV411) som ges vid Linnéuniversitetet i Kalmar. 
 
 ### Syfte med projektet
-Projektets syfte blir att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in för att ta del av podcasts från ett antal berömda säljexperter. Tanken är att användaren via den [befintliga webbsidan]( http://salesscenario.com/) ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
+Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från ett antal berömda säljexperter. Tanken är att användaren via den [befintliga webbsidan]( http://salesscenario.com/) ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
-Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation som når de krav som finns specificerade i visionen och kravspecifikationen.
+Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i visionen och kravspecifikationen.
 
-Målsättningen är att kunden känner sig nöjd med och gärna gör reklam för applikationen, samt att den blir ett viktigt vertkyg för att locka investerare. Förhoppningen är att tjänsten blir en primär del av företagets affärsidé. 
+Målsättningen är att kunden känner sig nöjd med och gärna gör reklam för applikationen, samt att den blir ett viktigt verktkyg för att locka investerare. Förhoppningen är att tjänsten blir en primär del av företagets affärsidé. 
 
 Målet är att alla medlemmar upplever att:
 * de har presterat sitt bästa för att leverera slutprodukten och det är någonting de gärna visar upp i sin framtida portfolio.
@@ -96,7 +96,7 @@ Möten genom Skype kommer ske med fasta datum:
 Kundansvariga har kontakt med kund varje vecka via Skype. Fredagar 14:30 presenteras resultatet av iterationens arbete med produktdemonstration. I övrigt sker kontakt med kund vid behov. 
 
 ### Projektorganisation
-Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes från början. Tanken är att ha två personer som delar på dessa ansvar, eftersom det blir mindre sårbart för eventuell frånvaro. För att få närmare koppling mellan projektledning och kund är Roy både kund-/kravansvarig och en av projektledarna. 
+Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes från början. Tanken är att ha två personer som delar på dessa ansvar, eftersom det blir mindre sårbart vid eventuell frånvaro. För att få en närmare koppling mellan projektledning och kund är Roy både kund-/kravansvarig och en av projektledarna. 
 
 Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets gång. 
 
