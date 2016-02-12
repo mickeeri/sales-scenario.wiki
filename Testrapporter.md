@@ -6,13 +6,8 @@
 
 ### Systemtest
 
-[![alt text][2]][2]
-
-  [2]: ./testrapport_iteration_2.png (hover text)
-
-
-####[Iteration 2](./testrapport_iteration_2.png)
-![testfall](./testrapport_iteration_2.png)
+[![testfall][2]][2]
+  [2]: ./testrapport_iteration_2.png (testfall)
 
 
 #### Testmiljö
