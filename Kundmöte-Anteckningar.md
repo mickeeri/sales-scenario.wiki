@@ -1,5 +1,18 @@
 [Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
 
+### 12/3 2016
+Närvarande:
+Rebecca - Stefan - Roy - Andréas
+ * Skype strulade för Andréas
+ * Kunden undrade varför vi hårdkodat in första leverans av spelaren.
+ * Utlovad innehåll nästa leverans
+  * CRUD för experter
+  * Stefan ska kunna ladda upp ljudklipp
+  * Spelaren kan läsa mp3 dynamiskt eft. uppladdning
+  * Kund har inte egen synpunkt på bildforma på experter
+   * Vi bestämde/föreslog jpg och png som lämpligt åt kunden
+   * Rebecca deltar även näst fredag under leverans. Troligen sista gången hon är med
+
 ### 21/1 2016
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
