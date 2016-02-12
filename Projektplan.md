@@ -83,7 +83,7 @@ Projektet kommer att bestå utav cirka 20 användningsfall. Projektet beräknas 
 * Podcast
 * Tag
 
-Vidare kommer applikationen bestå av 8 webbsidor (vyer). 
+En vanlig användare kommer att ha tillgång till 8 webbsidor (vyer), därutöver tillkommer en adminpanel.  
 
 ### Kommunikationsplan
 Möten kommer att ske med Skype. För skriftlig kommunikation har gruppen en egen kanal i Slack. Där publiceras även realtidsuppdateringar från Github. Slack tillåter också privat kommunikation mellan två medlemmar. 
