@@ -7,7 +7,7 @@
 ### Systemtest
 
 ####Iteration 2
-[![testfall](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test-reports/Screen%20Shot%202016-02-05%20at%2011.35.04.png)](https://raw.githubusercontent.com/rn222cx/1DV411_Grupp3/master/docs/test-reports/Screen%20Shot%202016-02-05%20at%2011.35.04.png?token=AIQKKSiXSA1k8l3R0boM5-6_bG-6kY0Mks5WxuOcwA%3D%3D)
+[![testfall](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test-reports/Screen%20Shot%202016-02-05%20at%2011.35.04.png)](https://raw.githubusercontent.com/rn222cx/1DV411_Grupp3/master/docs/test-reports/Screen%20Shot%202016-02-05%20at%2011.35.04.png?token=AIQKKSiXSA1k8l3R0boM5-6_bG-6kY0Mks5WxuOcwA%3D%3D)]
 
 ####Iteration 3
 
