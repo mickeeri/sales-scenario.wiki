@@ -92,9 +92,9 @@ BK 2: Användare kan lyssna på podcasts från en rad berömda säljexperter.
 
 --BK 2.1: Användare skall på ett enkelt sätt kunna skapa ett konto för att kunna logga in på tjänsten.
 
+<strike>
 --BK 2.2: Användare skall få en designmässigt tilltalande upplevelse av tjänsten och ska fritt kunna använda webbplatsen i mobil, surfplatta och dator.
-
-  <s>support</s> <del>other</del> <strike>tags</strike>
+</strike>
 
 BK 3: Administratören av applikationen skall, via en användarvänlig 
 administrationspanel, på ett effektivt sätt kunna hantera podcasts, säljexperter och användare. 
