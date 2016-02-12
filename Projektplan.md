@@ -25,7 +25,7 @@ Företag: CRM Competence Industry Solutions AB
 | Frida Holmström | fh222dt@student.lnu.se | fringillas |
 
 ### Bakgrund till projektets uppkomst
-Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario, där säljare kan registrera sig för att bland annat komma åt en så kallad "Blog Radio". Tanken är dock att börja om från grunden och ta fram en tjänst med större tillgänglighet än tidigare. 
+Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario, där säljare kan registrera sig för att bland annat komma åt en så kallad "Blog Radio" där det går att lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst med större tillgänglighet än tidigare. 
 
 Projektet ingår i kursen Webbprojekt I (1DV411) som ges vid Linnéuniversitetet i Kalmar. 
 
