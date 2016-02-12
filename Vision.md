@@ -86,7 +86,7 @@ I dagsläget finns en applikation, Sales Scenario, för iPad, som har funktioner
 På marknaden erbjuds utbildning och rådgivning till säljare via säljcoacher, kurser, seminarium mm. De flesta vänder sig till ett företags säljavdelning i stort, och inte direkt till den enskilde säljaren. Om man som säljare själv vill förkovra sig på olika sätt är det svårt att göra detta.  Sales Scenario siktar på att ge rådgivning och inspiration på helt personlig basis till säljare som vill utvecklas, även utan inblandning av arbetsgivaren. I dagsläget finns inget liknande system som Sale Scenario siktar på att utvecklas till på sikt. Det erbjuds istället på olika håll, olika sorters stöd och rådgivining riktade till säljare. Sale Scenario kommer erbjuda allt detta i ett och samma system.
  
 ### Baskrav
-BK 1: Användares intryck av applikationen skall vara designmässigt modernt (cool).
+BK 1: Användares intryck av applikationen skall vara designmässigt modernt.
  * BK 1.1: Applikationens design ska fungerar i såväl mobil, surfplatta som dator.
 
 BK 2: Användare kan lyssna på podcasts från en rad berömda säljexperter.
