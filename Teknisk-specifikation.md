@@ -22,4 +22,4 @@ Automatiska tester skrivs i Laravel's miljö Integrated som bygger på PHPUnit.
 Alla dokument och filer versionshanteras på github, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) för rekomenderat arbetsflöde. Vissa dokument som består mestadels utav tabeller ligger i ett samlat Google Spreadsheets, se detta [här](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)(Kräver tillåtelse för att kunna ses)
 
 ##Publicering
-Efter varje iteration är avslutad publiceras den nya applikationen publikt av den tekniskt ansvariga för den veckan. Under utveckling sker publicering på [Binera](http://www.binero.se) på domänen [utbildning.fridaholmstrom.se/](http://utbildning.fridaholmstrom.se/) 
+Efter varje iteration är avslutad publiceras den nya applikationen publikt av den tekniskt ansvariga för den veckan. Under utveckling sker publicering på [Binero](http://www.binero.se) på domänen [utbildning.fridaholmstrom.se/](http://utbildning.fridaholmstrom.se/) 
