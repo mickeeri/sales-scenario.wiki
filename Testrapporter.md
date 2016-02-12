@@ -41,6 +41,7 @@ Samtliga tester fungerar som planerat.
 #### Testmiljö
 
 #### Testmiljö
+
 Mac
 * Chrome ver.48.0
 
@@ -49,3 +50,4 @@ Android Nexus 6.0
 
 
 #### Analys
+Inga automatiska tester är skapade för denna iteration.
