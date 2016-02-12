@@ -34,4 +34,12 @@ Länk eller bild på veckans skärmdump
 
 #### Testmiljö
 
+#### Testmiljö
+Mac
+* Chrome ver.48.0
+
+Android Nexus 6.0
+* Chrome ver.48.0
+
+
 #### Analys
