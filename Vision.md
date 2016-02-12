@@ -79,10 +79,11 @@ Beställare. Säljare och grundare av CRM Competence Europe AB som äger varumä
 Producerar bloggradioinslag som publiceras via applikationen.
 
 ### Liknande/Konkurrerande system
-I dagsläget finns en applikation, Sales Scenario, för iPad, som har funktioner som säljstatistik, bloggradio, chat-funktion mm. Men den lider av svårhanterad administration och är bunden till specifika enheter. 
-Det finns en rad podcasts som vänder sig till säljare, tex "The Advanced Selling Podcast" och "Salesman Podcast".
-På marknaden erbjuds utbildning och rådgivning till säljare via säljcoacher, kurser, seminarium mm. De flesta vänder sig till ett företags säljavdelning i stort, och inte direkt till den enskilde säljaren. Sales Scenario siktar istället på att ge rådgivning och inspiration på helt personlig basis.
+_Förslag från Frida (tycker det blir för långt)_
 
+I dagsläget finns en applikation, Sales Scenario, för iPad, som har funktioner som säljstatistik, bloggradio, chat-funktion mm. Men den lider av svårhanterad administration och är bunden till specifika enheter. Det finns en rad podcasts som vänder sig till säljare, tex "The Advanced Selling Podcast" och "Salesman Podcast". Dessa kan man lyssna och prenumerera på i iTunes. Det kan vara svårt att hitta en specifik podcast man vill lyssna på, bland det stora utbudet på itunes. Att avgöra innehållets kvalitet är än svårare. Därför finns behovet av ett kurerat innehåll som valts av en erfaren säljare. Endast erkända experter väljs ut till Sale Scenarios podcaster. 
+
+På marknaden erbjuds utbildning och rådgivning till säljare via säljcoacher, kurser, seminarium mm. De flesta vänder sig till ett företags säljavdelning i stort, och inte direkt till den enskilde säljaren. Om man som säljare själv vill förkovra sig på olika sätt är det svårt att göra detta.  Sales Scenario siktar på att ge rådgivning och inspiration på helt personlig basis till säljare som vill utvecklas, även utan inblandning av arbetsgivaren. I dagsläget finns inget liknande system som Sale Scenario siktar på att utvecklas till på sikt. Det erbjuds istället på olika håll, olika sorters stöd och rådgivining riktade till säljare. Sale Scenario kommer erbjuda allt detta i ett och samma system.
  
 ### Baskrav
 BK 1: Användares intryck av applikationen skall vara designmässigt modernt (cool).
