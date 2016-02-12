@@ -8,6 +8,10 @@ __Alla närvarande__ (Matilda lämnade mötet efter 15 minuter)
 * Implementationer har deadline 08.00 fredag morgon
 * Publicera till utvecklingsserver 08.30 meddela testansvarig när detta är färdigt
 * Skicka teknisk specifikation till Emil? Vi frågar på handledarmötet
+* Risklista tas bort från wikin och länkar till google docs
+* Känslan i teknisk specifikation är att vi var tvugna att använda PHP, uppdateras.
+* Git Workflow uppdateras
+* Mockups för desktop skapas nästa vecka
 
 
 ### 10/2 2016
