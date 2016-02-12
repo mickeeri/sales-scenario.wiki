@@ -11,11 +11,9 @@ Erik har spelat in en kort video där han demonstrerar hur nedanstående workflo
 3. Gör en merge från huvud-branchen (master, om du inte jobbar i nestlade branches) till den branch du jobbar i.
   * Lös eventuella konflikter som uppstår
 
-4. Byt branch till huvud-branchen (master, om du inte jobbar i nestlade branches).
+4. Skapa en pull request på Github.
 
-4. Gör en merge från den branchen du jobbade i.
-
-5. Gör en push från huvud-branchen (master, om du inte jobbar i nestlade branches). 
+5. Avvakta kommentar från tekniskt ansvarig, annars drar den tekniskt ansvarige in requesten i master när denne får tillfälla om koden ser bra ut
 
 ## Redigera/komplettera befintlig kod
 
