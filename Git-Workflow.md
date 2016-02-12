@@ -24,12 +24,3 @@ Gör sedan en merge från huvud-branchen (master, om du inte jobbar i nestlade b
   * Lös eventuella konflikter som uppstår
 Detta gör man för att se till att koden är uppdaterad innan man börjar göra ändringar.
 Sedan fortsätter man som beskrivet ovan
-
-
-##Hur vi bör jobba
-Utöver stegen ovan bör master vara produktions-branchen, d.v.s. det vi kan visa upp kunden varje vecka.
-
-Därför bör vi heller inte skicka all vår kod till den under veckorna, utan vi bör ha en branch per iteration. d.v.s. en som heter "Iteration 1", en som heter "Iteration 2" etc.
-
-###Varför då? 
-Vi kan tydligt se hur koden växer fram och se vart vi ligger. Förslagsvis mergas varje iterationsbranch in i master varje fredagsmöte och vi skapar även en branch för nästa iteration som skapas ur föregående branchen.
