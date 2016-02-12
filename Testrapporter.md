@@ -6,8 +6,8 @@
 
 ### Systemtest
 
-[![testfall][2]][2]
-  [2]: ./testrapport_iteration_2.png (testfall)
+[![testfall][1]][1]
+  [1]: ./testrapport_iteration_2.png (testfall)
 
 
 #### Testmiljö
