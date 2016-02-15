@@ -1,10 +1,1 @@
-## Iteration 3
-**Datum:** 2016-02-15
-
-
-**Version:** 0.1
-
-### Risklista
-
-[![risklista][3]][3]
-  [3]: ./risklista_iteration_3.png (risklista)
+[Risklista (Google Sheet)](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=688292102)
