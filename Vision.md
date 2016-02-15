@@ -1,4 +1,4 @@
-# Godkänd Vision
+# Vision 1.0
 
 ### Bakgrund och idébeskrivning 
 Sales Scenario är ett varumärke som ägs av CRM Competence Europe AB, som under 2016 kommer att etableras som ett amerikanskt bolag. I samband med det är målet att lansera ett community, där säljare kan få råd och tips från experter, för att blir bättre och vinna fler affärer.
