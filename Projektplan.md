@@ -25,12 +25,12 @@ Företag: CRM Competence Industry Solutions AB
 | Frida Holmström | fh222dt@student.lnu.se | fringillas |
 
 ### Bakgrund till projektets uppkomst
-Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario, där säljare kan registrera sig för att bland annat komma åt en så kallad "Blog Radio", där det går att lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst, med större tillgänglighet än tidigare. 
+Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario. Där kan säljare registrera sig för att bland annat komma åt en så kallad "Blog Radio", där det går att lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst, med större tillgänglighet än tidigare. 
 
 Projektet ingår i kursen Webbprojekt I (1DV411) som ges vid Linnéuniversitetet i Kalmar. 
 
 ### Syfte med projektet
-Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från ett antal berömda säljexperter. Tanken är att användaren via den [befintliga webbsidan]( http://salesscenario.com/) ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
+Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från ett antal berömda säljexperter. Tanken är att användaren, via den [befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
 Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i visionen och kravspecifikationen.
@@ -86,14 +86,14 @@ Projektet kommer att bestå utav cirka 20 användningsfall. Projektet beräknas 
 En vanlig användare kommer att ha tillgång till 8 webbsidor (vyer), därutöver tillkommer en adminpanel.  
 
 ### Kommunikationsplan
-Möten kommer att ske med Skype. För skriftlig kommunikation har gruppen en egen kanal i Slack. Där publiceras även realtidsuppdateringar från Github. Slack tillåter också privat kommunikation mellan två medlemmar. 
+Möten kommer att ske med Skype. För skriftlig kommunikation har gruppen en egen kanal i Slack. Där publiceras även realtidsuppdateringar från Github. Slack tillåter även privat kommunikation mellan två medlemmar. 
 
 Möten genom Skype kommer ske med fasta datum:
 * Måndagar kl 10:00 med handledare 
 * Onsdagar kl 10:00 med Grupp 
 * Fredagar kl 13:00 med Grupp 
 
-Kundansvariga har kontakt med kund varje vecka via Skype. Fredagar 14:30 presenteras resultatet av iterationens arbete med produktdemonstration. I övrigt sker kontakt med kund vid behov. 
+Kundansvariga har kontakt med kund varje vecka via Skype. Fredagar 14:30 presenteras resultatet av iterationens arbete med en produktdemonstration. I övrigt sker kontakt med kund vid behov. 
 
 ### Projektorganisation
 Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes från början. Tanken är att ha två personer som delar på dessa ansvar, eftersom det blir mindre sårbart vid eventuell frånvaro. För att få en närmare koppling mellan projektledning och kund är Roy både kund-/kravansvarig och en av projektledarna. 
