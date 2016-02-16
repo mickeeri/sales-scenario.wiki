@@ -1,5 +1,12 @@
+15/2 2016
+_Alla närvarande_
+* Handledning med Sherif, oklarheter om inlämning reddes ut
+* Alla dokument ska vara uppdaterade och snygga redovisning på fredag
+* Erik har fixat lite i routes
+* Alla testar att ljudspelaren funkar i samtliga angivna enheter och bekräftar till Matilda
+
 ### 12/2 2016
-__Alla närvarande__ (Matilda lämnade mötet efter 15 minuter)
+_Alla närvarande (Matilda lämnade mötet efter 15 minuter)_
 * Genomgång av hur testdokumenten är strukturerade
 * PHPUnit krånglar med composer
 * Open Sans gäller som font
