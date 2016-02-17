@@ -3,10 +3,6 @@ Sales Scenario
 
 ### Kund med kontaktuppgifter
 
-Kontaktperson: Rebecca Sebernby  
-e-mail: rebecca.sebernby@crmcompetence.se  
-tel: +46 (0)76 172 59 81
-
 Beställare: Stefan Johansson  
 e-mail: Stefan.johansson@crmcompetence.se  
 Tel. +46 (0)70 378 44 70
@@ -30,7 +26,7 @@ Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scena
 Projektet ingår i kursen Webbprojekt I (1DV411) som ges vid Linnéuniversitetet i Kalmar. 
 
 ### Syfte med projektet
-Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från ett antal berömda säljexperter. Tanken är att användaren, via den [befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
+Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från berömda säljexperter. Tanken är att användaren, via den [befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
 Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i visionen och kravspecifikationen.
@@ -39,7 +35,6 @@ Målsättningen är att kunden känner sig nöjd med och gärna gör reklam för
 
 Målet är att alla medlemmar upplever att:
 * de har presterat sitt bästa för att leverera slutprodukten och det är någonting de gärna visar upp i sin framtida portfolio.
-
 * de har erhållit ny kunskap som gör att de blir bättre webbutvecklare.
 * det har varit ett intressant projekt att jobba med och att de har varit delaktiga i projektets utförande.
 
@@ -88,7 +83,7 @@ En vanlig användare kommer att ha tillgång till 8 webbsidor (vyer), därutöve
 ### Kommunikationsplan
 Möten kommer att ske med Skype. För skriftlig kommunikation har gruppen en egen kanal i Slack. Där publiceras även realtidsuppdateringar från Github. Slack tillåter även privat kommunikation mellan två medlemmar. 
 
-Möten genom Skype kommer ske med fasta datum:
+Möten genom Skype kommer ske följande tider:
 * Måndagar kl 10:00 med handledare 
 * Onsdagar kl 10:00 med Grupp 
 * Fredagar kl 13:00 med Grupp 
