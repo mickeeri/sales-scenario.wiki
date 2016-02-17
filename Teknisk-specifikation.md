@@ -1,5 +1,5 @@
 ##Server
-Kunden har idag en befintlig hemsida på Binero som är skapad i Umbraco som är byggt på ASP.NET. Kunden har inget krav på vilken teknik som används utan vi valde att byta kodspråk och ramverk.
+Kunden har idag en befintlig hemsida på Binero, som är skapad i Umbraco, som är byggt på ASP.NET. Kunden har inget krav på vilken teknik som skall användas, så vi valde att byta kodspråk och ramverk.
 
 Projektet bygger på en serverapplikation som skrivs i PHP (version 7.*) och utgår ifrån ramverket [Laravel](https://laravel.com/) som följer en MVC-struktur. Därför begränsas applikationen helt och hållet till hur ramverket är uppbyggt.
 
@@ -13,13 +13,13 @@ Serverapplikationen svarar med HTML-sidor som kan presenteras i webbläsare hos 
 För att förbättra användarupplevelsen används JavaScript för att modifiera innehåll på sidan tillsammans med biblioteket jQuery(verion 2.1.4).
 
 ##Utvecklingsmiljö
-Som utvecklingsmiljö har vi valt att använda oss utav Homestead som är en Vagrantmaskin. Detta ger en likadan utvecklingsmiljö till alla i projektet oavsett om utvecklarna använder Mac/Windows/Linux. För dokumentation om hur man kommer igång med homestead med applikationen, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
+Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Vagrantmaskin. Detta ger en likadan utvecklingsmiljö till alla i projektet, oavsett om utvecklarna använder Mac/Windows/Linux. För dokumentation om hur man kommer igång med homestead med applikationen, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
 
 ##Testning
-Automatiska tester skrivs i Laravel's miljö Integrated som bygger på PHPUnit.
+Automatiska tester skrivs i Laravels miljö Integrated som bygger på PHPUnit.
 
 ##Versionshantering
-Alla dokument och filer versionshanteras på github, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) för rekomenderat arbetsflöde. Vissa dokument som består mestadels utav tabeller ligger i ett samlat Google Spreadsheets, se detta [här](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)(Kräver tillåtelse för att kunna ses)
+Alla dokument och filer versionshanteras på github, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) för rekommenderat arbetsflöde. Vissa dokument, som består mestadels utav tabeller, ligger i ett samlat Google Spreadsheets, se detta [här](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)(Kräver tillåtelse för att kunna ses)
 
 ##Publicering
 Efter varje iteration är avslutad publiceras den nya applikationen publikt av den tekniskt ansvariga för den veckan. Under utveckling sker publicering på [Binero](http://www.binero.se) på domänen [utbildning.fridaholmstrom.se/](http://utbildning.fridaholmstrom.se/) 
