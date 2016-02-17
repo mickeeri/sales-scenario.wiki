@@ -95,7 +95,7 @@ Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes
 
 Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets gång. 
 
-##### Roller
+##### Ansvarsfördelning
 * Projektledare: Sofia Johansson & Roy Nilsson  
 * Testansvarig: Matilda Ingman  
 * Tekniskt-ansvarig: 
@@ -103,16 +103,6 @@ Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets g�
     * Frida Holmström (Iteration 3+)  
 * Kund-/kravansvariga: Andréas Anemyr & Roy Nilsson  
 
-### Ansvarsfördelning
-Projektledarna kommer att vara ansvariga för projektet som helhet. I praktiken innebär det: 
-* Fördelning av arbetsuppgifter. 
-* Se till att varje iterations uppgifter blir utförda. 
-* Säkerställa att all dokumentation är uppdaterad. 
-* Ha ansvar för Product backlog.
-
-Kund-/kravansvariga kommer att ansvara för kravinsamling och kundkontakt. 
-
-Den testansvarige kommer att ansvara för att tester utförs och för att dokumentationen kring tester förs. 
-
-Den tekniskt ansvarige får ansvar för att applikationen varje iteration publiceras och fungerar på ett webbhotell. 
+### Roller
+Se [Roller](https://github.com/rn222cx/1DV411_Grupp3/wiki/Roller) 
 
