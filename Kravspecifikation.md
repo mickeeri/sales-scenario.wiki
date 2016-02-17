@@ -95,11 +95,11 @@ Applikationen ska vara användarvänligt och modern
 #### 5. Inloggad administratör
 * 01: Skapa nya experter
 * 02: Kan ladda upp nya ljudfiler som kopplas till expert
-* 03: En ljudfil har en titel
+* 03: En uppladdad podcast har en titel
 * 04: Redigera en användares profil
   * Epost, Lösenord
 * 05: Redigera en experts profil
-   * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text, ljudfil, titel till ljudfil.
+   * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text.
 * 07: Inaktivera användare
 
 #### 6. Expert
