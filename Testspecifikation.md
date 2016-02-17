@@ -10,7 +10,7 @@ För att skriva tester effektivt kommer den som kodat funktionalitet även att t
 Testerna kommer att bestå dels av manuella tester, dels av automatiska tester där vi använder testramverket Integrated. Vi kommer givetvis att testa såväl i lokal som publik miljö. Testningen kommer att ske i moderna webbläsare på en mängd olika enheter: mobiler, surfplattor, datorer etc. 
 
 ### Manuella testfall
-[Se dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Manuella-testfall)
+[Kalkylblad med manuella tester](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=1342687002)
 
 ### Automatiska testfall
 Testerna körs genom terminalen med kommandot "./vendor/bin/phpunit" för att köra alla tester som är skapade i testmappen. Det går även att exekvera enskilda tester genom att ange sökvägen till testfilen efter "./vendor/bin/phpunit"
@@ -21,7 +21,8 @@ Exempel på lyckat test gällande registrering av användare visas nedan.
 
 De tre ensamma punkterna över texten "Time:" har en betydelse: varje punkt indikerar lyckat test och vid misslyckat test indikeras ett rött "F" eller "E" istället för punkt samt ett felmeddelande.
 
-[Kalkylblad med automatiska och manuella tester](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=1320472906)
+### Testrapport
+[Kalkylblad med testrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=1320472906)
 
 
 
