@@ -19,7 +19,8 @@ _Alla närvarande_
 * Risk: Vissa hjälper väldigt mycket - när vi behöver hjälp flaggar vi till alla i Slack
 * Commits: När vi jobbar i grupp syns det ej i commits - påpeka i iterationssammanfattningen
 * Frida laddar upp två testspelare med olika filtyper som alla testar innan mötet på fredag
-* 
+* Seeds - lägg in våra experter som exempelexperter i seeds
+* Projektplan och vision måste uppdateras inför fredag (Andréas och Sofia fixar vision, Matilda projektplanen)
 
 ### 15/2 2016
 _Alla närvarande_
