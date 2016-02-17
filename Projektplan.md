@@ -100,7 +100,7 @@ Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes
 
 Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets gång. 
 
-##### Ansvarsfördelning
+##### Roller
 * Projektledare: Sofia Johansson & Roy Nilsson  
 * Testansvarig: Matilda Ingman  
 * Tekniskt-ansvarig: 
