@@ -10,11 +10,13 @@ Vill kunna genom en administratör panel:
 * registrera nya experter samt ladda upp tillhörande ljudspår till dem.  
 * redigera eller inaktivera säljare och experter vid behov.  
 
-#### Expert
-* Vill kunna ha kontakt med Administartör genom mail.
-
 #### Säljare
 * Vill kunna lyssna på de olika experterna genom bloggradion.
+
+## Sekundär aktör
+
+#### Expert
+* Kunna vidarebefordra ljudfiler samt information till admin.
 
 ## Riskkrav
 * Fungerande lokal utvecklingsmiljö för pc och mac.
