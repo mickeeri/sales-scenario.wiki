@@ -26,7 +26,7 @@ Kunden har i dagsläget applikationer för iPad och iPhone vid namn Sales Scenar
 Projektet ingår i kursen Webbprojekt I (1DV411) som ges vid Linnéuniversitetet i Kalmar. 
 
 ### Syfte med projektet
-Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från berömda säljexperter. Tanken är att användaren, via den [befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
+Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från berömda säljexperter. Tanken är att användaren, via [den befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
 Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i visionen och kravspecifikationen.
