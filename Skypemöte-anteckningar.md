@@ -1,3 +1,26 @@
+###17/2 2016
+_Alla närvarande_
+* Vi har fått feedback från Tobbe - vissa dokument saknas
+* Kravspec - är experten en aktör?
+* Tobbe: Bättre med siffror än punktlista för enklare hänvisning
+* Tobbe: Testbarhet "normal användning" är inte testbart
+* Tobbe: spårbarhet till baskrav, bättre hänvisning till bk
+* I wikin, stryk i planeringen så det tydligt framgår vad som är gjort
+* Lägg md-fil i designkatalogen och informera om vilka mockups som gäller
+* Oklart vilka dokument som förväntas levereras, vad vill Tobbe egentligen ha?
+* Sofia ger feedback till Tobbe
+* Bemöt kritik och ta med saknade dokument på fredag
+* Frida klonar ner hela wikin och skickar in
+* Ska admin kopplas till användare redan nu? Selectruta där användaren kan kopplas till redan befintligt användare istället? Ta en printscreen och skicka till Stefan och fråga hur han vill ha det egentligen
+* Standardbild om ingen bild laddas upp? Vill Stefan kunna lägga upp expert utan bild?
+* Adminpanelen - endast manuella tester där
+* Taggar - Andréas och Roy frågar om nya behöver kunna läggas till
+* Vi får olika felmeddelanden i olika miljöer, vi bör pusha till webbhotell och testa där - Erik fixar
+* Risk: Vissa hjälper väldigt mycket - när vi behöver hjälp flaggar vi till alla i Slack
+* Commits: När vi jobbar i grupp syns det ej i commits - påpeka i iterationssammanfattningen
+* Frida laddar upp två testspelare med olika filtyper som alla testar innan mötet på fredag
+* 
+
 ### 15/2 2016
 _Alla närvarande_
 * Handledning med Sherif, oklarheter om inlämning reddes ut
