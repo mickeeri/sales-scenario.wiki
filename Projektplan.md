@@ -21,7 +21,7 @@ Företag: CRM Competence Industry Solutions AB
 | Frida Holmström | fh222dt@student.lnu.se | fringillas |
 
 ### Bakgrund till projektets uppkomst
-Kunden har i dagsläget en applikation för iPad och iPhone vid namn Sales Scenario. Där kan säljare registrera sig för att bland annat komma åt en så kallad "Blog Radio", där det går att lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst, med större tillgänglighet än tidigare. 
+Kunden har i dagsläget applikationer för iPad och iPhone vid namn Sales Scenario. Där kan säljare registrera sig för att bland annat komma åt en så kallad "Blog Radio", där det går att lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst, med större tillgänglighet än tidigare. 
 
 Projektet ingår i kursen Webbprojekt I (1DV411) som ges vid Linnéuniversitetet i Kalmar. 
 
@@ -31,7 +31,7 @@ Projektets syfte är att utveckla en plattformsoberoende webbtjänst där sälja
 ### Projektets mål
 Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i visionen och kravspecifikationen.
 
-Målsättningen är att kunden känner sig nöjd med och gärna gör reklam för applikationen, samt att den blir ett viktigt verktkyg för att locka investerare. Förhoppningen är att tjänsten blir en primär del av företagets affärsidé. 
+Målsättningen är att kunden känner sig nöjd med och gärna gör reklam för applikationen, samt att den blir ett viktigt verktyg för att locka investerare. Förhoppningen är att tjänsten blir en primär del av företagets affärsidé. 
 
 Målet är att alla medlemmar upplever att:
 * de har presterat sitt bästa för att leverera slutprodukten och det är någonting de gärna visar upp i sin framtida portfolio.
@@ -42,14 +42,14 @@ Målet är att alla medlemmar upplever att:
 Projektet har totalt 1260 arbetstimmar fördelat på 7 deltagare. Varje individ har i genomsnitt 20 arbetstimmar per vecka för att arbeta med projektet. Arbetsfördelning sker på veckomöten med hänsyn till antalet timmar som ska arbetas. Gruppen har säkerställt rutiner för att inte projektets arbetsuppgifter krockar med andra kurser genom att ha fasta tider, samt att en gruppmedlem rapporterar om denne har andra göromål.
 
 ### Tidplan för projektet, med milstolpar för deadlines
-Vecka 3 Uppstart
+~~Vecka 3 Uppstart~~
 
-Vecka 4 – 5 Inception				
-* 2016-02-05 Inception Major Milestone 
-    * Vision signerad av kund och alla projektintressenter är överrens.
-    * Stora tekniska risker undanröjda.
-    * Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser.
-    * Skicka material till referentgrupp för Inception.
+~~Vecka 4 – 5 Inception~~		
+* ~~2016-02-05 Inception Major Milestone~~
+  * ~~Vision signerad av kund och alla projektintressenter är överrens.~~
+  * ~~Stora tekniska risker undanröjda.~~ 
+  * ~~Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser.~~
+  * ~~Skicka material till referentgrupp för Inception.~~
 
 Vecka 6 – 7 Elaboration
 * 2016-02-19 Elaboration Major Milestone
