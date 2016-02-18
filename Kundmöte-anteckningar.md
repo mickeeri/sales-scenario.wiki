@@ -89,10 +89,10 @@ BILD INTERAKTIONSDESIGN!!!
 
 Sales-Scenario var nöjda med genomgången och hade inte några som helst tveksamheter mot vad vi gått igenom.
 
-1 Framtid funktionalitet, klick räknare för säljare.
-2 Extremt nöjda med mockup
-3 Rebecca slutar :(
-4 De gillar bilden player 2.1 (Rund play/pause knapp)
+1. Framtid funktionalitet, klick räknare för säljare.
+2. Extremt nöjda med mockup
+3. Rebecca slutar :(
+4. De gillar bilden player 2.1 (Rund play/pause knapp)
 
 ### 29/1 2016
 Positiv Respons från kund som vill ha nytt möte!
