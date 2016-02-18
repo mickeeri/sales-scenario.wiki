@@ -64,7 +64,7 @@ viktigt i detta projekt, läggs till framtida krav.
 3. Vi bestämmer att podcast är den term vi kommer att använda och slopar därmed ”bloggradio”. Stefan vill ha termen bloggradio i rubriker/menyer på websidan men kan benämnas podcast i dokumenten.
 4. En grupp på 4st studenter sätter sig i veckan och filar på gränssnittet. Förslag lämnas via mail till Rebecca.
 5. Rebecca paketerar några ljudfiler, texter samt bilder och skickar till Andreas och Roy. 
-6. 6. Rebecca kollar upp hur många ljudfiler som finns i dagsläget samt hur många experter det finns. Idag finns 40-50st ljudfiler och 15st experter. Målet är att lägga upp en ny ljudfil per dag.
+6. Rebecca kollar upp hur många ljudfiler som finns i dagsläget samt hur många experter det finns. Idag finns 40-50st ljudfiler och 15st experter. Målet är att lägga upp en ny ljudfil per dag.
 7. Andreas och Roy hör av sig när de vill ha nästa möte.
 
 ### 21/1 2016
