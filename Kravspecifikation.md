@@ -5,18 +5,18 @@
 ## Primära aktörer
 
 #### Administratör
-Vill kunna genom en administratörspanel:  
+Ska kunna genom en administratörspanel:  
  1. redigera text och bild smidigt och enkelt på webbsidan.
  2. registrera nya experter samt ladda upp tillhörande ljudspår till dem.  
  3. redigera eller inaktivera säljare och experter vid behov.  
 
 #### Säljare
- 1. Vill kunna lyssna på de olika experterna genom bloggradion.
+ 1. Ska kunna lyssna på de olika experterna genom bloggradion.
 
 ## Sekundär aktör
 
 #### Expert
- 1. Kunna bifoga ljudfiler samt information till administratör
+ 1. Ska kunna bifoga ljudfiler samt information till administratör
 
 ## Riskkrav  
  1. Inlärning Laravel
