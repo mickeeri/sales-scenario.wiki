@@ -5,7 +5,7 @@
 ## Primära aktörer
 
 #### Administratör
-Vill kunna genom en administratör panel:  
+Vill kunna genom en administratörspanel:  
  1. redigera text och bild smidigt och enkelt på webbsidan.
  2. registrera nya experter samt ladda upp tillhörande ljudspår till dem.  
  3. redigera eller inaktivera säljare och experter vid behov.  
