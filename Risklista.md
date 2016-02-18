@@ -2,7 +2,7 @@
 
 ##Risk status
 
-Riskerna kontrolleras varje vecka för att dessa ska vara under kontroll. Målet är att undanröja riskerna. Till ett stöd för att veta statusen för detta är riskerna indelad i staus enligt följande:
+Identifierade riskern kontrolleras/bevakas under projektet, allt för att dessa ska elimineras så gott det går. Målet är att undanröja riskerna maximalt. Som ett stöd för detta har vi delat in riskerna i en status enligt nedanstående:
 
 <pre> 
 1. TODO
