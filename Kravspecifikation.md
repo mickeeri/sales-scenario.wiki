@@ -84,11 +84,12 @@ Applikationen ska vara användarvänligt och modern
 ## Funktionella krav 
 
 #### 1. Ej inloggad användare**
- 1.01: Registrera ny användare (Användarnamn, Epost, Lösenord)
- 1.02: Användare kan logga in med Användarnamn och lösenord
- 1.03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
- 1.04: Användare kan återställa lösenord med sin Epost
-
+ <pre>
+ 1.01 -> Registrera ny användare (Användarnamn, Epost, Lösenord)
+ 1.02 -> Användare kan logga in med Användarnamn och lösenord
+ 1.03 -> Användare kan välja att logga in med alternativet “Kom ihåg mig”
+ 1.04 -> Användare kan återställa lösenord med sin Epost
+ </pre>
 #### 2. Bloggradio
  2.01: Spela upp mp3 samt mp4 format
  2.02: Play/pause/stop ska finnas som val
