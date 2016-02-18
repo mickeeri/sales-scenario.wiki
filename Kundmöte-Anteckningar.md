@@ -27,16 +27,45 @@ Rebecca - Stefan - Roy - Andréas
 ### 1/2 2016
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
-* Framtid funktionalitet, klick räknare för säljare.
-* Extremt nöjda med mockup
-* Rebecca slutar :(
-* De gillar bilden player 2.1 (Rund play/pause knapp)
+
+1 Framtid funktionalitet, klick räknare för säljare.
+2 Extremt nöjda med mockup
+3 Rebecca slutar :(
+4 De gillar bilden player 2.1 (Rund play/pause knapp)
 
 ### 26/1 2016
+Närvarande:
+
+Rebecca - Stefan - Roy - Andréas
+Vid Protokoll: Rebecca, Sales-Scenario
+
 1. Diskussion kring betalningstjänst. CRMC vill ha fokus på podcast och vill att stycket ”framtida 
 funktionalitet” i kravspecifikationen lämnas till framtiden och möjligtvis framtida projekt. Det 
 absolut viktigaste är att få upp en podcast i webblösningen och att studenterna tänker på att 
 inte ta på sig för mycket arbete utan gör en bedömning om vad som hinns med i projektet.
+2. Frågor kring Admin rättigheter. 
+ * 3 stycken olika rättigheter i systemet har kunnat identifieras: User, Expert, Admin. Stefan  
+ tycker att 2 stycken rättigheter räcker till en början, fokusera på att få till user och admin i detta projekt.
+ * Ska enbart Stefan själv kunna administrera Experternas information samt ljudfiler eller 
+ vad ska Experten själv kunna administrera? Stefan tycker att enbart Admin rollen ska 
+ kunna administrera expert till en början. Se dokumentet Administration för förtydligande.
+ * (Om experten själv ska kunna lägga upp sin ljudfil ska Stefan kunna godkänna/publicera 
+den innan den visas i webbgränssnittet.) Läggs till framtida krav. Inget krav för detta 
+projekt.
+ * Vad ska kunna administreras kring användarna? Rebecca kollar och återkopplar till Andreas och Roy. Inget behövs administreras vad gäller användarna i detta projekt. Läggs till framtida krav. 
+ * Inledningsvis är Stefan själv den enda Admin. Om möjlighet finns så vill vi kunna lägga till 
+Admin rollen för fler användare. Stefan enda admin. Möjligheten att lägga till andra 
+användare som admin läggs till framtida krav och inte i detta projekt.
+ * En User ska inte kunna tas bort utan enbart inaktiveras då vi vill behålla historiken. Inte 
+viktigt i detta projekt, läggs till framtida krav.
+ * En användare skapar konto med användarnamn, e-post och lösenord.
+ * En användare loggar in med användarnamn och lösenord. Användarnamn måste vara unikt för en användare och därmed kontroll av detta då en ny användare skapas.
+ * Användarnamnet ska inte kunna ändras enbart e-post och lösenord.
+3. Vi bestämmer att podcast är den term vi kommer att använda och slopar därmed ”bloggradio”. Stefan vill ha termen bloggradio i rubriker/menyer på websidan men kan benämnas podcast i dokumenten.
+4. En grupp på 4st studenter sätter sig i veckan och filar på gränssnittet. Förslag lämnas via mail till Rebecca.
+5. Rebecca paketerar några ljudfiler, texter samt bilder och skickar till Andreas och Roy. 
+6. 6. Rebecca kollar upp hur många ljudfiler som finns i dagsläget samt hur många experter det finns. Idag finns 40-50st ljudfiler och 15st experter. Målet är att lägga upp en ny ljudfil per dag.
+7. Andreas och Roy hör av sig när de vill ha nästa möte.
 
 ### 21/1 2016
 Närvarande:
@@ -49,7 +78,6 @@ Rebecca - Stefan - Roy - Andréas
 * diverse inloggnings uppgifter kommer på mail
 * Befintligt grafisk profil finns. - utlovat mailas 21 jan - placeras i docs
 * Inbjudan fr. kund hälsa på 28/1 14:30, inbjudan finns http://www.crmcompetence.se/ 
-
 
 
 
