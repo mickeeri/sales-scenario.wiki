@@ -38,10 +38,12 @@ Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheet
 ## Kompabilitet
  1. Applikationen ska fungera väl för samtliga moderna webbläsare.
  2. Applikationen fungerar för olika enheter, såsom smartphone, tablet och pc.
-  1. Smartphone
-  2. Tablet
-  3. Pc 
- 3. Applikation kräver aktivering av javascript i webbläsaren
+   
+   1. Smartphone
+   2. Tablet
+   3. Pc 
+ 
+3. Applikation kräver aktivering av javascript i webbläsaren
 
 ## Användbarhet
  * Applikationen skall fungera i senaste version av följande webbläsare
