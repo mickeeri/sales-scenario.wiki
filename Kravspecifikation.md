@@ -91,30 +91,36 @@ Applikationen ska vara användarvänligt och modern
  1.04 -> Användare kan återställa lösenord med sin Epost
  </pre>
 #### 2. Bloggradio
- 2.01: Spela upp mp3 samt mp4 format
- 2.02: Play/pause/stop ska finnas som val
- 2.03: Bild och namn ska visas av experten
- 2.04: Titel på ljudspåret ska visas
- 2.05: Lista på inlagda ljudspår
-
+ <pre>
+ 2.01 -> Spela upp mp3 samt mp4 format
+ 2.02 -> Play/pause/stop ska finnas som val
+ 2.03 -> Bild och namn ska visas av experten
+ 2.04 -> Titel på ljudspåret ska visas
+ 2.05 ->Lista på inlagda ljudspår
+ </pre>
 #### 3. Inloggad user
- 3.01: Användare kan redigera sin epost och lösenord
- 3.02: Inloggad användare kan använda bloggradion.
- 3.03: Användare kan lista alla experter i bloggradion
- 3.04 :Användare kan sortera experter i bloggradion efter kunskapsområden
-
+ <pre>
+ 3.01 -> Användare kan redigera sin epost och lösenord
+ 3.02 -> Inloggad användare kan använda bloggradion.
+ 3.03 -> Användare kan lista alla experter i bloggradion
+ 3.04 -> Användare kan sortera experter i bloggradion efter kunskapsområden
+ </pre>
 #### 4. Ej inloggad administratör (admin-panel)
+ <pre>
  4.01: Logga in med Epost och lösenord.
-
+ </pre>
 #### 5. Inloggad administratör
- 5.01: Skapa nya experter
- 5.02: Kan ladda upp nya ljudfiler som kopplas till expert
- 5.03: En uppladdad podcast har en titel
- 5.04: Redigera en användares profil (Epost, Lösenord)
- 5.05: Redigera en experts profil
-   * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text.
- 5.07: Inaktivera användare
+ <pre>
+ 5.01 -> Skapa nya experter
+ 5.02 -> Kan ladda upp nya ljudfiler som kopplas till expert
+ 5.03 -> En uppladdad podcast har en titel
+ 5.04 -> Redigera en användares profil (Epost, Lösenord)
+ 5.05 -> Redigera en experts profil
+         (Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text)
+ 5.07 -> Inaktivera användare
+ </pre>
 
 #### 6. Expert
- 6.01: Styrs helt av administratör
-
+ <pre>
+ 6.01 -> Styrs helt av administratör
+ </pre>
