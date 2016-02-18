@@ -45,7 +45,8 @@ Mottagit en stående agend från kund som gäller för veckolevernaser i fortsä
 <pre>
 Hej!
  
-Vi bör ha en stående agenda för veckomötet som vi följer varje gång, för att vara effektiva. Jag föreslår följande, kom gärna med synpunkter.
+Vi bör ha en stående agenda för veckomötet som vi följer varje gång, för att vara 
+effektiva. Jag föreslår följande, kom gärna med synpunkter.
  
 -          Kort demo på utvecklad funktionalitet
 
