@@ -42,4 +42,4 @@ Stefan - Roy
   svar: Inget klart svar men visionen är att det kommer ökas med åren och kan blir väldigt många.
 * Med tanke på testning så använder Stefan pc med explorer, edge och chrome. 
 * Stefan vill skapa expert i samband med user som vi har implementerat idag.
-* Stefan undrar om användarna kommer ha en egen profil som de kan redigera. Inget krav utan bara nyfikenhet från Stefan.
+* Stefan undrar om användarna kommer ha en egen profil som de kan redigera, de fanns inte som mockup.
