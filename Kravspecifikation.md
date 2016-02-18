@@ -41,7 +41,7 @@ Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheet
  3. Applikation kräver aktivering av javascript i webbläsaren.
 
 ## Användbarhet
- * Applikationen skall fungera i senaste version av följande webbläsare
+Applikationen skall fungera i senaste version av följande webbläsare
  
  1. IE version
  2. Edge
