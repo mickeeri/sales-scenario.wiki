@@ -37,7 +37,7 @@ Rebecca - Stefan - Roy - Andréas
 Närvarande:
 
 Rebecca - Stefan - Roy - Andréas
-Protokoll: Rebecca
+* Protokoll: Rebecca
 
 1. Diskussion kring betalningstjänst. CRMC vill ha fokus på podcast och vill att stycket ”framtida 
 funktionalitet” i kravspecifikationen lämnas till framtiden och möjligtvis framtida projekt. Det 
