@@ -23,7 +23,7 @@ I det samlade [Google kalkylarket](https://docs.google.com/spreadsheets/d/1-D76f
 
 [Risklista](https://github.com/rn222cx/1DV411_Grupp3/wiki/Risklista)
 
-Tekniskt arbetssätt: [Git Workflow](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) | [Homestaed](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
+Tekniskt arbetssätt: [Git Workflow](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) | [Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
 
 [Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)
 
