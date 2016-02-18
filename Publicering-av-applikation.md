@@ -1,0 +1,31 @@
+#Instruktioner
+
+1. Öppna WinSCP eller liknande överföringsprogram.
+1. Anslut till server och navigera till applikationsroten.
+1. För över katalogerna: 
+`/app`
+`/resources`
+`/storage`
+1. Navigera till katalogen `/public`, notera att den kan heta `/public_html` på produktionsservern.
+1. För över katalogerna: 
+`/public/css`
+`/public/img`
+`/public/js`
+`/public/packages`
+1. Gå tillbaka till applikationsroten
+1. Kolla att filen `.env`har korrekta värden för databasanslutning. Om det ser felaktigt ut, kontakta ansvarig för produktionsservern. Kolla att `APP_ENV` inte har "local" som värde och att `APP_DEBUG`är satt till "false".
+1. Exportera den lokala databasen om det har skett migrationer sedan den senaste överföringen.
+
+#Överföringar
+
+##2016-02-05 (Erik)
+
+Resultat av Iteration 2 uppladdat, databas uppdaterad, inga felmeddelanden på produktionsserver. 
+
+##2016-02-12 (Erik & Frida)
+
+Resultat av Iteration 3 uppladdat, databas uppdaterad, inga felmeddelanden på produktionsserver. 
+
+##2016-02-17 (Erik)
+
+Masterbranch överförd på uppdrag av projektgruppen för att testa hittils gjorda implementationer då fel uppstått lokalt, databas uppdaterad, inga felmeddelanden på produktionsserver. 
