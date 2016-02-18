@@ -60,8 +60,8 @@ Inga automatiska tester är skapade för denna iteration.
 
 ### Systemtest
 
-[![testfall][1]][1]
-  [1]: . (testfall)
+[![testfall][3]][3]
+  [3]: . (testfall)
 
 
 #### Testmiljö
