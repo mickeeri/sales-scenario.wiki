@@ -83,7 +83,7 @@ Applikationen ska vara användarvänligt och modern
 
 ## Funktionella krav 
 
-#### 1. Ej inloggad användare**
+#### 1. Ej inloggad användare
  <pre>
  1.01 -> Registrera ny användare (Användarnamn, Epost, Lösenord)
  1.02 -> Användare kan logga in med Användarnamn och lösenord
