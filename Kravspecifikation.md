@@ -36,7 +36,9 @@ Vill kunna genom en administratör panel:
 Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=688292102), för förtydliganden.
 
 ## Kompabilitet
- 1. Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter smartphone, tablets, pc. Js förutsätts aktiverat för att nå samtliga funktioner.
+ 1. Applikationen ska fungera väl för samtliga moderna webbläsare, samt de olika enheter smartphone, tablets, pc. Js 
+ 2. Applikationen fungerar för olika enheter, såsom smartphone, tablet och pc.
+ 3. Applikation kräver aktivering av javascript i webbläsaren
 
 ## Användbarhet
  * Applikationen skall fungera i senaste version av följande webbläsare
