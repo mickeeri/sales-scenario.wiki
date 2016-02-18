@@ -75,7 +75,34 @@ PC
 Android Nexus 6.0
 * Chrome ver.48.0
 
-Listade tester fungerar som planerat
+### Utökad testmiljö
+_Viktiga delar testas i den utökade testmiljön, bestående av gruppmedlemmarnas samtliga enheter. Denna veckan testades ljudspelare i samtliga enheter_
+Mobiltelefoner
+* iPhone 4
+* iPhone 5
+* iPhone 6
+* Nexus 5
+* Oneplus Two
+* Sony Xperia z3
+* Sony Xperia
+* LG G3
+* Samsung Galaxy s4 mini
+* Samsung Galaxy s6
+
+Tablets
+* Xperia z2 tablet
+* Samsung Galaxy Galaxytab note 4
+* Samsung galaxy tab s
+* iPad mini
+* iPad 3
+
+Webbläsare i dator
+* Edge
+* Chrome
+* Firefox
+* Internet Explorer
+* Opera
+* Safari
 
 #### Analys
 Analys här
