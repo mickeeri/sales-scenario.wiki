@@ -36,12 +36,16 @@ Vill kunna genom en administratör panel:
 Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=688292102), för förtydliganden.
 
 ## Kompabilitet
- 1. Applikationen ska fungera väl för samtliga moderna webbläsare, samt de olika enheter smartphone, tablets, pc. Js 
+ 1. Applikationen ska fungera väl för samtliga moderna webbläsare.
  2. Applikationen fungerar för olika enheter, såsom smartphone, tablet och pc.
+  1. Smartphone
+  2. Tablet
+  3. Pc 
  3. Applikation kräver aktivering av javascript i webbläsaren
 
 ## Användbarhet
  * Applikationen skall fungera i senaste version av följande webbläsare
+ 
  1. IE version
  2. Edge
  3. Firefox
@@ -118,30 +122,3 @@ Applikationen ska vara användarvänligt och modern
 #### 06. Expert
  * 06.01: Styrs helt av admin
 
-###Funktionella krav listade
-:warning: = Ej påbörjat/behandlat/delegerat
-
-|Id  |Ref|Status |Notis|
-|-----|------------------|------------|--:|
-|01.01|:warning:|:warning:|:grey_question:|
-|01.02|:warning:|:warning:|:grey_question:|
-|01.03|:warning:|:warning:|:grey_question:|
-|01.04|:warning:|:warning:|:grey_question:|
-|02.01|:warning:|:warning:|:grey_question:|
-|02.02|:warning:|:warning:|:grey_question:|
-|02.03|:warning:|:warning:|:grey_question:|
-|02.04|:warning:|:warning:|:grey_question:|
-|02.05|:warning:|:warning:|:grey_question:|
-|03.01|:warning:|:warning:|:grey_question:|
-|03.02|:warning:|:warning:|:grey_question:|
-|03.03|:warning:|:warning:|:grey_question:|
-|03.04|:warning:|:warning:|:grey_question:|
-|04.01|:warning:|:warning:|:grey_question:|
-|05.01|:warning:|:warning:|:grey_question:|
-|05.02|:warning:|:warning:|:grey_question:|
-|05.03|:warning:|:warning:|:grey_question:|
-|05.04|:warning:|:warning:|:grey_question:|
-|05.05|:warning:|:warning:|:grey_question:|
-|05.06|:warning:|:warning:|:grey_question:|
-|05.07|:warning:|:warning:|:grey_question:|
-|06.01|:warning:|:warning:|:grey_question:|
