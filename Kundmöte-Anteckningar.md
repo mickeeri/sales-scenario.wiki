@@ -1,5 +1,15 @@
 [Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
 
+### 18/2 2016
+Närvarande: 
+Stefan - Roy
+* Hur många podcast förväntas en expert ha?  
+  svar: Inget klart svar men visionen är att det kommer ökas med åren och kan blir väldigt många.
+* Med tanke på testning så använder Stefan pc med explorer, edge och chrome. 
+* Stefan vill skapa expert i samband med user som vi har implementerat idag.
+* Stefan undrade om användarna kommer ha en egen profil som de kan redigera, de fanns inte som mockup.  
+  svar: jag nämnde att någon form av profil kommer
+
 ### 12/2 2016
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
@@ -39,12 +49,3 @@ Rebecca - Stefan - Roy - Andréas
 
 
 
-### 18/2 2016
-Närvarande: 
-Stefan - Roy
-* Hur många podcast förväntas en expert ha?  
-  svar: Inget klart svar men visionen är att det kommer ökas med åren och kan blir väldigt många.
-* Med tanke på testning så använder Stefan pc med explorer, edge och chrome. 
-* Stefan vill skapa expert i samband med user som vi har implementerat idag.
-* Stefan undrade om användarna kommer ha en egen profil som de kan redigera, de fanns inte som mockup.  
-  svar: jag nämnde att någon form av profil kommer
