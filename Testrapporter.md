@@ -51,3 +51,5 @@ Android Nexus 6.0
 
 #### Analys
 Inga automatiska tester är skapade för denna iteration.
+
+## Iteration 3
