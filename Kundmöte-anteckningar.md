@@ -49,7 +49,8 @@ Vi bör ha en stående agenda för veckomötet som vi följer varje gång, för 
  
 -          Kort demo på utvecklad funktionalitet
 
--          Kommande veckas utveckling dvs vad kommer att kunna demas på scrumdemo kommande vecka
+-          Kommande veckas utveckling dvs vad kommer att kunna 
+           demas på scrumdemo kommande vecka
 
 -          Eventuella hinder för att klara kommande veckas scrumdemo
 
