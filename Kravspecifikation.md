@@ -56,9 +56,8 @@ Applikationen skall fungera i senaste version av följande webbläsare
 Applikationen ska vara användarvänligt och modern
 
 ## Pålitlighet
- 1. Applikationen skall ej krascha vid normal användning
- 2. Om fel inträffar skall användaren presenteras med ett bra meddelande 
- 3. Notis om applikationen ej kan nå servern.
+ 1. Om fel inträffar skall användaren presenteras med ett bra meddelande 
+ 2. Notis om applikationen ej kan nå servern.
 
 ## Prestanda
  1. Applikationen ska svara snabbt vid sidförfrågan.
