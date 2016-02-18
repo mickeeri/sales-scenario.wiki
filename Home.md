@@ -11,6 +11,9 @@ I det samlade [Google kalkylarket](https://docs.google.com/spreadsheets/d/1-D76f
 * Product Backlog under fliken "Product Backlog"
 
 ###De viktigaste dokumenten
+[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
+
+[Product Backlog](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=2040506503)
 
 [Kravspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation)
 
@@ -20,11 +23,11 @@ I det samlade [Google kalkylarket](https://docs.google.com/spreadsheets/d/1-D76f
 
 [Risklista](https://github.com/rn222cx/1DV411_Grupp3/wiki/Risklista)
 
-Tekniskt arbetssätt [Git Workflow](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) |[Homestaed](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
+Tekniskt arbetssätt: [Git Workflow](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) | [Homestaed](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
 
 [Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)
 
-Mjukvaruarkitektur [databasdiagram](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/database/DatabaseModel-2016-02-17.pdf) | [Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)
+Mjukvaruarkitektur: [Databasdiagram](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/database/DatabaseModel-2016-02-17.pdf) | [Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)
 
 [Testning](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)
 
