@@ -19,7 +19,7 @@ Vill kunna genom en administratör panel:
  1. Kunna vidarebefordra ljudfiler samt information till admin.
 
 ## Riskkrav
- * Respektive siffra motsvarar kolumn id i [risklistan](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=688292102) för förtydliganden.
+Respektive siffra motsvarar kolumn id i [risklistan](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=688292102) för förtydliganden.
   
  1. Inlärning Laravel
  2. Delegera arbetsuppgifter
