@@ -9,7 +9,7 @@ Projektets identifierade risker kontrolleras/bevakas allteftersom under utveckli
 * Påbörjat
   * En risk som bevakas och framförallt diskuteras i mötet, inför kommande iteration.
 * Klart
-  * Risk betraktas under som under kontroll.
+  * Risk betraktas som under kontroll.
 
 Risklistan behandlar vi som en agenda under gruppmöte och går punktvis igenom denna för att inget ska glömmas. Alla har möjlighet att inleda diskussion om syn på saker och ting. Gruppen enas om lämpliga värden (1-5) för sannolikhet och konsekvens inför kommande iteration. På detta vis är förhoppningen att gruppen i helhet med risklistan som ett levande dokument.
  
