@@ -33,8 +33,46 @@ Rebecca - Stefan - Roy - Andréas
 3 Rebecca slutar :(
 4 De gillar bilden player 2.1 (Rund play/pause knapp)
 
-### 26/1 2016
+### 29/1 2016
+Positiv Respons från kund som vill ha nytt möte!
+<pre>
+Hej!
+ 
+Jag har haft möte med Stefan idag. Han är jätte nöjd med designen ni skickade över. Verkligen jätte bra jobbat!
+Han önskar dock en genomgång av funktionaliteten, eller interaktionsdesignen. Vad som händer när man klickar på de olika menyerna och knapparna, vad som visas osv.
+Funkade logotypen jag skickade igår? Den finns tydligen i .eps format också om det är bättre?
+Vi hade även en diskussion kring konkurrerande system och vi känner inte till något i dagsläget. Det finns en del communities för säljare typ Salesbook.se och på LinkedIn men ingen av dem erbjuder podcasts med närheten till ”de stora experterna” (eller den typ av konsultation vi kommer erbjuda i framtiden).
+Vi önskar även en kravspecifikation eller liknande dokument där det beskrivs vad som kommer ligga med i detta projekt samt vad ni lämnar till framtiden. Ett dokument som vi kan ha som en överenskommelse innan ni påbörjar utvecklingen.
+ 
+Finns det en möjlighet att ni kan dema interaktionsdesignen på måndag eftermiddag för mig och Stefan?
+ 
+Mvh Rebecca
+</pre>
+
+### 28/1 2016
+Vi har idag mottagit viktikgt material som respons av tidigare möte med kund.
+Bla mottog vi mp3, säljkategorier. Men vi påpekar på nytt att tidigare skickad logga är av bristande kvalité, vi har utlovats leverans av en vektoriserad eps.
+
+### 27/1 2016
+Roy har skickat mockups till kunden efter brainstorming angående design.
+Förljande svar fick vi från svar omgående...
+
+<pre>
+Hej!
+ 
+Tack för detta!
+Jag tycker det ser helt fantastiskt ut!!
+Har skickat över dem till Stefan nu så får han återkomma med synpunkter. Bra jobbat! J
+</pre> 
+
+Mvh Rebecca
+
+
+### 27/ 2016
+Rebecca skickar oss idag en tabell över rättigheterna som de aktuella rollerna ska ha.
+### 27/1 2016
 Närvarande:
+Detta protokoll ersatte det som skickats via mail 26/1.
 
 Rebecca - Stefan - Roy - Andréas
 * Protokoll: Rebecca
