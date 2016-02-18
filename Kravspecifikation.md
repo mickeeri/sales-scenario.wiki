@@ -96,7 +96,7 @@ Applikationen ska vara användarvänligt och modern
  2.02 -> Play/pause/stop ska finnas som val
  2.03 -> Bild och namn ska visas av experten
  2.04 -> Titel på ljudspåret ska visas
- 2.05 ->Lista på inlagda ljudspår
+ 2.05 -> Lista på inlagda ljudspår
  </pre>
 #### 3. Inloggad user
  <pre>
