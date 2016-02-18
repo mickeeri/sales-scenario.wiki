@@ -16,7 +16,7 @@ Vill kunna genom en administratörspanel:
 ## Sekundär aktör
 
 #### Expert
- 1. Kunna vidarebefordra ljudfiler samt information till admin.
+ 1. Kunna bifoga ljudfiler samt information till administratör
 
 ## Riskkrav  
  1. Inlärning Laravel
