@@ -82,14 +82,14 @@ Applikationen ska vara användarvänligt och modern
 
 ## Funktionella krav 
 
-#### 1. Ej inloggad användare [(bk 3)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
+#### 1. Ej inloggad användare [(bk 2.1)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
  1.01 -> Registrera ny användare (Användarnamn, Epost, Lösenord)
  1.02 -> Användare kan logga in med Användarnamn och lösenord
  1.03 -> Användare kan välja att logga in med alternativet “Kom ihåg mig”
  1.04 -> Användare kan återställa lösenord med sin Epost
  </pre>
-#### 2. Bloggradio
+#### 2. Bloggradio [(bk 2)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
  2.01 -> Spela upp mp3 samt mp4 format
  2.02 -> Play/pause/stop ska finnas som val
@@ -97,18 +97,18 @@ Applikationen ska vara användarvänligt och modern
  2.04 -> Titel på ljudspåret ska visas
  2.05 -> Lista på inlagda ljudspår
  </pre>
-#### 3. Inloggad user
+#### 3. Inloggad user [(bk 1, bk 2)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
  3.01 -> Användare kan redigera sin epost och lösenord
  3.02 -> Inloggad användare kan använda bloggradion.
  3.03 -> Användare kan lista alla experter i bloggradion
  3.04 -> Användare kan sortera experter i bloggradion efter kunskapsområden
  </pre>
-#### 4. Ej inloggad administratör (admin-panel)
+#### 4. Ej inloggad administratör (admin-panel) [(bk 3)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
  4.01 -> Logga in med Epost och lösenord.
  </pre>
-#### 5. Inloggad administratör
+#### 5. Inloggad administratör [(bk 3)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
  5.01 -> Skapa nya experter
  5.02 -> Kan ladda upp nya ljudfiler som kopplas till expert
@@ -119,7 +119,7 @@ Applikationen ska vara användarvänligt och modern
  5.07 -> Inaktivera användare
  </pre>
 
-#### 6. Expert
+#### 6. Expert [(bk 3)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
  6.01 -> Styrs helt av administratör
  </pre>
