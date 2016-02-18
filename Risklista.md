@@ -7,8 +7,10 @@ Projektets identifierade risker kontrolleras/bevakas allteftersom under utveckli
 <pre> 
 1. TODO
     -> En identifierad risk ej diskuterad.
+
 2. Påbörjat
     -> En risk som bevakas och framförallt diskuteras i mötet, inför kommande iteration.
+
 3. Klart
     -> Risk betraktas under som under kontroll.
 </pre>
