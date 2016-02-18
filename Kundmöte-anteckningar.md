@@ -13,7 +13,10 @@ Stefan - Roy
 ### 12/2 2016
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
- * Skype strulade för Andréas
+
+Veckans videodemo visas kund. 
+
+* Skype strulade för Andréas
  * Kunden undrade varför vi hårdkodat in första leverans av spelaren.
  * Utlovad innehåll nästa leverans
   * CRUD för experter
@@ -23,6 +26,18 @@ Rebecca - Stefan - Roy - Andréas
    * Vi nämner att vi kommer att filtrera så att inte för stora bilder kan laddas upp.
    * Vi bestämde/föreslog jpg och png som lämpligt åt kunden
    * Rebecca deltar även näst fredag under leverans. Troligen sista gången hon är med
+
+### 5/2 2016
+##DEMO:
+Veckoleverans avser att visa upp att implemenentation påbörjats. 
+Lite kod har skrivits med i Laravel och publicerats.
+
+BILD INLOGGNING 
+
+Feedback:
+Vi diskuterade projektet i största allmänhet och kunden hade inte några egentliga spörsmål i detta läget.
+Vi meddelar kunden om målsättning för nästa leverans.
+Vi föreslog att i fortsättningen spela in demo för veckoleverans avseende veckans implementationen, detta eftersom Skype strulat. Idén mottogs väl av kund.
 
 ### 1/2 2016
 Vision 1.0 är idag godkänd.
