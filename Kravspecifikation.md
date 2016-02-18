@@ -107,7 +107,7 @@ Applikationen ska vara användarvänligt och modern
  </pre>
 #### 4. Ej inloggad administratör (admin-panel)
  <pre>
- 4.01: Logga in med Epost och lösenord.
+ 4.01 -> Logga in med Epost och lösenord.
  </pre>
 #### 5. Inloggad administratör
  <pre>
