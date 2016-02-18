@@ -82,7 +82,7 @@ Applikationen ska vara användarvänligt och modern
 
 ## Funktionella krav 
 
-#### 1. Ej inloggad användare -> [(bk 3)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
+#### 1. Ej inloggad användare [(bk 3)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
  1.01 -> Registrera ny användare (Användarnamn, Epost, Lösenord)
  1.02 -> Användare kan logga in med Användarnamn och lösenord
