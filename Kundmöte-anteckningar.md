@@ -39,6 +39,32 @@ Vi diskuterade projektet i största allmänhet och kunden hade inte några egent
 Vi meddelar kunden om målsättning för nästa leverans.
 Vi föreslog att i fortsättningen spela in demo för veckoleverans avseende veckans implementationen, detta eftersom Skype strulat. Idén mottogs väl av kund.
 
+
+### 3/2 2013
+Mottagit en stående agend från kund som gäller för veckolevernaser i fortsättningen
+<pre>
+Hej!
+ 
+Vi bör ha en stående agenda för veckomötet som vi följer varje gång, för att vara effektiva. Jag föreslår följande, kom gärna med synpunkter.
+ 
+-          Kort demo på utvecklad funktionalitet
+
+-          Kommande veckas utveckling dvs vad kommer att kunna demas på scrumdemo kommande vecka
+
+-          Eventuella hinder för att klara kommande veckas scrumdemo
+
+-          Adressera eventuella utestående frågetecken
+
+-          Övrigt
+
+ 
+
+ 
+Best Regards / Med vänlig hälsning
+ 
+Stefan Johansson
+</pre>
+
 ### 1/2 2016
 Vision 1.0 är idag godkänd.
 <pre>
@@ -173,4 +199,3 @@ Följande punkter var värt att notera extra från mötet.
 
 ### 19/1 2016
 * En första kontakt tas med Rebecca på Sales-Secenario. Vi önskar att få ett snabbt uppstartsmöte för att få en bild av projektet mm.
-
