@@ -77,6 +77,7 @@ Android Nexus 6.0
 
 ### Utökad testmiljö
 _Viktiga delar testas i den utökade testmiljön, bestående av gruppmedlemmarnas samtliga enheter. Denna veckan testades ljudspelare i samtliga enheter_
+
 Mobiltelefoner
 * iPhone 4
 * iPhone 5
