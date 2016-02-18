@@ -6,17 +6,17 @@
 
 #### Administratör
 Vill kunna genom en administratör panel:  
-* redigera text och bild smidigt och enkelt på webbsidan.
-* registrera nya experter samt ladda upp tillhörande ljudspår till dem.  
-* redigera eller inaktivera säljare och experter vid behov.  
+1 redigera text och bild smidigt och enkelt på webbsidan.
+2 registrera nya experter samt ladda upp tillhörande ljudspår till dem.  
+3 redigera eller inaktivera säljare och experter vid behov.  
 
 #### Säljare
-* Vill kunna lyssna på de olika experterna genom bloggradion.
+1 Vill kunna lyssna på de olika experterna genom bloggradion.
 
 ## Sekundär aktör
 
 #### Expert
-* Kunna vidarebefordra ljudfiler samt information till admin.
+1 Kunna vidarebefordra ljudfiler samt information till admin.
 
 ## Riskkrav
  * Respektive siffra motsvarar kolumn id i [risklistan](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=688292102) för förtydliganden.
@@ -40,32 +40,32 @@ Applikationen ska fungera i samtliga moderna webbläsare samt de olika enheter s
 
 ## Användbarhet
 Applikationen skall fungera i senaste version av följande webbläsare
-* IE version
-* Edge
-* Firefox
-* Chrome
-* Safari
-* iOS Safari
-* Android Browser
-* Chrome for Android
-* Opera
+1 IE version
+2 Edge
+3 Firefox
+4 Chrome
+5 Safari
+6 iOS Safari
+7 Android Browser
+8 Chrome for Android
+9 Opera
 
 Applikationen ska vara användarvänligt och modern
 
 ## Pålitlighet
-* Applikationen skall ej krascha vid normal användning
-* Om fel inträffar skall användaren presenteras med ett bra meddelande
-* Notis om applikationen ej kan nå servern.
+1 Applikationen skall ej krascha vid normal användning
+2 Om fel inträffar skall användaren presenteras med ett bra meddelande
+3 Notis om applikationen ej kan nå servern.
 
 ## Prestanda
-* Applikationen ska svara snabbt vid sidförfrågan.
+1 Applikationen ska svara snabbt vid sidförfrågan.
 
 ## Supportability(Underhåll)
-* Admin panel som ger en enklare hantering av applikationen.
-* Laravel ger oss ett standardiserad arbetsgång för underlätta underhållning.
+1 Admin panel som ger en enklare hantering av applikationen.
+2 Laravel ger oss ett standardiserad arbetsgång för underlätta underhållning.
 
 ## Kvalitétskrav
-* Sales Scenarios grafiska profil ska i möjligaste mån efterföljas.
+1 Sales Scenarios grafiska profil ska i möjligaste mån efterföljas.
 
 ## Framtida funktionalitet (ej i ordning)
 1. Användare kan betala en summa för att bli premiumanvändare
@@ -120,8 +120,8 @@ Applikationen ska vara användarvänligt och modern
 :warning: = Ej påbörjat/behandlat/delegerat
 
 |Id  |Ref|Status |Notis|
-|----|------------------|------------|--:|
-|1-01|:warning:|:warning:|:grey_question:|
+|-----|------------------|------------|--:|
+|01.01|:warning:|:warning:|:grey_question:|
 |1-02|:warning:|:warning:|:grey_question:|
 |1-03|:warning:|:warning:|:grey_question:|
 |1-04|:warning:|:warning:|:grey_question:|
