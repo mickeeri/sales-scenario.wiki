@@ -24,3 +24,11 @@ Gör sedan en merge från huvud-branchen (master, om du inte jobbar i nestlade b
   * Lös eventuella konflikter som uppstår
 Detta gör man för att se till att koden är uppdaterad innan man börjar göra ändringar.
 Sedan fortsätter man som beskrivet ovan
+
+##Om konflikt uppstår vid merging
+
+* Öppna master
+* Gör en pull
+* Öpnna den branschen som har konflikten
+* Merga in master i den 
+* Löser konflikten och pushar upp ändringen i branschen, då uppdateras pull requesten till att den kan mergas
