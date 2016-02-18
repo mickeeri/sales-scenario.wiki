@@ -13,11 +13,10 @@
 
 [Risklista](https://github.com/rn222cx/1DV411_Grupp3/wiki/Risklista)
 
-[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)
+[Teknisk Specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)
 
 [Testrapporter](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter)
 
+[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)
+
 [Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)
-
-[Teknisk Specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)
-
