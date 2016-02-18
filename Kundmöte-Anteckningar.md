@@ -67,9 +67,24 @@ viktigt i detta projekt, läggs till framtida krav.
 6. Rebecca kollar upp hur många ljudfiler som finns i dagsläget samt hur många experter det finns. Idag finns 40-50st ljudfiler och 15st experter. Målet är att lägga upp en ny ljudfil per dag.
 7. Andreas och Roy hör av sig när de vill ha nästa möte.
 
-### 21/1 2016
+### 25/1 2016 Mötesförfrågan
+Efter att noga analyserat kundens kravspec. har vi nu nått fram till ett antal viktiga frågor som måste utredas innan projektet kan gå vidare. Vi har nått en punkt där vi måste ha ett nytt möte. Vi får som vanligt omgående respons och mötet är bokat redan till imorgon den 26/1 kl. 10:00. 
+
+### 22/1 2016 Laravel?
+Efter utvärdering av befintlig webbapplikation blev vårt förslag till kund den 21/1 2016 att vi utvecklar bloggradion som ett kompletterande system. Orsak var att deras aktuella webbapplikation publicerats genom ett ramverk som heter Umbraco (c#). Vi har vid mötet 21/1 föreslagit ramverket Laravel(php) för projektet.Kunden frågar idag via mail om Laravel för egen påläsning... 
+
+### 21/1 2016 Leverans av div. material
+Mailat till kundansvarig vilket distruberas genom github för effektiv distrubition.
+Material vi fick var efterfrågning av grafisk profil, logga mm.
+Även diverse inloggningar för att vi skulle kunna kika på befintlig webbapplikation.
+
+### 21/1 2016 Uppstartsmöte
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
+
+Vi får en introduktionen till kravspecifikationen vi fått från kund.
+Följande punkter var värt att notera extra från mötet.
+
 * mobile first
 * nyare webbläsare räcker
 * Ok att vi styr tekniken.
@@ -79,6 +94,9 @@ Rebecca - Stefan - Roy - Andréas
 * Befintligt grafisk profil finns. - utlovat mailas 21 jan - placeras i docs
 * Inbjudan fr. kund hälsa på 28/1 14:30, inbjudan finns http://www.crmcompetence.se/ 
 
+### 20/1 2016
+* Sales-Scenario föreslår, via mail, ett uppstartsmöte via företags-skype den 21/1. Vilket både Roy & Andréas kund tacka ja till. 
 
-
+### 19/1 2016
+* En första kontakt tas med Rebecca på Sales-Secenario. Vi önskar att få ett snabbt uppstartsmöte för att få en bild av projektet mm.
 
