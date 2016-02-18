@@ -43,3 +43,4 @@ Stefan - Roy
 * Med tanke på testning så använder Stefan pc med explorer, edge och chrome. 
 * Stefan vill skapa expert i samband med user som vi har implementerat idag.
 * Stefan undrade om användarna kommer ha en egen profil som de kan redigera, de fanns inte som mockup.
+  svar: jag nämnde att någon form av profil kommer
