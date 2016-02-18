@@ -1,19 +1,5 @@
 [Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
 
-### 12/3 2016
-Närvarande:
-Rebecca - Stefan - Roy - Andréas
- * Skype strulade för Andréas
- * Kunden undrade varför vi hårdkodat in första leverans av spelaren.
- * Utlovad innehåll nästa leverans
-  * CRUD för experter
-  * Stefan ska kunna ladda upp ljudklipp
-  * Spelaren kan läsa mp3 dynamiskt eft. uppladdning
-  * Kund har inte egen synpunkt för lämpligt bildformat (foto expert)
-   * Vi nämner att vi kommer att filtrera så att inte för stora bilder kan laddas upp.
-   * Vi bestämde/föreslog jpg och png som lämpligt åt kunden
-   * Rebecca deltar även näst fredag under leverans. Troligen sista gången hon är med
-
 ### 21/1 2016
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
@@ -33,3 +19,27 @@ Rebecca - Stefan - Roy - Andréas
 * Extremt nöjda med mockupen
 * Rebecca slutar :(
 * De gillar bilden player 2.1 (Rund play/pause knapp)
+
+### 12/2 2016
+Närvarande:
+Rebecca - Stefan - Roy - Andréas
+ * Skype strulade för Andréas
+ * Kunden undrade varför vi hårdkodat in första leverans av spelaren.
+ * Utlovad innehåll nästa leverans
+  * CRUD för experter
+  * Stefan ska kunna ladda upp ljudklipp
+  * Spelaren kan läsa mp3 dynamiskt eft. uppladdning
+  * Kund har inte egen synpunkt för lämpligt bildformat (foto expert)
+   * Vi nämner att vi kommer att filtrera så att inte för stora bilder kan laddas upp.
+   * Vi bestämde/föreslog jpg och png som lämpligt åt kunden
+   * Rebecca deltar även näst fredag under leverans. Troligen sista gången hon är med
+
+
+### 18/2 2016
+Närvarande: 
+Stefan - Roy
+* Hur många podcast förväntas en expert ha?  
+  svar: Inget klart svar men visionen är att det kommer ökas med åren och kan blir väldigt många.
+* Med tanke på testning så använder Stefan pc med explorer, edge och chrome. 
+* Stefan vill skapa expert i samband med user som vi har implementerat idag.
+* Stefan undrar om användarna kommer ha en egen profil som de kan redigera. Inget krav utan bara nyfikenhet från Stefan.
