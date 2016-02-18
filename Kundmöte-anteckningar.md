@@ -25,8 +25,26 @@ Rebecca - Stefan - Roy - Andréas
    * Rebecca deltar även näst fredag under leverans. Troligen sista gången hon är med
 
 ### 1/2 2016
+Vision 1.0 är idag godkänd.
+<pre>
+Hej!
+ 
+Vi har läst igenom Visionen och har inget att invända.
+ 
+Mvh Rebecca
+</pre>
+
+### 1/2 2016
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
+
+#### Demo:
+Avsikten med dett möte var att gå igenom interaktionsdesign.
+Detta efterfrågades av kund förra vecka vid leverans av första mockups.
+
+BILD INTERAKTIONSDESIGN!!!
+
+Sales-Scenario var nöjda med genomgången och hade inte några som helst tveksamheter mot vad vi gått igenom.
 
 1 Framtid funktionalitet, klick räknare för säljare.
 2 Extremt nöjda med mockup
@@ -55,7 +73,10 @@ Bla mottog vi mp3, säljkategorier. Men vi påpekar på nytt att tidigare skicka
 
 ### 27/1 2016
 Roy har skickat mockups till kunden efter brainstorming angående design.
-Förljande svar fick vi från svar omgående...
+
+BILD MOCKUPS!!!
+
+Följande svar fick vi från svar omgående...
 
 <pre>
 Hej!
