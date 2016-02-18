@@ -83,39 +83,37 @@ Applikationen ska vara användarvänligt och modern
 
 ## Funktionella krav 
 
-#### 01. Ej inloggad användare**
- * 01.01: Registrera ny användare  
-  * Användarnamn, Epost, Lösenord
- * 01.02: Användare kan logga in med Användarnamn och lösenord
- * 01.03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
- * 01.04: Användare kan återställa lösenord med sin Epost
+#### 1. Ej inloggad användare**
+ 1.01: Registrera ny användare (Användarnamn, Epost, Lösenord)
+ 1.02: Användare kan logga in med Användarnamn och lösenord
+ 1.03: Användare kan välja att logga in med alternativet “Kom ihåg mig”
+ 1.04: Användare kan återställa lösenord med sin Epost
 
-#### 02. Bloggradio
- * 01.01: Spela upp mp3 samt mp4 format
- * 01.02: Play/pause/stop ska finnas som val
- * 01.03: Bild och namn ska visas av experten
- * 01.04: Titel på ljudspåret ska visas
- * 01.05: Lista på inlagda ljudspår
+#### 2. Bloggradio
+ 2.01: Spela upp mp3 samt mp4 format
+ 2.02: Play/pause/stop ska finnas som val
+ 2.03: Bild och namn ska visas av experten
+ 2.04: Titel på ljudspåret ska visas
+ 2.05: Lista på inlagda ljudspår
 
-#### 03. Inloggad user
- * 03.01: Användare kan redigera sin epost och lösenord
- * 03.02: Inloggad användare kan använda bloggradion.
- * 03.03: Användare kan lista alla experter i bloggradion
- * 03.04 :Användare kan sortera experter i bloggradion efter kunskapsområden
+#### 3. Inloggad user
+ 3.01: Användare kan redigera sin epost och lösenord
+ 3.02: Inloggad användare kan använda bloggradion.
+ 3.03: Användare kan lista alla experter i bloggradion
+ 3.04 :Användare kan sortera experter i bloggradion efter kunskapsområden
 
-#### 04. Ej inloggad administratör (admin-panel)
- * 04.01: Logga in med Epost och lösenord.
+#### 4. Ej inloggad administratör (admin-panel)
+ 4.01: Logga in med Epost och lösenord.
 
-#### 05. Inloggad administratör
- * 05.01: Skapa nya experter
- * 05.02: Kan ladda upp nya ljudfiler som kopplas till expert
- * 05.03: En uppladdad podcast har en titel
- * 05.04: Redigera en användares profil
-  * Epost, Lösenord
- * 05.05: Redigera en experts profil
+#### 5. Inloggad administratör
+ 5.01: Skapa nya experter
+ 5.02: Kan ladda upp nya ljudfiler som kopplas till expert
+ 5.03: En uppladdad podcast har en titel
+ 5.04: Redigera en användares profil (Epost, Lösenord)
+ 5.05: Redigera en experts profil
    * Epost, Lösenord, profilbild, länk till hemsida, kunskapsområden, info text.
- * 05.07: Inaktivera användare
+ 5.07: Inaktivera användare
 
-#### 06. Expert
- * 06.01: Styrs helt av admin
+#### 6. Expert
+ 6.01: Styrs helt av administratör
 
