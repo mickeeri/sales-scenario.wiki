@@ -28,9 +28,15 @@ Rebecca - Stefan - Roy - Andréas
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
 * Framtid funktionalitet, klick räknare för säljare.
-* Extremt nöjda med mockupen
+* Extremt nöjda med mockup
 * Rebecca slutar :(
 * De gillar bilden player 2.1 (Rund play/pause knapp)
+
+### 26/1 2016
+1. Diskussion kring betalningstjänst. CRMC vill ha fokus på podcast och vill att stycket ”framtida 
+funktionalitet” i kravspecifikationen lämnas till framtiden och möjligtvis framtida projekt. Det 
+absolut viktigaste är att få upp en podcast i webblösningen och att studenterna tänker på att 
+inte ta på sig för mycket arbete utan gör en bedömning om vad som hinns med i projektet.
 
 ### 21/1 2016
 Närvarande:
@@ -43,7 +49,6 @@ Rebecca - Stefan - Roy - Andréas
 * diverse inloggnings uppgifter kommer på mail
 * Befintligt grafisk profil finns. - utlovat mailas 21 jan - placeras i docs
 * Inbjudan fr. kund hälsa på 28/1 14:30, inbjudan finns http://www.crmcompetence.se/ 
-
 
 
 
