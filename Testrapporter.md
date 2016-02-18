@@ -52,4 +52,30 @@ Android Nexus 6.0
 #### Analys
 Inga automatiska tester är skapade för denna iteration.
 
-## Iteration 3
+## Iteration 4
+**Datum:** 2016-02-05
+
+
+**Version:** 0.1
+
+### Systemtest
+
+[![testfall][1]][1]
+  [1]: . (testfall)
+
+
+#### Testmiljö
+Mac
+* Chrome ver.48.0
+
+PC
+* Chrome ver.48.0
+* Firefox ver.?
+
+Android Nexus 6.0
+* Chrome ver.48.0
+
+Listade tester fungerar som planerat
+
+#### Analys
+Analys här
