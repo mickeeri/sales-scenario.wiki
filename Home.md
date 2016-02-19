@@ -1,33 +1,52 @@
 #Sales Scenario
 ##IDV411 Projekt, grupp 3
+###Källkod
+Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/sales-scenario), för mer information kring hur denna katalog fungerar och hur man kommer igång med applikationen bör detta dokument läsas:
 
+**[Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)**
+
+Detta dokument innehåller information om vad för tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
+
+
+**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
+
+Denna PDF mockups som demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras
+
+###Dokumentation
 Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även i ett Google kalkylark.
 
-I det samlade [Google kalkylarket](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0) kan ni läsa: 
+Det som finns på hanterat här i wikin är framförallt dokument, medans tabeller av olika slag hanteras externt.
 
-* Iterationsplan med tidsrapport under fliken "Tidsrapport"
-* Risklista under fliken "Risklista"
-* Flera testprotokoll (testrutiner se bifogat) under fliken "Testrapport & manuella tester" samt förslag för kommande manuella tester under fliken "Testförslag"
-* Product Backlog under fliken "Product Backlog"
+**[Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)**
 
-###De viktigaste dokumenten
-[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
+Projektplanen innehåller en grovplanering och information om projektet
+ 
+**[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)**
 
-[Product Backlog](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=2040506503)
+I detta dokument finns länk till den senaste visionen som är påskriven av kund samt länkar till eventuella revisioner som ännu inte är signerade av kunden.
 
-[Kravspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation)
+**[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)**
 
-[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)
+I detta dokument finns alla iterationer inlagda med vilka uppgifter som skall göras under varje iteration med tillhörande tidsuppskattning och tidsåtgång. Dessa uppgifter har i många fall ett ID som syftar på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
 
-[Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)
+Inför nästkommande iteration är det projektledarens ansvar att förbereda dokumentet för den kommande iterationen med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som skall genomföras under iterationen. Gruppen kommer sedan överrens om på mötet om det skall tillkomma, eller om vissa punkter skall skjutas på, samt tilldelar uppgifterna till de olika medlemmarna.
 
-[Risklista](https://github.com/rn222cx/1DV411_Grupp3/wiki/Risklista)
+Varje projektmedlem fyller i den arbetade tiden självständigt på varje uppgift under iterationen och detta sammanställs automatiskt för totalsummering. 
 
-Tekniskt arbetssätt: [Git Workflow](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) | [Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
+**[Product Backlog](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503)**
 
-[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)
+Backloggen visar alla uppgifter som behöver göras innan projektet är färdigt. Detta dokument fylls kontinuerligt på med nya punkter som uppkommer under iterationerna. Varje projektmedlem fyller då på med nytt ID samt namn på uppgiften och projektledaren går sedan in och fyller i de andra fälten (så som prioritering, status, vilket krav uppgiften omfattar och tidsomfattning m.m.)
 
-Mjukvaruarkitektur: [Databasdiagram](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/database/DatabaseModel-2016-02-17.pdf) | [Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)
+**[Risklista](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=688292102)**
 
-[Testning](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)
+Risklistan gås igenom gemensamt under varje iteration minst en gång och uppdateras om det behövs. Det sker även diskussion kring varje risk och om det finns någonting vi kan göra för att minska sannolikhet/konsekvens, eller om något har inträffat som gör att det värdet borde ökas.
+
+**[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)**
+
+Detta dokument beskriver utförligt om hur testfall dokumenteras och var man hittar testrapporter. Det innehåller även beskrivning för hur man kör de automatiska testfall som finns.
+
+**[Testförslag](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=1227827267)**
+
+Dokumentet är till för att skriva ner idéer så fort man kommer på dem så att de inte glöms bortoch skall i sin helhet ses som ett bollplank kring tester. Här läggs tester till under implementationsfasen under veckan (fredag-tisdag) och gås igenom gemensamt på onsdagsmötet där vi diskuterar vad som skall testas under testfasen(onsdag-fredag) med denna sida som underlag. 
+
 
