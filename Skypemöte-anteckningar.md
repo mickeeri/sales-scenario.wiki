@@ -5,9 +5,19 @@ _Alla närvarande_
 * Vissa tester går igenom endast i vissa branches, men ej i master. Om test failar endast i master, ska det vara fail
 * Sofia har pratat med Tobbe, vi borde ha förstått en massa saker som vi inte förstod
 * Erik mailar till Tobias ang handledare och kommunikationsmissar
-* 'Manuella tester' måste gås igenom och uppdateras
+* 'Manuella tester' måste gås igenom och uppdateras - Mikael fixar
 * Frida skriver iterationsreflektion (vi har skrivit mycket kod i grupp, alla har inte commitat fast de jobbat, vissa saker tog längre tid, fel i en testmetod som ska felsökas, automatiska tester i adminpanelen fungerar inte)
-* 
+* Det kan vara bra att testa mot riktiga användare
+* Andréas uppdaterar vision idag
+* Testrapporten måste vara klar innan fredagsmötet
+* Testrutiner bör finnas uppskrivna någonstans, uppdatera testspecifikationen
+* Vi behöver gk från kund ang hur vi vill leverera slutprodukt
+* Checka med kund om de eller vi ska förklara vad blog radio är för något
+* Mockup desktop - lite extrafunktionalitet till desktop
+* Visa tiden i spelaren
+* Bekräfta med kunden att klippen inte har några beskrivning
+* Diskussion om mockups
+* Risk 'automatisk tester' borta - vi testar endast manuellt
 
 ###17/2 2016
 _Alla närvarande_
