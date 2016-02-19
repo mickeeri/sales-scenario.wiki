@@ -1,7 +1,7 @@
 #Sales Scenario
 ##IDV411 Projekt, grupp 3
 ###Källkod
-Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/sales-scenario), för mer information kring hur denna katalog fungerar och hur man kommer igång med applikationen bör detta dokument läsas:
+Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario), för mer information kring hur denna katalog fungerar och hur man kommer igång med applikationen bör detta dokument läsas:
 
 **[Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)**
 
