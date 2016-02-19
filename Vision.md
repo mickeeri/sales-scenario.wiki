@@ -2,4 +2,4 @@
 
 [Sales-Scenario Vision 1.0 PDF - Godkänd av kund](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/vision_documents/signerade/2016-02-03_ver1.0/Vision_slutgiltig.pdf)
 
-[Sales-Scenario Vision 1.0 Scannad Kopia](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/vision_documents/signerade/2016-02-03_ver1.0/svvisionreviderad.zip)
+[Sales-Scenario Vision 1.0 Scannad Kopia m. signatur](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/vision_documents/signerade/2016-02-03_ver1.0/svvisionreviderad.zip)
