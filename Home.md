@@ -10,7 +10,7 @@ Detta dokument innehåller information om vad för tekniker som används i appli
 ###Dokumentation
 Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även i ett Google kalkylark.
 
-Det som finns på hanterat här i wikin är framförallt dokument, medans tabeller av olika slag hanteras externt.
+Det som finns hanterat här i wikin är framförallt dokument, medans tabeller av olika slag hanteras externt.
 
 **[Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)**
 
@@ -24,7 +24,7 @@ I detta dokument finns länk till den senaste visionen som är påskriven av kun
 
 I detta dokument finns alla iterationer inlagda med vilka uppgifter som skall göras under varje iteration med tillhörande tidsuppskattning och tidsåtgång. Dessa uppgifter har i många fall ett ID som syftar på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
 
-Inför nästkommande iteration är det projektledarens ansvar att förbereda dokumentet för den kommande iterationen med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som skall genomföras under iterationen. Gruppen kommer sedan överrens om på mötet om det skall tillkomma, eller om vissa punkter skall skjutas på, samt tilldelar uppgifterna till de olika medlemmarna.
+Inför nästkommande iteration är det projektledarens ansvar att förbereda dokumentet för den kommande iterationen med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som skall genomföras under iterationen. Gruppen kommer sedan överens om på mötet om det skall tillkomma punkter, om vissa punkter skall skjutas på, samt tilldelar uppgifterna till de olika medlemmarna.
 
 Varje projektmedlem fyller i den arbetade tiden självständigt på varje uppgift under iterationen och detta sammanställs automatiskt för totalsummering. 
 
@@ -34,7 +34,7 @@ Backloggen visar alla uppgifter som behöver göras innan projektet är färdigt
 
 **[Risklista](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=688292102)**
 
-Risklistan gås igenom gemensamt under varje iteration minst en gång och uppdateras om det behövs. Det sker även diskussion kring varje risk och om det finns någonting vi kan göra för att minska sannolikhet/konsekvens, eller om något har inträffat som gör att det värdet borde ökas.
+Risklistan gås igenom gemensamt minst en gång under varje iteration och uppdateras om det behövs. Det sker även diskussion kring varje risk och om det finns någonting vi kan göra för att minska sannolikhet/konsekvens, eller om något har inträffat som gör att det värdet borde ökas.
 
 **[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)**
 
@@ -42,7 +42,7 @@ Detta dokument beskriver utförligt om hur testfall dokumenteras och var man hit
 
 **[Testförslag](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=1227827267)**
 
-Dokumentet är till för att skriva ner idéer så fort man kommer på dem så att de inte glöms bort och skall i sin helhet ses som ett bollplank kring tester. Här läggs tester till under implementationsfasen under veckan (fredag-tisdag) och gås igenom gemensamt på onsdagsmötet där vi diskuterar vad som skall testas under testfasen(onsdag-fredag) med denna sida som underlag. 
+Dokumentet är till för att skriva ner idéer så fort man kommer på dem så att de inte glöms bort och skall i sin helhet ses som ett bollplank kring tester. Här läggs tester till under implementationsfasen under veckan (fredag-tisdag) och gås igenom gemensamt på onsdagsmötet där vi diskuterar vad som skall testas under testfasen (onsdag-fredag) med denna sida som underlag. 
 
 **[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
 
