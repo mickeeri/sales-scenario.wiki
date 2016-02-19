@@ -1,5 +1,7 @@
 [Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
 
+Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
+
 ### 19/2 2016 Veckoleverans
 
 DEMOFILM!!!
