@@ -1,3 +1,14 @@
+###19/2 2016
+_Alla närvarande_
+* Valideringsproblem vid uppdatering av användare
+* Att spela upp mp3 funkar inte, eventuellt ska bara m4a kunna spelas - undersök i veckan
+* Vissa tester går igenom endast i vissa branches, men ej i master. Om test failar endast i master, ska det vara fail
+* Sofia har pratat med Tobbe, vi borde ha förstått en massa saker som vi inte förstod
+* Erik mailar till Tobias ang handledare och kommunikationsmissar
+* 'Manuella tester' måste gås igenom och uppdateras
+* Frida skriver iterationsreflektion (vi har skrivit mycket kod i grupp, alla har inte commitat fast de jobbat, vissa saker tog längre tid, fel i en testmetod som ska felsökas, automatiska tester i adminpanelen fungerar inte)
+* 
+
 ###17/2 2016
 _Alla närvarande_
 * Vi har fått feedback från Tobbe - vissa dokument saknas
