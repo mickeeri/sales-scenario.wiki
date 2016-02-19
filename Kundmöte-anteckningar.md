@@ -1,5 +1,13 @@
 [Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
 
+### 19/2 2016
+Närvarande:
+Rebecca - Stefan - Roy - Andréas
+* Fråga:
+ * För att fylla ut yta är det ett alternativ att lägga till en description för varje ljudspår
+* Svar:
+ *  
+
 ### 18/2 2016
 Närvarande: 
 Stefan - Roy
