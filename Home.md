@@ -10,7 +10,7 @@ Detta dokument innehåller information om vad för tekniker som används i appli
 
 **[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
 
-Denna PDF mockups som demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras
+Denna PDF demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras
 
 ###Dokumentation
 Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även i ett Google kalkylark.
