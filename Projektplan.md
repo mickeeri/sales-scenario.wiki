@@ -97,7 +97,9 @@ Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets g�
 
 ##### Ansvarsfördelning
 * Projektledare: Sofia Johansson & Roy Nilsson  
-* Testansvarig: Matilda Ingman  
+* Testansvarig: 
+    * Matilda Ingman (Iteration 2-4)
+    * Mikael Eriksson (Iteration 5+)
 * Tekniskt-ansvarig: 
     * Erik Hamrin (Iteration 2-3)
     * Frida Holmström (Iteration 3+)  
