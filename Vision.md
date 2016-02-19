@@ -1,3 +1,5 @@
+[Sales-Scenario Vision 1.1 - Väntar på kunds godkännande](https://docs.google.com/document/d/1OxQWiUb_pmc8dZ8-68I_w4Zh2bR1Mfak6v6J5ziwEPc/edit)
+
 # Vision 1.0
 
 ### Bakgrund och idébeskrivning 
