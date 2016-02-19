@@ -7,11 +7,6 @@ Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV
 
 Detta dokument innehåller information om vad för tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
 
-
-**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
-
-Denna PDF demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras
-
 ###Dokumentation
 Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även i ett Google kalkylark.
 
@@ -49,4 +44,7 @@ Detta dokument beskriver utförligt om hur testfall dokumenteras och var man hit
 
 Dokumentet är till för att skriva ner idéer så fort man kommer på dem så att de inte glöms bort och skall i sin helhet ses som ett bollplank kring tester. Här läggs tester till under implementationsfasen under veckan (fredag-tisdag) och gås igenom gemensamt på onsdagsmötet där vi diskuterar vad som skall testas under testfasen(onsdag-fredag) med denna sida som underlag. 
 
+**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
+
+Denna PDF demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras
 
