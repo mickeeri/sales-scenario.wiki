@@ -4,11 +4,11 @@
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
 * Fråga:
- * För att fylla ut yta är det ett alternativ att lägga till en description för varje ljudspår
+ * För att fylla ut yta är det ett alternativ att lägga till en description för varje ljudspår?
 * Svar: Vi frågar om en beskrivning om ljudspår som extra information. Kunden vill inte ha description
   Kunden vill ha det så rent som möjligt.
 * Fråga:
- * Hur ska det levereras undrar Roy. Vi föreslår en subdomän och att kund fixar länk.
+ * Hur ska det levereras? (Vi föreslår en subdomän och att kund fixar länk)
 * Svar: 
  * Kunden försöker att fixa det.
 * Fråga: inloggning information.
@@ -18,6 +18,7 @@ Rebecca - Stefan - Roy - Andréas
 
 Roy går igenom vad som kommer att levereras nästa fredag. 
 Interaktionsdesign 1-4 implementeras. Mockups för desktop.
+Vi ska skicka interaktionsdesign på nytt då han inte får tag i Rebeccas material...
 
  
 
