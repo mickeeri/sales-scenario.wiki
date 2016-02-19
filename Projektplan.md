@@ -51,13 +51,13 @@ Projektet har totalt 1260 arbetstimmar fördelat på 7 deltagare. Varje individ 
   * ~~Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser.~~
   * ~~Skicka material till referentgrupp för Inception.~~
 
-Vecka 6 – 7 Elaboration
-* 2016-02-19 Elaboration Major Milestone
-    * Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen.
-    * Alla tekniska risker undanröjda.
-    * Rutiner för testning fastställda.
-    * Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen.
-    * Skicka material till referentgrupp för Elaboration.
+~~Vecka 6 – 7 Elaboration~~
+* ~~2016-02-19 Elaboration Major Milestone~~
+    * ~~Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen.~~
+    * ~~Alla tekniska risker undanröjda.~~
+    * ~~Rutiner för testning fastställda.~~
+    * ~~Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen.~~
+    * ~~Skicka material till referentgrupp för Elaboration.~~
 
 Vecka 8 – 10 Construction
 * 2016-03-11 Construction Major Milestone.
