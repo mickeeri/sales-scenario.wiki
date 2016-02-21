@@ -29,3 +29,7 @@ Resultat av Iteration 3 uppladdat, databas uppdaterad, inga felmeddelanden på p
 ##2016-02-17 (Erik)
 
 Masterbranch överförd på uppdrag av projektgruppen för att testa hittils gjorda implementationer då fel uppstått lokalt, databas uppdaterad, inga felmeddelanden på produktionsserver. 
+
+##2016-02-19 (Erik & Frida)
+
+Masterbranchen med hela veckans arbete överförd. Ej databasen då inga ändringar är gjorda sen sist. Felmeddelanden på servern rörande uppdatering av experter i adminpanelen (valideringsregler).
