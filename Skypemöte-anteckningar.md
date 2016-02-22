@@ -1,3 +1,15 @@
+###24/2 2016
+_Mikael frånvarande_
+
+###22/2 2016
+_Andréas frånvarande halva mötet_
+* Erik skickar mail till Tobbe ang. tvetydlig information från kursledning och handledning
+* Sherif gillar vår uppdatering av dokumentationen
+* Sherif: Manuella tester följer ej standarden för hur manuella testcases ska skrivas
+* Ta bort koppling mellan expert och user? - Vi röstade - JA
+* Erik och Mikael ser över testlistan enl feedback från dagens möte
+* Vision 1.1 är signerad av kund
+
 ###19/2 2016
 _Alla närvarande_
 * Valideringsproblem vid uppdatering av användare
