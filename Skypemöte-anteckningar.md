@@ -9,6 +9,7 @@ _Andréas frånvarande halva mötet_
 * Ta bort koppling mellan expert och user? - Vi röstade - JA
 * Erik och Mikael ser över testlistan enl feedback från dagens möte
 * Vision 1.1 är signerad av kund
+* Matilda sammanställer svar till Tobias - jättebra om alla kan kommentera vad de tycker om mailet innan måndag kväll
 
 ###19/2 2016
 _Alla närvarande_
