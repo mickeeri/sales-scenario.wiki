@@ -61,7 +61,7 @@ Inga automatiska tester är skapade för denna iteration.
 ### Systemtest
 
 [![testfall][3]][3]
-  [3]: . (testfall)
+  [3]: ./testrapport_iteration_4.png (testfall)
 
 
 #### Testmiljö
