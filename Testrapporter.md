@@ -106,4 +106,4 @@ Webbläsare i dator
 * Safari
 
 #### Analys
-Fokus under iterationen var uppladdning av ljudfiler samt att dessa skulle kunna spelas i de flesta enheter och webbläsare. Utfallet av testerna var att m4a fungerade bra i webbläsare, men ganska dåligt på vissa android-enheter. mp3-filerna fungerade inte i någon enhet. Detta ska felsökas och testas nästa iteration. 
+Fokus under iterationen var uppladdning av ljudfiler samt att dessa skulle kunna spelas i de flesta enheter och webbläsare. Utfallet av testerna var att m4a fungerade bra i webbläsare på pc och mac, men ganska dåligt på vissa android-enheter. mp3-filerna fungerade inte i någon enhet. Detta ska felsökas och testas nästa iteration. 
