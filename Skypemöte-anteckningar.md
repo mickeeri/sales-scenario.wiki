@@ -1,5 +1,19 @@
 ###24/2 2016
 _Mikael frånvarande_
+* Roy ska hjälpa alla med webbramverkkursen, efterssom han är den enda som är i tid
+* Implementation: Andréas har strul med eloquent, men jobbar vidare
+* Implementation: Matilda och Sofia kollar efter slider och implementerar front end, Andréas fixar back end
+* Implementation: Roy har gjort användarens profil. Erik hjälper med validering i user controller
+* Implementation: Frida har jobbat med seedsfilen
+* Implementation: Matilda har fixat testet som strulade. Ska börja med inaktivera experter (Erik tar över istället för Roy)
+* Implementation: Sofia har gjort vyer
+* Implementation: Erik har gjort vyer med Sofia
+* Implementation sammanfattning: Vi ligger lite efter men jobbar på
+* Felmeddelande inte stajlade
+* Peer review: Vår dokumentation är väldigt bra
+* Peer review: Den andra gruppen har skrivit upp arkitektuellt signifikanta krav - det borde vi också göra
+* Mikael kör alla manuella tester på fredag och kollar på instruktioner för hur vi rapporterar när alla testar på sina enheter
+* 
 
 ###22/2 2016
 _Andréas frånvarande halva mötet_
