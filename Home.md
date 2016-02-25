@@ -46,5 +46,5 @@ Dokumentet är till för att skriva ner idéer så fort man kommer på dem så a
 
 **[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
 
-Denna PDF demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras
+Denna PDF demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras.
 
