@@ -16,7 +16,7 @@
        * `vendor\bin\homestead make`
     * MAC   
        * `php vendor/bin/homestead make`
-       * _Existerar filen redan innan kommandot har problem uppstått. Inträffar detta så börja om och radera filen php vendor/bin/homestead innan `composer update`_
+       * _Existerar filen redan innan kommandot har problem uppstått. Inträffar detta så börja om och radera filen php vendor/bin/homestead innan `composer update`. https://laracasts.com/discuss/channels/laravel/help-homestead-per-project-basis-not-creating-vagrantfile-and-homesteadyaml_ 
 
 9. Öppna filen "C:\Windows\System32\drivers\etc\hosts" i Windows, "/etc/hosts i mac". Öppna den som admin i notepad eller liknande.
 
