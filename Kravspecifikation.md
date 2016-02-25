@@ -1,7 +1,5 @@
 # Kravspecifikation
 
-:white_check_mark: = implementerade krav
-
 ## Primära aktörer
 
 #### Administratör
