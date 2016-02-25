@@ -80,7 +80,7 @@ Applikationen ska vara användarvänligt och modern
  9. Expert kan ladda upp nya ljudfiler.
 
 
-## Funktionella krav 
+## Funktionella krav (Prioritering är i nummerordning)
 
 #### 1. Ej inloggad användare [(bk 2.1)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
