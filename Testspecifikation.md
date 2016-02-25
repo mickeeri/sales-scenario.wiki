@@ -17,7 +17,7 @@ Testerna körs genom terminalen med kommandot `./vendor/bin/phpunit` för att k�
 
 Exempel på lyckat test gällande registrering av användare visas nedan.
 
-![testfall](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test-reports/testfall.png)
+![testfall](https://github.com/1dv430/rn222cx-project/blob/master/Dokumentation/Bilder/testfall.png)
 
 De tre ensamma punkterna över texten "Time:" har en betydelse: varje punkt indikerar lyckat test och vid misslyckat test indikeras ett rött "F" eller "E" istället för punkt samt ett felmeddelande.
 
