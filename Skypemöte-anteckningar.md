@@ -1,4 +1,10 @@
 ###24/2 2016
+_Alla närvarande_
+* Testdokument - Mikael har ändrat en del och fortsätter att göra det
+* Kodstandard och namngivning - Sofia sammanställer
+* Mockupen ska bli klar och godkänd asap - några olika alternativ till Stefan
+
+###24/2 2016
 _Mikael frånvarande_
 * Roy ska hjälpa alla med webbramverkkursen, efterssom han är den enda som är i tid
 * Implementation: Andréas har strul med eloquent, men jobbar vidare
