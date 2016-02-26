@@ -1,6 +1,6 @@
 **Allmänt**
 
-Indentering (tab): 4 mellanslag.
+Indentering (tabb): 4 mellanslag.
 
 **PHP**
 
