@@ -7,6 +7,10 @@ Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV
 
 Detta dokument innehåller information om vad för tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
 
+**[Kodstandard](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kodstandard)**
+
+I detta dokument står kortfattat vilken kodstandard vi ska ha i projektet.
+
 ###Dokumentation
 Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även som Google kalkylark.
 
