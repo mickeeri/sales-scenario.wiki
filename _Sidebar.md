@@ -8,6 +8,8 @@
 
 
 ##Viktiga dokument
+[Home - om vår dokumentation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Home)
+
 [Kravspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation)
 
 [Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)
