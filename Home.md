@@ -8,9 +8,9 @@ Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV
 Detta dokument innehåller information om vad för tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
 
 ###Dokumentation
-Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även i ett Google kalkylark.
+Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även som Google kalkylark.
 
-Det som finns hanterat här i wikin är framförallt dokument, medans tabeller av olika slag hanteras externt.
+Det som finns hanterat här i wikin är framförallt dokument, medan tabeller av olika slag hanteras externt.
 
 **[Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)**
 
@@ -19,6 +19,10 @@ Projektplanen innehåller en grovplanering och information om projektet
 **[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)**
 
 I detta dokument finns länk till den senaste visionen som är påskriven av kund samt länkar till eventuella revisioner som ännu inte är signerade av kunden.
+
+**[Kundmöten](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kundmöten)
+
+I detta dokument sammanfattar de kundansvariga sina möten med kunden.
 
 **[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)**
 
@@ -47,4 +51,3 @@ Dokumentet är till för att skriva ner idéer så fort man kommer på dem så a
 **[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
 
 Denna PDF demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras.
-
