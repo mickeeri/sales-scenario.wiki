@@ -12,11 +12,11 @@ Börjar med stor bokstav. Inga streck i namnet.
 
 ***Funktioner***
 
-Skrivs med camelCase, börjar med en gemen(liten bokstav).
+Skrivs med camelCase, börjar med en gemen (liten bokstav).
 
 ***Variabelnamn***
 
-Skrivs med camelCase, börjar med en gemen(liten bokstav).
+Skrivs med camelCase, börjar med en gemen (liten bokstav).
 
 **CSS**
 
