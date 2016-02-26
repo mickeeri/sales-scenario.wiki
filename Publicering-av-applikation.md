@@ -33,3 +33,7 @@ Masterbranch överförd på uppdrag av projektgruppen för att testa hittils gjo
 ##2016-02-19 (Erik & Frida)
 
 Masterbranchen med hela veckans arbete överförd. Ej databasen då inga ändringar är gjorda sen sist. Felmeddelanden på servern rörande uppdatering av experter i adminpanelen (valideringsregler).
+
+##2016-02-26 (Frida)
+
+Masterbranchen med hela veckans arbete överförd. Databasen är överflyttad i sin helhet. Några fel finns i publiceringen i explore-vyn
