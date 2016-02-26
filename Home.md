@@ -20,7 +20,7 @@ Projektplanen innehåller en grovplanering och information om projektet
 
 I detta dokument finns länk till den senaste visionen som är påskriven av kund samt länkar till eventuella revisioner som ännu inte är signerade av kunden.
 
-**[Kundmöten](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kundmöten)
+**[Kundmöte anteckningar](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kundmöte_anteckningar)
 
 I detta dokument sammanfattar de kundansvariga sina möten med kunden.
 
