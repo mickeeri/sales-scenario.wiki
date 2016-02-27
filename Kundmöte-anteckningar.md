@@ -15,7 +15,7 @@ Närvarande: Stefan, Roy och Andréas
 
 Ingen demofilm idag
 
-1. Vi förklarar att Roy visar leverans live idag, istället för video.
+1. Vi förklarar att Roy visar dagens leverans live istället för video pga tidsbrist.
 2. Roy visar vad ändringarna för user och expert i admin panel i praktiken innebär.
 3. Roy visar upp taggar och podcast som är nytt för denna leveransen.
 4. Vad gäller filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
