@@ -2,6 +2,10 @@
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
+### 27/2 2016 Mockups
+Kund har fått nya mockups för desktop som finns tillgängliga [här](https://github.com/rn222cx/1DV411_Grupp3/tree/master/design/desktop%20mockups ).
+De som kund tyckte bäst om och kommer användas i projektet är bild _vy8-player_A.jpg_ samt _vy4-dashboard_B.jpg_.
+
 ### 26/2 2016 Veckoleverans - Extra möte ang. Android Chrome (ogg filformat)
 Närvarande: Stefan och Andréas
 
