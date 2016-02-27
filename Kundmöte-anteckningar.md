@@ -27,8 +27,8 @@ Ingen demofilm idag
 9. Roy Visar upp sorteringsfunktionaliteten. Roy påpekar dock att denna inte är helt färdig ännu. Listan kommer at se ut som i mockupen. Han säger också att CSS inte ännu är färdigt. Kunden sitter med och lyssnar säger inte så mycket.
 10. Profile Settings. Roy visar upp funktionaliteten och vad man kan göra. Visar upp extra säkerhet för password.
 Klockrent uttrycker han sig.
-11. Iphone 5 går kunden in på. Texter utan marginal generellt i mobil
-Kunden påpekar att det bör förbättras med att marginal finns för texter som löper ut ända till kanterna.
+11. Under samtalet testar Stefan applikationen på en Iphone 5. Han påpekar att texter inte har någon marginal till kanter. Detta är han inte nöjd med och ska åtgärdas
+
 
 
 
