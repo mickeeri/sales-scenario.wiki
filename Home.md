@@ -9,7 +9,7 @@ Detta dokument innehåller information om vad för tekniker som används i appli
 
 **[Kodstandard](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kodstandard)**
 
-I detta dokument står kortfattat vilken kodstandard vi ska ha i projektet.
+I detta dokument står kortfattat vilken kodstandard vi ska följa i projektet.
 
 ###Dokumentation
 Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även som Google kalkylark.
