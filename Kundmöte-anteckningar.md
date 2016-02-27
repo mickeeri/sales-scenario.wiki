@@ -16,7 +16,7 @@ Ingen demofilm idag
 
 1. Inget demo pga tidsbrist. Roy visa demo manuellt idag. 
 2. Roy visar ändring för user och expert i admin panel. 
-3. Tagga är nytt för denn vecka och Stefan ser att det tillkommit och att Podcasts visas. 
+3. Taggar är nytt för denna vecka och Stefan ser att det tillkommit och att Podcasts visas. 
 4. Vad gäller filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
 5. Kunden är nöjd med väldigt nöjd med inloggningssidan. Vad snyggt det blev uttryckte han sig.
 6. Dashboard slider med 5 sekunders intervall. Visar most contributing.
