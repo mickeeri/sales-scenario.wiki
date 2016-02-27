@@ -4,7 +4,7 @@ Indentering (tabb): 4 mellanslag.
 
 **PHP**
 
-Klammerparentes (måsvingar): skrivs på raden under. Gäller även villkorssatser/loopar.
+Klammerparentes (måsvingar): skrivs på raden under för funktioner, metoder och klasser. Gäller ej villkorssatser/loopar, dessa skall vara på samma rad.
 
 ***Modell-/klassnamn***
 
@@ -33,5 +33,5 @@ Skrivs med gemener och bindestreck. T ex:
 ***Id***
 
 Skrivs med gemener och underscore. T ex:
-* #expert_categiry-list
+* #expert_category_list
 * #sales_scenario_logo
