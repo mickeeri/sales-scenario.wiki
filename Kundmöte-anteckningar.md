@@ -3,7 +3,7 @@
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
 ### 26/2 2016 Veckoleverans - Extra möte ang. Android Chrome (ogg filformat)
-Stefan och Andréas
+Närvarande: Stefan och Andréas
 
 Vi framförde något otydligt om vad som gäller ang. filformat. Därför blev vi ombedda av gruppen att omgående ringa upp Stefan och förtydliga vad det är som gäller.
 
@@ -11,6 +11,7 @@ Andréas har därför ringt upp och klargjort att för att täcka upp för Andro
 
 
 ### 26/2 2016 Veckoleverans
+Närvarande: Stefan, Roy och Andréas
 
 Ingen demofilm idag
 
