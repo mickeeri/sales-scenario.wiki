@@ -16,23 +16,17 @@ Närvarande: Stefan, Roy och Andréas
 Ingen demofilm idag
 
 1. Vi förklarar att Roy visar dagens leverans live istället för video pga tidsbrist.
-2. Roy visar vad ändringarna för user och expert i admin panel i praktiken innebär.
-3. Roy visar upp taggar och podcast som är nytt för denna leveransen.
-4. Vad gäller filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
+2. Roy visar ändringarna för user och expert, i admin panel, och vad dessa i praktiken innebär.
+3. Roy visar upp tags och podcast som är nytt för denna leveransen.
+4. För filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
 5. Kunden är helt klart nöjd med sidan för inloggning. Han uttryckte att han tycker den är snygg.
-6. Stefan vill att slider rullar med fem sekunders intervall.
-7. Roy visar vad som händer att om man klickar på en säljare. Kunden har inga synpunkter.
-8. Stefan finns plats på måndag för accept av mockups
-8. Stefan tycker att leveranser överensstämmer med  vad han förväntat. Men han vill in och titta runt och kommer återkomma med synpunkter.
-9. Roy Visar upp sorteringsfunktionaliteten. Roy påpekar dock att denna inte är helt färdig ännu. Listan kommer at se ut som i mockupen. Han säger också att CSS inte ännu är färdigt. Kunden sitter med och lyssnar säger inte så mycket.
-10. Profile Settings. Roy visar upp funktionaliteten och vad man kan göra. Visar upp extra säkerhet för password.
-Klockrent uttrycker han sig.
+6. Stefan vill att slidern rullar med fem sekunders intervall.
+7. Roy visar vad som händer vid klick på en säljare. Kunden har inga synpunkter.
+8. Stefan finns plats på måndag för accept av mockups. Han är tillgänglig hela nästkommande vecka. Däremot flaggar han för att han sitter i en del möte nästkommande.
+8. Stefan tycker att leveransen väl överensstämmer med vad han förväntat sig. Han vill dock in och titta runt och kommer återkomma med synpunkter nästa vecka
+9. Roy Visar upp funktionalitet för sortering. Roy påpekar att denna inte är helt färdig ännu. Layout ska se ut som i mockupen, vilket den inte gör nu. Han säger att CSS inte är färdigt. Kunden sitter med och lyssnar säger inte så mycket.
+10. Roy visar upp funktionaliteten i vyn Profile för en inloggade user och vad man kan göra. Här visas även den extra säkerhetsfunktionen för password. Klockrent uttrycker han sig.
 11. Under samtalet testar Stefan applikationen på en Iphone 5. Han påpekar att texter inte har någon marginal till kanter. Detta är han inte nöjd med och ska åtgärdas
-
-
-
-
-
 
 ### 19/2 2016 Veckoleverans
 
