@@ -19,7 +19,7 @@ Ingen demofilm idag
 3. Taggar är nytt för denna vecka och Stefan ser att det tillkommit och att Podcasts visas. 
 4. Vad gäller filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
 5. Kunden är nöjd med väldigt nöjd med inloggningssidan. Vad snyggt det blev uttryckte han sig.
-6. Dashboard slider med 5 sekunders intervall. Visar most contributing.
+6. Dashboard slider med 5 sekunders intervall VILL Stefan ha. Visar most contributing.
 7. Roy visa vad som händer att om man klickar på en säljare. Kunden har inga synpunkter.
 8. Stefan finns plats på måndag för accept av mockups
 8. Stefan tycker att leveranser överensstämmer med  vad han förväntat. Men han vill in och titta runt och kommer återkomma med synpunkter.
