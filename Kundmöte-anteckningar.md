@@ -2,6 +2,14 @@
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
+### 26/2 2016 Veckoleverans - Extra möte
+Stefan och Andréas
+
+Vi framförde något otydligt om vad som gäller ang. filformat. Därför blev vi ombedda av gruppen att omgående ringa upp Stefan och förtydliga vad det är som gäller.
+
+Andréas har därför ringt upp och klargjort att för att täcka upp för Android krävs det Stefan gör en manuell konvertering och laddar upp två filformat för att spelaren ska fungerar. Under samtal med kunden så gjordes en konvertering av befintlig fil till filformat ogg som Erik kommer att utföra tester på. Vi bestämde också att Stefan ska testa Androids std. webbläsare för att se om denna eventuellt fungerar.
+
+
 ### 26/2 2016 Veckoleverans
 
 Ingen demofilm idag
