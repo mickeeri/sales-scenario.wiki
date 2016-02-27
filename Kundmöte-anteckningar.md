@@ -27,7 +27,7 @@ Ingen demofilm idag
 10. Profile Settings. Roy visar upp funktionaliteten och vad man kan göra. Visar upp extra säkerhet för password.
 Klockrent uttrycker han sig.
 11. Iphone 5 går kunden in på. Texter utan marginal generellt i mobil
-Kunden påpekar att det ska förändras.
+Kunden påpekar att det bör förbättras med att marginal finns för texter som löper ut ända till kanterna.
 
 
 
