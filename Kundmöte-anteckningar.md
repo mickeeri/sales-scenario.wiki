@@ -14,22 +14,19 @@ Andréas har därför ringt upp och klargjort att för att täcka upp för Andro
 
 Ingen demofilm idag
 
-? Inget demo pga tidsbrist. Roy visa demo manuellt idag. Roy visa panel ändring user och expert. Tagga är nytt och Stefan ser att det tillkommit. Podcast visas. Vi ändrar och behåller för att endast behålla mp3. Kunden har synpunkt på konvertering till mp3. Kunden är inte jättenöjd med att m4a. Kunden är med på mp3 (baskrav)
-
-Kunden är nöjd med inloggningssidna. Vad snyggt det blev uttryckte han sig.
-
-1 Dashboard slider med 5 sekunders intervall. Visar most contributing.
-2 Roy visa vad som händer att om man klickar på en säljare. Kunden har inga synpunkter.
-3 Stefan finns plats på måndag för accept av mockups
-4 Stefan tycker att leveranser överensstämmer med  vad han förväntat. Men han vill in och titta runt och kommer återkomma med synpunkter.
-
-5 Roy Visar upp sorteringsfunktionaliteten. Han påpekar att det inte är riktigt färdigt. Listan kommer at se ut som i mockupen. Hans säger att CSS inte ännu är färdigt. Kunden sitter med och lyssnar säger inte så mycket.
-
-6 Profile Settings
-Visar upp funktionaliteten och vad man kan göra. Visar upp extra säkerhet för password.
-Klockrent tycker han
-
-7 Iphone 5 går kunden in på. Texter utan marginal generellt i mobil
+1 Inget demo pga tidsbrist. Roy visa demo manuellt idag. 
+2 Roy visar ändring för user och expert i admin panel. 
+3 Tagga är nytt för denn vecka och Stefan ser att det tillkommit och att Podcasts visas. 
+4 Vad gäller filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
+5 Kunden är nöjd med väldigt nöjd med inloggningssidan. Vad snyggt det blev uttryckte han sig.
+6 Dashboard slider med 5 sekunders intervall. Visar most contributing.
+7 Roy visa vad som händer att om man klickar på en säljare. Kunden har inga synpunkter.
+8 Stefan finns plats på måndag för accept av mockups
+8 Stefan tycker att leveranser överensstämmer med  vad han förväntat. Men han vill in och titta runt och kommer återkomma med synpunkter.
+9 Roy Visar upp sorteringsfunktionaliteten. Roy påpekar dock att denna inte är helt färdig ännu. Listan kommer at se ut som i mockupen. Han säger också att CSS inte ännu är färdigt. Kunden sitter med och lyssnar säger inte så mycket.
+10 Profile Settings. Roy visar upp funktionaliteten och vad man kan göra. Visar upp extra säkerhet för password.
+Klockrent uttrycker han sig.
+11 Iphone 5 går kunden in på. Texter utan marginal generellt i mobil
 Kunden påpekar att det ska förändras.
 
 
