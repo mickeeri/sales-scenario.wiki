@@ -15,12 +15,12 @@ Närvarande: Stefan, Roy och Andréas
 
 Ingen demofilm idag
 
-1. Inget demo pga tidsbrist. Roy visa demo manuellt idag. 
-2. Roy visar ändring för user och expert i admin panel. 
-3. Taggar är nytt för denna vecka och Stefan ser att det tillkommit och att Podcasts visas. 
+1. Vi förklarar att Roy visar leverans live idag, istället för video.
+2. Roy visar vad ändringarna för user och expert i admin panel i praktiken innebär.
+3. Roy visar upp taggar och podcast som är nytt för denna leveransen.
 4. Vad gäller filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
-5. Kunden är nöjd med väldigt nöjd med inloggningssidan. Vad snyggt det blev uttryckte han sig.
-6. Dashboard slider med 5 sekunders intervall VILL Stefan ha. Visar most contributing.
+5. Kunden är helt klart nöjd med sidan för inloggning. Han uttryckte att han tycker den är snygg.
+6. Stefan vill att slider rullar med fem sekunders intervall.
 7. Roy visar vad som händer att om man klickar på en säljare. Kunden har inga synpunkter.
 8. Stefan finns plats på måndag för accept av mockups
 8. Stefan tycker att leveranser överensstämmer med  vad han förväntat. Men han vill in och titta runt och kommer återkomma med synpunkter.
