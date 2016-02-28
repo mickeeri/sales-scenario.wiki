@@ -19,6 +19,7 @@ Till nästa iteration tar vi med oss att planera mer tid på implementation för
 * Leverans till kund
 * Iterationsplan
 * Skicka dokumentation till kursledningen för Elaboration
+
 ### Uppgifter
 
 [Detaljerad tidsrapport & product backlog finns i externt dokument](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
