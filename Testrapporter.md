@@ -7,6 +7,7 @@
 ##### Testmiljö
 * Windows 10, Chrome ver.48.0
 * Windows 10, Firefox ver.44.0
+* [Publik version av applikationen](http://utbildning.fridaholmstrom.se/login)
 
 #### Användare
 ![Iteration 5 Användare testrapport](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_user_testrapport.PNG)
@@ -22,6 +23,8 @@
 
 #### Ljuduppspelning
 Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing).
+
+![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_audioplayer_testrapport.PNG)
 
 ### Automatiska tester
 #### Auth
@@ -69,9 +72,11 @@ Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://
  
 :white_check_mark: test if user can change to existing email
 
+### Analys
+Den största delen av funktionaliteten finns på plats, men som testerna visar finns det förbättringar som behövs göras. Exempelvis fungerar ljuduppspelning fortfarande dåligt i Android-enheter. En åtgärd kan vara att tillåta fler ljudfilsformat. Gällande de manuella testerna har vi några som inte går igenom, medan vi har sett till att alla automatiska tester får godkänt. 
+
 ## Iteration 4
 **Datum:** 2016-02-05
-
 
 **Version:** v0.1
 
