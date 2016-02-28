@@ -1,7 +1,7 @@
 # Iteration 6 Construction
 
 ## Hur gick föregående vecka/reflektion
-Den applikation vi har sett framför oss och som beskrivs i visionen börjar nu ta sin form. Vi har uppfyllt det vi hade planerat för iterationen, även om det krävdes några sista-minuten-ändingar innan vi kunde publicera applikationen i fredags. Testerna visar även på att vi behöver åtgärda vissa saker som inte fungerar perpekt. 
+Den applikation vi har sett framför oss och som beskrivs i visionen börjar nu ta sin form. Vi har uppfyllt det vi hade planerat för iterationen, även om det krävdes några sista-minuten-ändingar innan vi kunde publicera applikationen i fredags. Testerna visar även på att vi behöver åtgärda vissa saker som inte fungerar perfekt. 
 
 Efter veckoleverans var kunden nöjd och uttryckte att leveransen överenstämmer med vad han förväntat sig, även om han hade vissa åsikter angående några av vyerna. Detta kommer vi att adressera i denna iteration. 
 
