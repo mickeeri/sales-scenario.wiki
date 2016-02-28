@@ -35,6 +35,13 @@ Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://
 ![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_audioplayer_testrapport.PNG)
 
 ### Automatiska tester
+<pre>
+PHPUnit 4.8.22 by Sebastian Bergmann and contributors.
+
+Time: 6.69 seconds, Memory: 26.00Mb
+
+OK (20 tests, 101 assertions)
+</pre>
 #### Auth
 :white_check_mark:  test if new user can register
  
