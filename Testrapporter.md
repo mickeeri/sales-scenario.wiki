@@ -30,7 +30,7 @@
 ![Podcast testrapport iteration 5](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_podcast_testrapport.PNG)
 
 #### Ljuduppspelning
-Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing).
+Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
 
 ![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_audioplayer_testrapport.PNG)
 
