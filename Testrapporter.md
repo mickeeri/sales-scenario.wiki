@@ -91,7 +91,7 @@ OK (20 tests, 101 assertions)
 Den största delen av funktionaliteten finns på plats, men som testerna visar finns det förbättringar som behövs göras. Exempelvis fungerar ljuduppspelning fortfarande dåligt i Android-enheter. En åtgärd kan vara att tillåta fler ljudfilsformat. Gällande de manuella testerna har vi några som inte går igenom, medan vi har sett till att alla automatiska tester får godkänt. 
 
 ## Iteration 4
-**Datum:** 2016-02-05
+**Datum:** 2016-02-19
 
 **Version:** v0.1
 
