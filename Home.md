@@ -48,7 +48,7 @@ Risklistan gås igenom gemensamt minst en gång under varje iteration och uppdat
 
 Detta dokument beskriver utförligt om hur testfall dokumenteras och var man hittar testrapporter. Det innehåller även beskrivning för hur man kör de automatiska testfall som finns.
 
-**[Testförslag](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=1227827267)**
+**[Testförslag](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=756904634)**
 
 Dokumentet är till för att skriva ner idéer så fort man kommer på dem så att de inte glöms bort och skall i sin helhet ses som ett bollplank kring tester. Här läggs tester till under implementationsfasen under veckan (fredag-tisdag) och gås igenom gemensamt på onsdagsmötet där vi diskuterar vad som skall testas under testfasen (onsdag-fredag) med denna sida som underlag. 
 
