@@ -4,18 +4,24 @@
 **Version:** v0.5
 
 ### Manuella tester
+##### Testmiljö
+* Windows 10, Chrome ver.48.0
+* Windows 10, Firefox ver.44.0
 
-#### Systemtest användare
+#### Användare
 ![Iteration 5 Användare testrapport](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_user_testrapport.PNG)
 
-#### Systemtest admin
+#### Administratör
 ![Testrapport admin](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_admin_testrapport.PNG)
 
-#### Systemtest expert 
+#### Säljexpert
 ![Testrapport iteration 5 expert](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_expert_testrapport.PNG)
 
-#### Systemtest podcast
+#### Podcast
 ![Podcast testrapport iteration 5](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration5_podcast_testrapport.PNG)
+
+### Automatiska tester
+
 
 ## Iteration 4
 **Datum:** 2016-02-05
