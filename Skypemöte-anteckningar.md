@@ -1,3 +1,14 @@
+###29/2 2016
+_Alla närvarande_
+* Peer review: De verkar inte varit jättenoggranna i genomgången
+* Kundleverans: Vi kommer försöka ladda upp ogg-filer, då det ej funkar med mp3 i chrome
+* Kundleverans: Slider ska rulla automatiskt med 5 sek intervall
+* Kundleverans: Alla presenterade vyer godkända
+* CSS/design - Om någonting undras, snacka med Erik och Sofia
+* Frida tar bort inaktuella brancher
+* Matilda fixar read me-fil till wikin om vilka mockups som är aktuella
+* Lite strul med checkboxes på kategorier
+
 ###24/2 2016
 _Alla närvarande_
 * Testdokument - Mikael har ändrat en del och fortsätter att göra det
