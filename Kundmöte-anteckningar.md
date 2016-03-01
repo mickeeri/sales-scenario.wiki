@@ -6,7 +6,8 @@ Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.j
 <pre>
 Hej
 
-Är det möjligt att lägga till en ytterligare tagg (expertområde)? Skulle vara grymt tacksam om jag kan få med "Foresight".
+Är det möjligt att lägga till en ytterligare tagg (expertområde)? Skulle vara 
+grymt tacksam om jag kan få med "Foresight".
 
 //STEFAN
 </pre>
