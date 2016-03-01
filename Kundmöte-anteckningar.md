@@ -1,7 +1,11 @@
 [Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
+### 1/3 2016 Godkänande av SoundManager
+_Närvarande: Stefan och Roy_  
+Kunden har godkänt via mail att använda SoundManager plugginet som medför att ljudfilerna kommer ligga i en publik katalog.
 
+ 
 ### 1/3 2016 Ny extra tag önskas!
 <pre>
 Hej
@@ -14,6 +18,7 @@ grymt tacksam om jag kan få med "Foresight".
 
 
 ### 27/2 2016 Mockups
+_Närvarande: Stefan och Roy_  
 Kund har fått nya mockups för desktop som finns tillgängliga [här](https://github.com/rn222cx/1DV411_Grupp3/tree/master/design/desktop%20mockups ).
 De som kund tyckte bäst om och kommer användas i projektet är bild _vy8-player_A.jpg_ samt _vy4-dashboard_B.jpg_.
 
