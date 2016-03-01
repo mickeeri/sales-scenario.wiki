@@ -2,6 +2,16 @@
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
+### 1/3 2016 Ny extra tag önskas!
+<pre>
+Hej
+
+Är det möjligt att lägga till en ytterligare tagg (expertområde)? Skulle vara grymt tacksam om jag kan få med "Foresight".
+</pre>
+
+//STEFAN
+
+
 ### 27/2 2016 Mockups
 Kund har fått nya mockups för desktop som finns tillgängliga [här](https://github.com/rn222cx/1DV411_Grupp3/tree/master/design/desktop%20mockups ).
 De som kund tyckte bäst om och kommer användas i projektet är bild _vy8-player_A.jpg_ samt _vy4-dashboard_B.jpg_.
