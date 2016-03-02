@@ -1,3 +1,11 @@
+###2/3 2016
+_Alla närvarande_
+* Vi har bytt ut jplayer mot soundmanager
+* Genomgång av veckans implementation hittills
+* Antal timmar totalt spretar lite mycket. De som ligger på topp får ej jobba över, de i botten får försöka ta igen lite
+* Mikael har uppdaterat testrapporten
+* Alla testar design på alla enheter på fredag efter publicering
+
 ###29/2 2016
 _Alla närvarande_
 * Peer review: De verkar inte varit jättenoggranna i genomgången
