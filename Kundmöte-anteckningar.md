@@ -5,6 +5,17 @@ Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.j
 _Närvarande: Stefan och Roy_  
 Kunden har godkänt via mail att använda SoundManager plugginet som medför att ljudfilerna kommer ligga i en publik katalog.
 
+### 4/3 2016 Veckoleverans
+Närvarande: Stefan, Roy och Andréas
+
+Extra funktionalitet:
+Tags kommer vi att implementera
+
+Fråga kund om:
+Historik över visade ljudspår
+
+
+
  
 ### 1/3 2016 Ny extra tag önskas!
 <pre>
