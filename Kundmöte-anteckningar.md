@@ -4,7 +4,7 @@ Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.j
 
 ### 4/3 2016 Veckoleverans
 _Närvarande: Stefan och Roy_   
-Kund vill byta tidsformat till amerikansk standard.
+Kund vill byta tidsformat till amerikansk standard.   
 Kund vill ha share buttons med Twitter, LinkedIn och Facebook
 
 ### 4/3 2016 Veckoleverans
