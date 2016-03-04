@@ -11,7 +11,24 @@ Tags kommer vi att implementera
 Fråga kund om:
 Historik över visade ljudspår
 
+Stefan jättenöjd med leverans och demo. Förklarar varför mp3 inte har fungerat.
+Stefan påpekar att mobil filtrering med tags döljer nästan hela skärmen.
 
+Stefan har inga anmärkningar för han tycker att det är så snyggt.
+
+Favoritmarkera ett ljudspår på en vy istället för historik.
+
+Stefan vill gärna komma in i ett skarpt system för att lägga in bilder.
+
+Bonussak:
+Hinner vi lägga dit dela funktion för Twitter eventuellt?
+Twitter prioriteras. Denna prioriteras för favoriter.
+
+Roy säger att vi kommer att lägga till funktionalitet för Tags.
+
+Vi nämner till Stefan att det är dags att börja förbererda med länk till subdomänen
+
+Stefan är upptagen nästa vecka och kan inte ta emot veckoleverans.
 
 ### 1/3 2016 Godkänande av SoundManager
 _Närvarande: Stefan och Roy_  
