@@ -1,9 +1,6 @@
 [Diverse dokument från kund](https://drive.google.com/open?id=0B9UeC361BTIFb0RHS2pZWFhLVFk)
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
-### 1/3 2016 Godkänande av SoundManager
-_Närvarande: Stefan och Roy_  
-Kunden har godkänt via mail att använda SoundManager plugginet som medför att ljudfilerna kommer ligga i en publik katalog.
 
 ### 4/3 2016 Veckoleverans
 Närvarande: Stefan, Roy och Andréas
@@ -16,7 +13,10 @@ Historik över visade ljudspår
 
 
 
- 
+### 1/3 2016 Godkänande av SoundManager
+_Närvarande: Stefan och Roy_  
+Kunden har godkänt via mail att använda SoundManager plugginet som medför att ljudfilerna kommer ligga i en publik katalog.
+
 ### 1/3 2016 Ny extra tag önskas!
 <pre>
 Hej
