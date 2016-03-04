@@ -37,3 +37,11 @@ Masterbranchen med hela veckans arbete överförd. Ej databasen då inga ändrin
 ##2016-02-26 (Frida)
 
 Masterbranchen med hela veckans arbete överförd. Databasen är överflyttad i sin helhet. Några fel finns i publiceringen i explore-vyn
+
+##2016-03-03 (Frida)
+
+Masterbranchen med hela veckans arbete överförd. Databasen har inga ändringar och är därför ej överförd denna gång.
+
+##2016-03-04 (Frida)
+
+Ändring av filen `\vendor\laravel\framework\src\Illuminate\Foundation\Application.php` rad 357 till `return $this->basePath.DIRECTORY_SEPARATOR.'public_html';`
