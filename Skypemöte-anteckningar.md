@@ -1,3 +1,16 @@
+###4/3 2016
+_Alla närvarande_
+* Auto complete off på profilinställningen
+* Filterrutan på explore måste kunna stängas
+* Understruket på länk i player för popupen
+* Efter att mailadress är bytt kan man fortfarande logga in med den gamla
+* Många av oss får inget återställningsmail - behöver testas
+* Punkt i iterationsplanen "laga småfel" som ger tid för hantering av småbuggar som uppkommer vid testning
+* På onsdag senast ska dokumenten gås igenom för att försäkra oss om att de är aktuella inför nästa milsten
+* Datumformat, vilket vill Stefan ha?
+* En separat testdatabas - lägga tid på eller ej? - Vi röstade och valde nej
+* Experts hemsida ska vara nullable
+
 ###2/3 2016
 _Alla närvarande_
 * Vi har bytt ut jplayer mot soundmanager
