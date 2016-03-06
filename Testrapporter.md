@@ -12,7 +12,7 @@
 ## Iteration 6
 **Datum:** 2016-03-06
 
-**Version:** 
+**Version:** v0.6
 
 ### Manuella tester
 
