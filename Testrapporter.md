@@ -114,7 +114,7 @@ OK (27 tests, 120 assertions)
  :white_check_mark: test headings and links in dashboard view
 
 ### Analys
-Vi har skapat fler automatiska och manuella tester. Framför allt har vi arbetat på att rätta till sådant som misslyckades i förra iterationens tester. Bland annat har vi implementerat en ny ljudspelare som enligt vår testning fungerar bra i samtliga enheter. Nytt för den här iterationen är även att vi har arbetat med att gå igenom vyerna i flera olika enheter, för att hitta små och stora saker som behöver rättas till. För att testerna ska följas upp bättre lägger vi fel och anmärkningar som Github Issues. 
+Vi har skapat fler automatiska och manuella tester. Framför allt har vi arbetat på att rätta till sådant som misslyckades i förra iterationens tester. Bland annat har vi implementerat en ny ljudspelare som enligt vår testning fungerar bra i samtliga enheter. Nytt för den här iterationen är även att vi har arbetat med att gå igenom vyerna i flera olika enheter, detta för att hitta små och stora saker som behöver rättas till. För att testerna ska följas upp bättre lägger vi till fel och anmärkningar som Github Issues. 
 
 ***
 
