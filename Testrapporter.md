@@ -11,6 +11,7 @@
 
 ## Iteration 6
 **Datum:** 2016-03-06
+
 **Version:** 
 
 ### Manuella tester
@@ -38,7 +39,7 @@ Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://
 ![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_audioplayer_testrapport.PNG)
 
 #### Test av layout
-Genomgång av alla vyer i flera olika enheter och webbläsare. 
+Genomgång av alla vyer i flera olika enheter och webbläsare. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
 
 ![Testrapport layout](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_layout_testrapport.PNG)
 
@@ -113,7 +114,7 @@ Dashboard
  :white_check_mark: test headings and links in dashboard view
 
 ### Analys
-Vi har skapat fler automatiska och manuella tester. Framför allt har vi arbetat på att rätta till sådant som misslyckades i förra iterationens tester. Bland annat har vi implementerat en ny ljudspelare som enligt vår testning fungerar bra i samtliga enheter. Nytt för den här iterationen är även att vi har arbetat med att går igenom vyerna i flera olika enheter för att hitta små och stora saker som behöver rättas till. För att testerna ska följas upp bättre arbetar lägger vi fel och anmärkningar som Github Issues. 
+Vi har skapat fler automatiska och manuella tester. Framför allt har vi arbetat på att rätta till sådant som misslyckades i förra iterationens tester. Bland annat har vi implementerat en ny ljudspelare som enligt vår testning fungerar bra i samtliga enheter. Nytt för den här iterationen är även att vi har arbetat med att gå igenom vyerna i flera olika enheter, för att hitta små och stora saker som behöver rättas till. För att testerna ska följas upp bättre lägger vi fel och anmärkningar som Github Issues. 
 
 ***
 
