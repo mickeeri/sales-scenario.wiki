@@ -110,7 +110,7 @@ OK (27 tests, 120 assertions)
 
  :white_check_mark: test if user can change to existing email
 
-Dashboard
+#### Dashboard
  :white_check_mark: test headings and links in dashboard view
 
 ### Analys
