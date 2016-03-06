@@ -13,63 +13,34 @@
 
 ### Manuella tester
 
+##### Testmiljö
+* Windows 10, Chrome ver.48.0
+* Windows 10, Firefox ver.44.0
+* [Publik version av applikationen](http://utbildning.fridaholmstrom.se/login)
+
+#### Användare
+![Iteration 5 Användare testrapport](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_user_testrapport.PNG)
+
+#### Administratör
+![Testrapport admin](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_admin_testrapport.PNG)
+
+#### Säljexpert
+![Testrapport iteration 5 expert](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_expert_testrapport.PNG)
+
+#### Podcast
+![Podcast testrapport iteration 5](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_podcast_testrapport.PNG)
+
+#### Ljuduppspelning
+Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
+
+![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_audioplayer_testrapport.PNG)
+
+#### Test av layout
+Genomgång av alla vyer i flera olika enheter och webbläsare. 
+
+![Testrapport layout](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_layout_testrapport.PNG)
+
 ### Automatiska tester
-<pre>
-PHPUnit 4.8.22 by Sebastian Bergmann and contributors.
-
-Time: 7.88 seconds, Memory: 28.00Mb
-
-OK (22 tests, 108 assertions)
-</pre>
-
-#### Auth
- :white_check_mark: test if new user can register
-
- :white_check_mark: test if new user can register without name
-
- :white_check_mark: test if new user can register without email
-
- :white_check_mark: test if new user can register without password
-
- :white_check_mark: test if new user can register without password confirmation
-
- :white_check_mark: can user login
-
- :white_check_mark: user can not login without password
-
- :white_check_mark: user can not login without email
-
- :white_check_mark: email is sent when forgot password
-
-#### Explore
- :white_check_mark: test explore returns correrct url
-
- :white_check_mark: test explore returns 200
-
- :white_check_mark: test expert without podcast does not list
-
- :white_check_mark: test expert with podcast does list
-
- :white_check_mark: test expert view displays expert info and podcast
-
-#### SoftDelete
- :white_check_mark: test user exists in database after delete
-
- :white_check_mark: test expert exists in database after delete
-
-#### UserProfile
- :white_check_mark: test if user can update email
-
- :white_check_mark: try to update user without entering current password
-
- :white_check_mark: try to update user with wrong current password
-
- :white_check_mark: test if user can change password
-
- :white_check_mark: test if user can change to existing email
-
-#### Dashboard
- :white_check_mark: test headings and links in dashboard view
 
 ### Analys
 
