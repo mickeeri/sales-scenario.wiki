@@ -4,11 +4,13 @@
 * [Iteration 3](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-3)
 * [Iteration 4](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-4)
 * [Iteration 5](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-5)
+* [Iteration 6](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-6)
+
 
 ***
 
 ## Iteration 6
-**Datum:** 2016-03-04
+**Datum:** 2016-03-06
 **Version:** 
 
 ### Manuella tester
@@ -41,8 +43,77 @@ Genomgång av alla vyer i flera olika enheter och webbläsare.
 ![Testrapport layout](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration6_layout_testrapport.PNG)
 
 ### Automatiska tester
+<pre>
+PHPUnit 4.8.22 by Sebastian Bergmann and contributors.
+
+Time: 8.03 seconds, Memory: 30.00Mb
+
+OK (27 tests, 120 assertions)
+
+</pre>
+#### Auth
+ :white_check_mark: test if new user can register
+
+ :white_check_mark: test if new user can register without name
+
+ :white_check_mark: test if new user can register without email
+
+ :white_check_mark: test if new user can register without password
+
+ :white_check_mark: test if new user can register without password confirmation
+
+ :white_check_mark: can user login
+
+ :white_check_mark: user can not login without password
+
+ :white_check_mark: user can not login without email
+
+ :white_check_mark: email is sent when forgot password
+
+#### DashboardFunc
+ :white_check_mark: test expert with most podcasts show
+
+ :white_check_mark: test expert not most contributing not show
+
+ :white_check_mark: test expert without podcast not show
+
+#### ExpertPic
+ :white_check_mark: test expert img is showing
+
+ :white_check_mark: test expert img is dummy
+
+#### Explore
+ :white_check_mark: test explore returns correrct url
+
+ :white_check_mark: test explore returns 200
+
+ :white_check_mark: test expert without podcast does not list
+
+ :white_check_mark: test expert with podcast does list
+
+ :white_check_mark: test expert view displays expert info and podcast
+
+#### SoftDelete
+ :white_check_mark: test user exists in database after delete
+
+ :white_check_mark: test expert exists in database after delete
+
+#### UserProfile
+ :white_check_mark: test if user can update email
+
+ :white_check_mark: try to update user without entering current password
+
+ :white_check_mark: try to update user with wrong current password
+
+ :white_check_mark: test if user can change password
+
+ :white_check_mark: test if user can change to existing email
+
+Dashboard
+ :white_check_mark: test headings and links in dashboard view
 
 ### Analys
+Vi har skapat fler automatiska och manuella tester. Framför allt har vi arbetat på att rätta till sådant som misslyckades i förra iterationens tester. Bland annat har vi implementerat en ny ljudspelare som enligt vår testning fungerar bra i samtliga enheter. Nytt för den här iterationen är även att vi har arbetat med att går igenom vyerna i flera olika enheter för att hitta små och stora saker som behöver rättas till. För att testerna ska följas upp bättre arbetar lägger vi fel och anmärkningar som Github Issues. 
 
 ***
 
