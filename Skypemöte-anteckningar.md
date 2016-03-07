@@ -1,3 +1,11 @@
+###7/3 2016
+_Erik frånvarande_
+* Vi saknar validering på klientsidan
+* Sherif: Anteckningarna från kundmöten är jättebra!
+* Sherif: Nästa vecka inga nya grejer, men småfix, dokumentation, instruktioner etc.
+* Vi kanske ska skriva en instruktion om kund vill byta webbhotell, vi frågar kund vad de till ha
+* Roy hjälper Frida och Sofia att ta hand om issues
+
 ###4/3 2016
 _Alla närvarande_
 * Auto complete off på profilinställningen
