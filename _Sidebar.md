@@ -1,12 +1,13 @@
 ##Iterationsplaner
 
-[Iteration 3](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-3)
-
-[Iteration 4](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-4)
-
 [Iteration 5](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-5)
 
 [Iteration 6](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-6)
+
+[Iteration 7](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-7)
+
+_Alla iterationsplaner finns under pages_
+
 
 
 ##Viktiga dokument
