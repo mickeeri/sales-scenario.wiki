@@ -75,8 +75,8 @@ Applikationen ska vara användarvänligt och modern
  5. Trialfunktion som Premiumanvändare.
  7. Ljudspelare minns historik för inloggad användare.
  8. Användare kan favoritmarkera experter.
- 9. Expert kan ladda upp nya ljudfiler.
-10. Implementera SSL.
+ 9. Expert kan ladda upp nya ljudfiler.  
+ 10. Implementera SSL.
 
 
 ## Funktionella krav (Prioritering är i nummerordning)
