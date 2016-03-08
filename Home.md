@@ -12,64 +12,36 @@ Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV
 **[Publicering av applikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Publicering-av-applikation)** - Instruktioner för publicering på  webbserver samt rapport om när det genomförts och om problem uppstått.
 
 ###Dokumentation
-Dokumentationen finns samlad på två platser: Github och Google Kalkylblad.
+Dokumentationen finns samlad på två platser: Github och Google Kalkylblad. I wikin finns främst dokument, medan tabeller av olika slag hanteras i kalkylblad.
 
-I wikin finns främst dokument, medan tabeller av olika slag hanteras externt.
-
-**[Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)**
-
-Grovplanering och information om projektet
+**[Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)** - Grovplanering och information om projektet
  
-**[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)**
+**[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)** - Länk till den aktuell vision signerad av kund samt länkar till eventuella revisioner ännu ej signerade.
 
-Länk till den aktuell vision signerad av kund samt länkar till eventuella revisioner ännu ej signerade.
+**[Kundmöte anteckningar](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kundmöte-anteckningar)** - De kundansvarigas sammanfattning över sina möten med kund.
 
-**[Kundmöte anteckningar](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kundmöte-anteckningar)**
-
-De kundansvarigas sammanfattning över sina möten med kund.
-
-**[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)**
-
-Samtliga iterationer med uppgiftsfördelning, tidsuppskattning och tidsåtgång. Kolumnen ID syfter på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
+**[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)** - Samtliga iterationer med uppgiftsfördelning, tidsuppskattning och tidsåtgång. Kolumnen ID syfter på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
 
 Inför nästkommande iteration förbereder projektledarna dokumentet med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503). Planeringen presenteras för gruppen på fredagsmötet. Gemensamt gås planeringen igenom och det beslutas om punkter behöver tillkomma, om något skall skjutas på samt vem som skall göra vad.
 
 Varje medlem fyller själv i arbetad tid på varje uppgift och detta sammansställs sedan atuomatiskt i  kalkylbladet.
 
-**[Product Backlog](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503)**
+**[Product Backlog](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503)** - Samtliga uppgifter som behöver göras innan projektet är färdigt. Detta dokument fylls kontinuerligt på med nya punkter som uppkommer under iterationerna. Alla medlemmar kan fylla i nya uppgifter med ID och namn. Projektledaren fyller sedan i övriga fält såom prioritering, status, krav och tidsomfattning m.m. 
 
-Samtliga uppgifter som behöver göras innan projektet är färdigt. Detta dokument fylls kontinuerligt på med nya punkter som uppkommer under iterationerna. Alla medlemmar kan fylla i nya uppgifter med ID och namn. Projektledaren fyller sedan i övriga fält såom prioritering, status, krav och tidsomfattning m.m. 
-
-**[Risklista](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=688292102)**
-
-Projektets risker samt åtgärder för att minska risker. Gås igenom varje iteration och uppdateras vid behöv. Risker, dess konsekvens och sannolikhet  samt åtgärder diskuteras kontinueligt under projektets gång.
+**[Risklista](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=688292102)** - Projektets risker samt åtgärder för att minska risker. Gås igenom varje iteration och uppdateras vid behöv. Risker, dess konsekvens och sannolikhet  samt åtgärder diskuteras kontinueligt under projektets gång.
 
 
-**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/README.md)**
-
-Samtliga mockups godkända av kund. Även länk till designflöde för applikationen.
+**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/README.md)** - Samtliga mockups godkända av kund. Även länk till designflöde för applikationen.
 
 ### Testdokument
-**[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)**
+**[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)** - Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrapporter. Innehåller även beskrivning för hur automatiska tester körs.
 
-Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrapporter. Innehåller även beskrivning för hur automatiska tester körs.
+**[Manuella tester](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)** - Lista över projektets manuella testfall samt instrukutioner om hur dessa genomförs.
 
-**[Manuella tester](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)**
+**[Testrapport manuella testfall](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)** - Rapport över genomförda manuella testfall. Samtliga manuella tester gås igenom varje iteration. 
 
-Lista över projektets manuella testfall samt instrukutioner om hur dessa genomförs.
+**[Automatiska tester](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=559725036)** - Namnen på våra automatiska tester som körs i applikationen
 
-**[Testrapport manuella testfall](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)**
+**[Tester i  enheter och webbläsare](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585)** - Tester som genomförs i många olika enheter och webbläsare. Främst större tester såsom att ljuduppspelaren fungerar samt att layouten ser bra ut.
 
-Rapport över genomförda manuella testfall. Samtliga manuella tester gås igenom varje iteration. 
-
-**[Automatiska tester](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=559725036)**
-
-Namnen på våra automatiska tester som körs i applikationen
-
-**[Tester i  enheter och webbläsare](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585)**
-
-Tester som genomförs i många olika enheter och webbläsare. Främst större tester såsom att ljuduppspelaren fungerar samt att layouten ser bra ut.
-
-**[Testförslag](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=756904634)**
-
-Förslag på nya tester. "Testernas bollplank" där nya testidéer skrivs ner så de ej glöms bort. På onsdagar gås testförslagen igenom och vad som skall testas under testfasen (onsdag-fredag) bestäms gemensamt. 
+**[Testförslag](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=756904634)** - Förslag på nya tester. "Testernas bollplank" där nya testidéer skrivs ner så de ej glöms bort. På onsdagar gås testförslagen igenom och vad som skall testas under testfasen (onsdag-fredag) bestäms gemensamt. 
