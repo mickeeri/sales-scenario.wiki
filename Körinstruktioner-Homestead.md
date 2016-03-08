@@ -2,7 +2,6 @@ Kontrollera att följande program är installerade:
 * [Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 * [Composer](https://getcomposer.org/download/)
-
 1. Om du inte har det sedan tidigare, skapa en ssh-nyckel genom att skriva `ssh-keygen -t rsa -C "din@mailadress.se"` i git bash eller liknande.
 
 2. Klona ner projektets repo. 
@@ -25,18 +24,20 @@ Kontrollera att följande program är installerade:
 
 8. Gå tillbaka till konsolen och kör kommandot `vagrant up`. 
 
-9. Om allt fungerar som det ska ska det gå att nå startsidan via http://homestead.app eller http://homestead.app:8000.
+9. Kontroller att startsidan nu går att nå via http://homestead.app eller http://homestead.app:8000.
 
 10. I projektet finns en fil `.env.example`. Kopiera och döp om den till till bara `.env`. 
 
-11. Fältet `DB_HOST` ska vara `homestead.app`. Fälet `APP_KEY` ska också ändras till ett hemligt värde. Fråga någon i gruppen om du behöver `APP_KEY`.
+11. I filen `.env` skall fältet`DB_HOST` vara `homestead.app`. Fälet `APP_KEY` ska ändras till ett hemligt värde. Fråga någon i gruppen om värdet.
 
-12. Logga in i den virituella maskinen genom att skriva `vagrant shh`.
+12. Kör `vagrant shh` för att logga in i den virituella maskinen.
 
-13. Kör `cd sales-scenario`
+13. Kör `cd sales-scenario` för att navigera till rätt mapp.
 
-14. Kör `php artisan migrate`. Databastabellerna som finns i projektets `migration files` bör skapas. 
+14. Kör `php artisan migrate` för att skapa databastabellerna i projektets `migration files`. 
 
-15. Kör `php artisan panel:install`. Databastabellerna som finns i adminpanelens migration files bör skapas. 
+15. Kör `php artisan panel:install`. För att skapa databastabellerna i adminpanelens `migration files`.
 
-16. Kör `exit` följt av `Vagrant halt` för att avsluta. 
+_Nu är allt klart och du är redo att köra igång_
+###För att avsluta
+* Kör `exit` följt av `Vagrant halt` för att avsluta. 
