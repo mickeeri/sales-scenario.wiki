@@ -37,5 +37,5 @@ Sedan fortsätter man som beskrivet ovan
 * Merga in master i den 
 * Löser konflikten och pushar upp ändringen i branschen, då uppdateras pull requesten till att den kan mergas
 
-## Jobba med Issues
-För projektet är två personer utsedda att lägga in issues som har sitt ursprung genom utförda tester. För en effektiv hantering för detta använder utvecklingsteamet githubs funktionalitet för issues. Varje Issue får ett unikt id som man lämpligen anger om man behöver skapa en ny branch för issuen specifikt. Finns det en branch sedan tidigare är det fördelaktigt att använda sig av tidigare branch och märka commit med unikt id för issuen.
+## Issues på Github     
+För projektet är två projektmedlemmar ansvariga för issueshantering. För effektiv hantering använder utvecklingsteamet githubs funktionalitet gällande issues. Varje Issue ges ett unikt id.
