@@ -60,7 +60,7 @@ Lista över projektets manuella testfall samt instrukutioner om hur dessa genomf
 
 Rapport över genomförda manuella testfall. Samtliga manuella tester gås igenom varje iteration. 
 
-**[Automatiska tester](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)**
+**[Automatiska tester](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=559725036)**
 
 Namnen på våra automatiska tester som körs i applikationen
 
