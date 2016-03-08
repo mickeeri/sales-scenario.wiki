@@ -14,7 +14,7 @@ Manuella tester och hur de utförs beskrivs i [följande dokument](https://docs.
 
 Testernas resultat redovisas i dokumentet [Testrapport](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=1422966507). Utfallet där uppdateras under varje iteration. I [testrapporterna på Github](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter) går det att se utfallet för varje enskild iteration.
 
-Vissa funktioner, så som ljuduppspelning, behöver bli testade i flera enheter och webbläsare. Resultatet visas då i följande [följande dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). 
+Vissa funktioner, så som ljuduppspelning, behöver bli testade i flera enheter och webbläsare. Resultatet visas då i följande [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). 
 
 ### Automatiska testfall
 Testerna körs genom att i terminalen ange kommandot `/vendor/bin/phpunit`. Det går även att exekvera enskilda tester genom att ange sökvägen till testfilen efter kommandot. 
