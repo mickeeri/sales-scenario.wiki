@@ -18,6 +18,8 @@ Dokumentationen finns samlad på två platser: Github och Google Kalkylblad. I w
  
 **[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)** - Länk till den aktuell vision signerad av kund samt länkar till eventuella revisioner ännu ej signerade.
 
+**[Kravspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/kravspecifikation)** - Sammanfattad lista över olika typer av krav
+
 **[Kundmöte anteckningar](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kundmöte-anteckningar)** - De kundansvarigas sammanfattning över sina möten med kund.
 
 **[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)** - Samtliga iterationer med uppgiftsfördelning, tidsuppskattning och tidsåtgång. Kolumnen ID syfter på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
