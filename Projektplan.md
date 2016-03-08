@@ -16,9 +16,9 @@ Företag: CRM Competence Industry Solutions AB
 | Andreas Anemyr | [aa223ig@student.lnu.se](mailto:aa223ig@student.lnu.se) | andreasanemyr |
 | Roy Nilsson | [rn222cx@student.lnu.se](mailto:rn222cx@student.lnu.se) | royalswe |
 | Matilda Ingman | [ingman.m@gmail.com](mailto:ingman.m@gmail.com) | matilda.ingman |
-| Mikael Eriksson | me222wm@student.lnu.se | me222wm |
-| Sofia Johansson | sj222mk@student.lnu.se | ssalander2 |
-| Frida Holmström | fh222dt@student.lnu.se | fringillas |
+| Mikael Eriksson | [me222wm@student.lnu.se](mailto:me222wm@student.lnu.se) | me222wm |
+| Sofia Johansson | [sj222mk@student.lnu.se](mailto:sj222mk@student.lnu.se) | ssalander2 |
+| Frida Holmström | [fh222dt@student.lnu.se](mailto:fh222dt@student.lnu.se) | fringillas |
 
 ### Bakgrund till projektets uppkomst
 Kunden har i dagsläget applikationer för iPad och iPhone vid namn Sales Scenario. Där kan säljare registrera sig för att bland annat komma åt en så kallad "Blog Radio", där det går att lyssna på podcasts. Tanken är dock att börja om från grunden och ta fram en tjänst, med större tillgänglighet än tidigare. 
@@ -26,7 +26,7 @@ Kunden har i dagsläget applikationer för iPad och iPhone vid namn Sales Scenar
 Projektet ingår i kursen Webbprojekt I (1DV411) som ges vid Linnéuniversitetet i Kalmar. 
 
 ### Syfte med projektet
-Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från berömda säljexperter. Tanken är att användaren, via [den befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
+Projektets syfte är att utveckla en webbtjänst oberoende av plattform, där säljare kan registera sig och logga in, för att ta del av podcasts från berömda säljexperter. Tanken är att användaren, via [den befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
 Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i [visionen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision) och [kravspecifikationen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation).
@@ -68,7 +68,8 @@ Vecka 8 – 10 Construction
 Vecka 11 Transition
 
 Vecka 12 Avslut
-* 2016-03-31 Deadline för slutinlämning.
+
+2016-03-31 Deadline för slutinlämning
 
 ### Projektets storlek
 Projektet kommer att bestå utav cirka 20 användningsfall. Projektet beräknas bestå av 4 modellklasser: 
@@ -91,9 +92,9 @@ Möten genom Skype kommer ske följande tider:
 Kundansvariga har kontakt med kund varje vecka via Skype. Fredagar 14:30 presenteras resultatet av iterationens arbete med en produktdemonstration. I övrigt sker kontakt med kund vid behov. 
 
 ### Projektorganisation
-Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes från början. Tanken är att ha två personer som delar på dessa ansvar, eftersom det blir mindre sårbart vid eventuell frånvaro. För att få en närmare koppling mellan projektledning och kund är Roy både kund-/kravansvarig och en av projektledarna. 
+Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes i början av projektet. Vi lät två personer dela på dessa ansvar för att göra dem mindre sårbara vid eventuell frånvaro. För att få en närmare koppling mellan projektledning och kund är Roy både kund-/kravansvarig och en av projektledarna. 
 
-Gällande övriga ansvarsområden är tanken att de ska rotera under arbetets gång. 
+Övriga anavarsområden har vi bytt under projektets gång för att ge medlemmar större erfarenhet och kunskap.
 
 ##### Ansvarsfördelning
 * Projektledare: Sofia Johansson & Roy Nilsson  
