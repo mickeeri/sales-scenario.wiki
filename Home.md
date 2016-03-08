@@ -1,32 +1,36 @@
 #Sales Scenario
 ##IDV411 Projekt, grupp 3
 ###Källkod
-Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario), för mer information kring hur denna katalog fungerar och hur man kommer igång med applikationen bör detta dokument läsas:
+Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario).
+
+**[Körinstruktioner Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
+
+Instruktioner för hur en fungerande utvecklingsmiljö sätts upp.
 
 **[Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)**
 
-Detta dokument innehåller information om vad för tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
+Information om tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
 
 **[Kodstandard](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kodstandard)**
 
-I detta dokument står kortfattat vilken kodstandard vi ska följa i projektet.
+Sammanfattning över vilken kodstandard vi skall följa i projektet.
 
 ###Dokumentation
-Dokumentationen finns samlad på två platser. Det mesta finns här på GitHub, men en del finns även som Google kalkylark.
+Dokumentationen finns samlad på två platser: Github och Google Kalkylblad.
 
-Det som finns hanterat här i wikin är framförallt dokument, medan tabeller av olika slag hanteras externt.
+I wikin finns främst dokument, medan tabeller av olika slag hanteras externt.
 
 **[Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)**
 
-Projektplanen innehåller en grovplanering och information om projektet
+Grovplanering och information om projektet
  
 **[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)**
 
-I detta dokument finns länk till den senaste visionen som är påskriven av kund samt länkar till eventuella revisioner som ännu inte är signerade av kunden.
+Länk till den aktuell vision signerad av kund samt länkar till eventuella revisioner ännu ej signerade.
 
 **[Kundmöte anteckningar](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kundmöte-anteckningar)**
 
-I detta dokument sammanfattar de kundansvariga sina möten med kunden.
+De kundansvarigas sammanfattning över sina möten med kund.
 
 **[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)**
 
