@@ -56,6 +56,6 @@ Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrappo
 
 Förslag på nya tester. "Testernas bollplank" där nya testidéer skrivs ner så de ej glöms bort. På onsdagar gås testförslagen igenom och vad som skall testas under testfasen (onsdag-fredag) bestäms gemensamt. 
 
-**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
+**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/README.md)**
 
-Denna PDF demonstrerar användningsflödet i applikationen och visar vilka vyer som skall implementeras.
+Samtliga mockups godkända av kund. Även länk till designflöde för applikationen.
