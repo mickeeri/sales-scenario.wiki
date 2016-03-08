@@ -2,7 +2,7 @@
 
 [Gratis Laravel tutorial](https://laracasts.com/skills/laravel)
 
-[Projekt modeller](https://www.lucidchart.com/documents/edit/3b9d88cb-56fb-44b1-be12-8b7c3e30a978)
+[Projek modeller](https://www.lucidchart.com/documents/edit/3b9d88cb-56fb-44b1-be12-8b7c3e30a978) - _Kräver inloggning_
 
 [Tidrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
 
