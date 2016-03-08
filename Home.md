@@ -68,7 +68,6 @@ Namnen på våra automatiska tester som körs i applikationen
 
 Tester som genomförs i många olika enheter och webbläsare. Främst större tester såsom att ljuduppspelaren fungerar samt att layouten ser bra ut.
 
-Genomförda manuella testfall. 
 **[Testförslag](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=756904634)**
 
 Förslag på nya tester. "Testernas bollplank" där nya testidéer skrivs ner så de ej glöms bort. På onsdagar gås testförslagen igenom och vad som skall testas under testfasen (onsdag-fredag) bestäms gemensamt. 
