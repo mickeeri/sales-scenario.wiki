@@ -52,11 +52,11 @@ Projektets risker samt åtgärder för att minska risker. Gås igenom varje iter
 
 Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrapporter. Innehåller även beskrivning för hur automatiska tester körs.
 
-**[Manuella tseter](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)**
+**[Manuella tester](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)**
 
 Lista över projektets manuella testfall samt instrukutioner om hur dessa genomförs.
 
-**[Testrapport manuella testfall](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)
+**[Testrapport manuella testfall](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)**
 
 Rapport över genomförda manuella testfall. Samtliga manuella tester gås igenom varje iteration. 
 
@@ -64,7 +64,7 @@ Rapport över genomförda manuella testfall. Samtliga manuella tester gås igeno
 
 Namnen på våra automatiska tester som körs i applikationen
 
-**[Tester i  enheter och webbläsare](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)**
+**[Tester i  enheter och webbläsare](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585)**
 
 Tester som genomförs i många olika enheter och webbläsare. Främst större tester såsom att ljuduppspelaren fungerar samt att layouten ser bra ut.
 
