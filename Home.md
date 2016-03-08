@@ -52,6 +52,12 @@ Samtliga uppgifter som behöver göras innan projektet är färdigt. Detta dokum
 
 Projektets risker samt åtgärder för att minska risker. Gås igenom varje iteration och uppdateras vid behöv. Risker, dess konsekvens och sannolikhet  samt åtgärder diskuteras kontinueligt under projektets gång.
 
+
+**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/README.md)**
+
+Samtliga mockups godkända av kund. Även länk till designflöde för applikationen.
+
+### Tester
 **[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)**
 
 Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrapporter. Innehåller även beskrivning för hur automatiska tester körs.
@@ -75,7 +81,3 @@ Tester som genomförs i många olika enheter och webbläsare. Främst större te
 **[Testförslag](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=756904634)**
 
 Förslag på nya tester. "Testernas bollplank" där nya testidéer skrivs ner så de ej glöms bort. På onsdagar gås testförslagen igenom och vad som skall testas under testfasen (onsdag-fredag) bestäms gemensamt. 
-
-**[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/README.md)**
-
-Samtliga mockups godkända av kund. Även länk till designflöde för applikationen.
