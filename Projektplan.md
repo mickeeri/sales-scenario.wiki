@@ -107,4 +107,4 @@ Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes
 * Kund-/kravansvariga: Andréas Anemyr & Roy Nilsson  
 
 ### Roller
-Se [Roller](https://github.com/rn222cx/1DV411_Grupp3/wiki/Roller) 
+Se [Roller](https://github.com/rn222cx/1DV411_Grupp3/wiki/Roller) för specificering över respektive rolls arbetsuppgifter.
