@@ -15,6 +15,10 @@ Information om tekniker som används i applikationen, hur man kommer igång med 
 
 Sammanfattning över vilken kodstandard vi skall följa i projektet.
 
+**[Publicering av applikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Publicering-av-applikation)**
+
+Instruktioner för publicering på  webbserver samt rapport om när det genomförts och om problem uppstått.
+
 ###Dokumentation
 Dokumentationen finns samlad på två platser: Github och Google Kalkylblad.
 
