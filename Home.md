@@ -3,7 +3,7 @@
 ###Källkod
 Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario).
 
-**[Körinstruktioner Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)** Instruktioner för hur en fungerande utvecklingsmiljö sätts upp.
+**[Körinstruktioner Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)** - Instruktioner för hur en fungerande utvecklingsmiljö sätts upp.
 
 **[Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)**
 
