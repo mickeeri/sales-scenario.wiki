@@ -29,7 +29,7 @@ Projektet ingår i kursen Webbprojekt I (1DV411) som ges vid Linnéuniversitetet
 Projektets syfte är att utveckla en plattformsoberoende webbtjänst där säljare kan registera sig och logga in, för att ta del av podcasts från berömda säljexperter. Tanken är att användaren, via [den befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
-Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i [visionen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision) och [kravspecifikationen]https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation).
+Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i [visionen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision) och [kravspecifikationen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation).
 
 Målsättningen är att kunden känner sig nöjd med och gärna gör reklam för applikationen, samt att den blir ett viktigt verktyg för att locka investerare. Förhoppningen är att tjänsten blir en primär del av företagets affärsidé. 
 
