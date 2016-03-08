@@ -3,7 +3,7 @@
 ###Källkod
 Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario).
 
-**[Körinstruktioner Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
+**[Körinstruktioner Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)**
 
 Instruktioner för hur en fungerande utvecklingsmiljö sätts upp.
 
@@ -34,27 +34,27 @@ De kundansvarigas sammanfattning över sina möten med kund.
 
 **[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)**
 
-I detta dokument finns alla iterationer inlagda med vilka uppgifter som skall göras under varje iteration med tillhörande tidsuppskattning och tidsåtgång. Dessa uppgifter har i många fall ett ID som syftar på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
+Samtliga iterationer med uppgiftsfördelning, tidsuppskattning och tidsåtgång. Kolumnen ID syfter på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
 
-Inför nästkommande iteration är det projektledarens ansvar att förbereda dokumentet för den kommande iterationen med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som skall genomföras under iterationen. Gruppen kommer sedan överens om på mötet om det skall tillkomma punkter, om vissa punkter skall skjutas på, samt tilldelar uppgifterna till de olika medlemmarna.
+Inför nästkommande iteration förbereder projektledarna dokumentet med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503). Planeringen presenteras för gruppen på fredagsmötet. Gemensamt gås planeringen igenom och det beslutas om punkter behöver tillkomma, om något skall skjutas på samt vem som skall göra vad.
 
-Varje projektmedlem fyller i den arbetade tiden självständigt på varje uppgift under iterationen och detta sammanställs automatiskt för totalsummering. 
+Varje medlem fyller själv i arbetad tid på varje uppgift och detta sammansställs sedan atuomatiskt i  kalkylbladet.
 
 **[Product Backlog](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503)**
 
-Backloggen visar alla uppgifter som behöver göras innan projektet är färdigt. Detta dokument fylls kontinuerligt på med nya punkter som uppkommer under iterationerna. Varje projektmedlem fyller då på med nytt ID samt namn på uppgiften och projektledaren går sedan in och fyller i de andra fälten (så som prioritering, status, vilket krav uppgiften omfattar och tidsomfattning m.m.)
+Samtliga uppgifter som behöver göras innan projektet är färdigt. Detta dokument fylls kontinuerligt på med nya punkter som uppkommer under iterationerna. Alla medlemmar kan fylla i nya uppgifter med ID och namn. Projektledaren fyller sedan i övriga fält såom prioritering, status, krav och tidsomfattning m.m. 
 
 **[Risklista](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=688292102)**
 
-Risklistan gås igenom gemensamt minst en gång under varje iteration och uppdateras om det behövs. Det sker även diskussion kring varje risk och om det finns någonting vi kan göra för att minska sannolikhet/konsekvens, eller om något har inträffat som gör att det värdet borde ökas.
+Projektets risker samt åtgärder för att minska risker. Gås igenom varje iteration och uppdateras vid behöv. Risker, dess konsekvens och sannolikhet  samt åtgärder diskuteras kontinueligt under projektets gång.
 
 **[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)**
 
-Detta dokument beskriver utförligt om hur testfall dokumenteras och var man hittar testrapporter. Det innehåller även beskrivning för hur man kör de automatiska testfall som finns.
+Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrapporter. Innehåller även beskrivning för hur automatiska tester körs.
 
 **[Testförslag](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=756904634)**
 
-Dokumentet är till för att skriva ner idéer så fort man kommer på dem så att de inte glöms bort och skall i sin helhet ses som ett bollplank kring tester. Här läggs tester till under implementationsfasen under veckan (fredag-tisdag) och gås igenom gemensamt på onsdagsmötet där vi diskuterar vad som skall testas under testfasen (onsdag-fredag) med denna sida som underlag. 
+Förslag på nya tester. "Testernas bollplank" där nya testidéer skrivs ner så de ej glöms bort. På onsdagar gås testförslagen igenom och vad som skall testas under testfasen (onsdag-fredag) bestäms gemensamt. 
 
 **[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designfl%C3%B6de.pdf)**
 
