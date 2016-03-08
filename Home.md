@@ -55,7 +55,7 @@ Projektets risker samt åtgärder för att minska risker. Gås igenom varje iter
 
 Samtliga mockups godkända av kund. Även länk till designflöde för applikationen.
 
-### Tester
+### Testdokument
 **[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)**
 
 Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrapporter. Innehåller även beskrivning för hur automatiska tester körs.
