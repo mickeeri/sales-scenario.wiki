@@ -5,17 +5,11 @@ Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV
 
 **[Körinstruktioner Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)** - Instruktioner för hur en fungerande utvecklingsmiljö sätts upp.
 
-**[Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)**
+**[Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)** - Information om tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
 
-Information om tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
+**[Kodstandard](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kodstandard)** - Sammanfattning över vilken kodstandard vi skall följa i projektet.
 
-**[Kodstandard](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kodstandard)**
-
-Sammanfattning över vilken kodstandard vi skall följa i projektet.
-
-**[Publicering av applikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Publicering-av-applikation)**
-
-Instruktioner för publicering på  webbserver samt rapport om när det genomförts och om problem uppstått.
+**[Publicering av applikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Publicering-av-applikation)** - Instruktioner för publicering på  webbserver samt rapport om när det genomförts och om problem uppstått.
 
 ###Dokumentation
 Dokumentationen finns samlad på två platser: Github och Google Kalkylblad.
