@@ -3,9 +3,9 @@ Kunden har idag en befintlig hemsida på Binero, som är skapad i Umbraco, som �
 
 Projektet bygger på en serverapplikation som skrivs i PHP (version 7.*) och utgår ifrån ramverket [Laravel](https://laravel.com/) som följer en MVC-struktur. Därför begränsas applikationen helt och hållet till hur ramverket är uppbyggt.
 
-Applikationen använder sig utav en MySQL-databas för att hantera persistent lagring av data. Se databasmodell [här](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/database/DatabaseModel.pdf).
+Applikationen använder sig utav en MySQL-databas för att hantera persistent lagring av data. Se databasmodell [här](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/models/DatabaseModel.png).
 
-Applikationen hostas publikt på Bineros webbhotell.
+Applikationen hostas publikt på [Bineros webbhotell](https://www.binero.se/).
 
 ##Klient
 Serverapplikationen svarar med HTML-sidor som kan presenteras i webbläsare hos användarna. För detta används HTML5- och CSS3-standarder.
@@ -19,7 +19,7 @@ Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Va
 Automatiska tester skrivs i Laravels miljö Integrated som bygger på PHPUnit. För mer information om tester, se [testspecifikationen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)
 
 ##Versionshantering
-Alla dokument och filer versionshanteras på github, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) för rekommenderat arbetsflöde. Vissa dokument, som består mestadels utav tabeller, ligger i ett samlat Google Spreadsheets, se detta [här](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)(Kräver tillåtelse för att kunna ses)
+Alla dokument och filer versionshanteras på Github, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) för rekommenderat arbetsflöde. Vissa dokument, som består mestadels av tabeller, ligger i ett samlat Google Spreadsheets, se dokument som rör rikser och planering [här](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0) och dokument för testning [här](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=1422966507)(Kräver tillåtelse för att kunna ses).
 
 ##Publicering
 Efter varje iteration är avslutad publiceras den nya applikationen publikt av den tekniskt ansvariga för den veckan enligt [detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Publicering-av-applikation). Under utveckling sker publicering på [Binero](http://www.binero.se) på domänen [utbildning.fridaholmstrom.se/](http://utbildning.fridaholmstrom.se/) 
