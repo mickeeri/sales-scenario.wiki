@@ -1,3 +1,12 @@
+###9/3 2016
+_Alla närvarande_
+* Genomgång av vad alla gjort
+* Få med instruktioner ang databasens constraints i dokumentationen till kund
+* Vi ändrar footern till något mer aktuellt
+* Bekräfta med kund att vi vill logga in med username och ej epost
+* Byta ut registerknappen till en mindre länk - knappen är för stor och tar för mycket fokus nu
+* En "gå-tillbaka"-knapp i player view vore bra
+
 ###7/3 2016
 _Erik frånvarande_
 * Vi saknar validering på klientsidan
