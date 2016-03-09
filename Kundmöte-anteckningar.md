@@ -4,47 +4,49 @@ Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.j
 
 ### 9/3 2016
 _Närvarande: Stefan och Roy_   
-Kund har fått skärmdumpar på share buttons och tycker de ser bra ut och vill inte göra några ändringar.   
-Kund fick frågan om önskemål av manualler vid slutleverans, kopiera in svaret nedanför
+Kund har fått skärmdumpar på share-buttons, tycker de ser bra ut och vill inte göra några ändringar.   
+Kund fick frågan om önskemål av manualer vid slutleverans, svaret löd:
 
+<pre>
 Leverans bör kanske innefatta en dokumentation av vad som är kodat, vilka moduler som finns, hur de är installerade, hur man kommer åt koden, hur arkitekturen ser ut, eventuella lösenord, sammanställning av url:er eller websidor mm. Jag vet inte hur mycket ni redan har gjort eller i vilken form. Kanske ni inte hinner med allt heller. Tänkte i alla fall att den som tar vid och fortsätter har en bra introduktion till att fortsätta med betalversionen, därav den mer tekniska typen av dokumentation som jag önskar.
+</pre>
 
 ### 4/3 2016
 _Närvarande: Stefan och Roy_   
 Kund vill byta tidsformat till amerikansk standard.   
-Kund vill ha share buttons med Twitter, LinkedIn och Facebook
+Kund vill ha share-buttons med Twitter, LinkedIn och Facebook
 
 ### 4/3 2016 Veckoleverans
 Närvarande: Stefan, Roy och Andréas
 
 Extra funktionalitet:
-Tags kommer vi att implementera
+Vi kommer att implementera tags.
 
 Fråga kund om:
-Historik över visade ljudspår
+Historik över visade ljudspår.
 
-Stefan jättenöjd med leverans och demo. Förklarar varför mp3 inte har fungerat.
+Stefan jättenöjd med leverans och demo. Vi förklarar varför mp3 inte har fungerat.
 Stefan påpekar att mobil filtrering med tags döljer nästan hela skärmen.
 
-Stefan har inga anmärkningar för han tycker att det är så snyggt.
+Stefan har inga anmärkningar då han tycker att det är så snyggt.
 
-Favoritmarkera ett ljudspår på en vy istället för historik.
+Favoritmarkera ett ljudspår på en vy är högre prioriterat än historik för Stefan.
 
 Stefan vill gärna komma in i ett skarpt system för att lägga in bilder.
 
 Bonussak:
-Hinner vi lägga dit dela funktion för Twitter eventuellt?
+Hinner vi lägga dit dela-funktion för Twitter eventuellt?
 Twitter prioriteras. Denna prioriteras för favoriter.
 
 Roy säger att vi kommer att lägga till funktionalitet för Tags.
 
-Vi nämner till Stefan att det är dags att börja förbererda med länk till subdomänen
+Vi nämner för Stefan att det är dags att börja förbereda med länk till subdomänen.
 
 Stefan är upptagen nästa vecka och kan inte ta emot veckoleverans.
 
-### 1/3 2016 Godkänande av SoundManager
+### 1/3 2016 Godkännande av SoundManager
 _Närvarande: Stefan och Roy_  
-Kunden har godkänt via mail att använda SoundManager plugginet som medför att ljudfilerna kommer ligga i en publik katalog.
+Kunden har godkänt via mail att använda SoundManager plugg-in:et som medför att ljudfilerna kommer ligga i en publik katalog.
 
 ### 1/3 2016 Ny extra tag önskas!
 <pre>
@@ -60,14 +62,14 @@ grymt tacksam om jag kan få med "Foresight".
 ### 27/2 2016 Mockups
 _Närvarande: Stefan och Roy_  
 Kund har fått nya mockups för desktop som finns tillgängliga [här](https://github.com/rn222cx/1DV411_Grupp3/tree/master/design/desktop%20mockups ).
-De som kund tyckte bäst om och kommer användas i projektet är bild _vy8-player_A.jpg_ samt _vy4-dashboard_B.jpg_.
+De som kund tyckte bäst om och som kommer att användas i projektet är bild _vy8-player_A.jpg_ samt _vy4-dashboard_B.jpg_.
 
 ### 26/2 2016 Veckoleverans - Extra möte ang. Android Chrome (ogg filformat)
 Närvarande: Stefan och Andréas
 
-Vi framförde något otydligt om vad som gäller ang. filformat. Därför blev vi ombedda av gruppen att omgående ringa upp Stefan och förtydliga vad det är som gäller.
+Vi framförde något otydligt om vad som gäller ang. filformat. Därför blev vi ombedda av gruppen att omgående ringa upp Kund och förtydliga vad det är som gäller.
 
-Andréas har därför ringt upp och klargjort att för att täcka upp för Android krävs det Stefan gör en manuell konvertering och laddar upp två filformat för att spelaren ska fungerar. Under samtal med kunden så gjordes en konvertering av befintlig fil till filformat ogg som Erik kommer att utföra tester på. Vi bestämde också att Stefan ska testa Androids std. webbläsare för att se om denna eventuellt fungerar.
+Andréas har ringt upp och klargjort att, för att täcka upp för Android, krävs det förmodligen att Stefan gör en manuell konvertering och laddar upp två filformat för att spelaren ska fungera. Under samtal med kunden så gjordes en konvertering av befintlig fil till filformatet ogg som Erik kommer att utföra tester på. Vi bestämde också att Stefan ska testa Androids std. webbläsare för att se om denna eventuellt fungerar.
 
 
 ### 26/2 2016 Veckoleverans
@@ -77,16 +79,16 @@ Ingen demofilm idag
 
 1. Vi förklarar att Roy visar dagens leverans live istället för video pga tidsbrist.
 2. Roy visar ändringarna för user och expert, i admin panel, och vad dessa i praktiken innebär.
-3. Roy visar upp tags och podcast som är nytt för denna leveransen.
+3. Roy visar upp tags och podcast, vilket är nytt för denna leveransen.
 4. För filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
 5. Kunden är helt klart nöjd med sidan för inloggning. Han uttryckte att han tycker den är snygg.
 6. Stefan vill att slidern rullar med fem sekunders intervall.
 7. Roy visar vad som händer vid klick på en säljare. Kunden har inga synpunkter.
 8. Stefan finns plats på måndag för accept av mockups. Han är tillgänglig hela nästkommande vecka. Däremot flaggar han för att han sitter i en del möte nästkommande.
-8. Stefan tycker att leveransen väl överensstämmer med vad han förväntat sig. Han vill dock in och titta runt och kommer återkomma med synpunkter nästa vecka
+8. Stefan tycker att leveransen väl överensstämmer med vad han förväntat sig. Han vill dock in och titta runt och kommer att återkomma med synpunkter nästa vecka
 9. Roy Visar upp funktionalitet för sortering. Roy påpekar att denna inte är helt färdig ännu. Layout ska se ut som i mockupen, vilket den inte gör nu. Han säger att CSS inte är färdigt. Kunden sitter med och lyssnar säger inte så mycket.
-10. Roy visar upp funktionaliteten i vyn Profile för en inloggade user och vad man kan göra. Här visas även den extra säkerhetsfunktionen för password. Klockrent uttrycker han sig.
-11. Under samtalet testar Stefan applikationen på en Iphone 5. Han påpekar att texter inte har någon marginal till kanter. Detta är han inte nöjd med och ska åtgärdas
+10. Roy visar upp funktionaliteten i vyn Profile för en inloggad user och vad denne kan göra. Här visas även den extra säkerhetsfunktionen för password. Klockrent uttrycker han sig.
+11. Under samtalet testar Stefan applikationen på en Iphone 5. Han påpekar att texter inte har någon marginal till kanter. Detta är han inte nöjd med och detta ska åtgärdas.
 
 ### 19/2 2016 Veckoleverans
 
