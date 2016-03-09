@@ -73,7 +73,7 @@ Applikationen ska vara användarvänligt och modern
  3. Applikationen har cache för att minnas en användare uppspelning som pausats eller avbrytits.
  4. Offline first.
  5. Trialfunktion som Premiumanvändare.
- 6. Ljudspelare minns historik för inloggad användare.
+ 6. Administratör kan återaktivera användare efter borttagning.
  7. Användare kan favoritmarkera experter.
  8. Expert kan ladda upp nya ljudfiler.  
  9. Implementera SSL.
