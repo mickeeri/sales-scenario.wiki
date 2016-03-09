@@ -1,5 +1,6 @@
 #Sales Scenario
-##IDV411 Projekt, grupp 3
+Projektet ingår i kursen [Webbprojekt I](https://coursepress.lnu.se/kurs/webbprojekt-i/) (1DV411) som ges vid Linnéuniversitetet i Kalmar
+
 ###Källkod
 Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario).
 
@@ -32,6 +33,7 @@ Varje medlem fyller själv i arbetad tid på varje uppgift och detta sammansstä
 
 **[Risklista](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=688292102)** - Projektets risker samt åtgärder för att minska risker. Gås igenom varje iteration och uppdateras vid behöv. Risker, dess konsekvens och sannolikhet  samt åtgärder diskuteras kontinueligt under projektets gång.
 
+**[Anteckningar från Skypemöten](https://github.com/rn222cx/1DV411_Grupp3/wiki/Skypem%C3%B6te-anteckningar)** - Anteckningar från gruppens möten på som hålls tre gånger i veckan över Skype.
 
 **[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/README.md)** - Samtliga mockups godkända av kund. Även länk till designflöde för applikationen.
 
