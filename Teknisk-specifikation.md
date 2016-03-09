@@ -1,5 +1,5 @@
 ##Server
-Kunden har idag en befintlig hemsida på Binero, som är skapad i Umbraco, som är byggt på ASP.NET. Kunden har inget krav på vilken teknik som skall användas, så vi valde att byta kodspråk och ramverk.
+Kunden har idag en befintlig hemsida på Binero, som är skapad i Umbraco - ett CMS som bygger på ASP.NET. Kunden har inget krav på vilken teknik som skall användas, så vi valde att byta kodspråk och ramverk.
 
 Projektet bygger på en serverapplikation som skrivs i PHP (version 7.*) och utgår ifrån ramverket [Laravel](https://laravel.com/) som följer en MVC-struktur. Därför begränsas applikationen helt och hållet till hur ramverket är uppbyggt.
 
