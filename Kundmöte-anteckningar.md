@@ -2,7 +2,14 @@
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
-### 4/3 2016 Veckoleverans
+### 9/3 2016
+_Närvarande: Stefan och Roy_   
+Kund har fått skärmdumpar på share buttons och tycker de ser bra ut och vill inte göra några ändringar.   
+Kund fick frågan om önskemål av manualler vid slutleverans, kopiera in svaret nedanför
+
+Leverans bör kanske innefatta en dokumentation av vad som är kodat, vilka moduler som finns, hur de är installerade, hur man kommer åt koden, hur arkitekturen ser ut, eventuella lösenord, sammanställning av url:er eller websidor mm. Jag vet inte hur mycket ni redan har gjort eller i vilken form. Kanske ni inte hinner med allt heller. Tänkte i alla fall att den som tar vid och fortsätter har en bra introduktion till att fortsätta med betalversionen, därav den mer tekniska typen av dokumentation som jag önskar.
+
+### 4/3 2016
 _Närvarande: Stefan och Roy_   
 Kund vill byta tidsformat till amerikansk standard.   
 Kund vill ha share buttons med Twitter, LinkedIn och Facebook
