@@ -2,11 +2,11 @@
 
 ##Risk status
 
-Projektets identifierade risker kontrolleras/bevakas löpande under utvecklingen, allt för att dessa ska elimineras så gott det går. Målet är att undanröja riskerna maximalt. Som ett stöd för detta har vi delat in riskerna i en status enligt nedanstående. 
+Projektets identifierade risker kontrolleras/bevakas löpande under utvecklingen, allt för att dessa ska elimineras så gott det går. Målet är att undanröja riskerna maximalt. Som ett stöd för detta har vi delat in riskernas status enligt nedanstående. 
 
-**TODO:** En identifierad risk ej diskuterad. 
+**TODO:** En identifierad risk som ej är diskuterad. 
 
-**Påbörjat:** En risk som bevakas och framförallt diskuteras i gruppen, inför kommande iteration.
+**Påbörjat:** En risk som kontinuerligt bevakas och framförallt diskuteras i gruppen, inför kommande iteration.
   
 **Klart:** Risk betraktas som under kontroll.
   
