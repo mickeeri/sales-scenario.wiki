@@ -1,8 +1,8 @@
-**Allmänt**
+### Allmänt
 
 Indentering (tabb): 4 mellanslag.
 
-**PHP**
+### PHP
 
 Klammerparentes (måsvingar): skrivs på raden under för funktioner, metoder och klasser. Gäller ej villkorssatser/loopar, dessa skall vara på samma rad.
 
@@ -18,9 +18,9 @@ Skrivs med camelCase, börjar med en gemen (liten bokstav).
 
 Skrivs med camelCase, börjar med en gemen (liten bokstav).
 
-**CSS**
+### CSS
 
- I CSS-filen skriver vi allt som rör desktop överst och allt som rör mobilvy under. Inget ska skrivas under mobillayouten!
+I CSS-filen skriver vi allt som rör desktop överst och allt som rör mobilvy under. Inget ska skrivas under mobillayouten!
 
 Klammerparentes (måsvingar): öppningsparentes på samma rad som selectorn. 
 
