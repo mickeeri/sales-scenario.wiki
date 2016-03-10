@@ -55,7 +55,7 @@ Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheet
 
 ## Underhåll
  1. Adminpanel ska ge en enklare hantering av applikationen.
- 2. Ramverket Laravel ger oss en standardiserad arbetsgång för underlätta underhållning av framtida utvecklare.
+ 2. Ramverket Laravel ger oss en standardiserad arbetsgång och underlättar underhållning för framtida utvecklare.
 
 ## Framtida funktionalitet (ej i ordning)
  1. Användare kan betala en summa för att bli premiumanvändare
@@ -86,7 +86,7 @@ Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheet
  2.04 -> Titel på ljudspåret ska visas
  2.05 -> Lista på inlagda ljudspår
  </pre>
-#### 3. Inloggad user [(bk 1, bk 2)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
+#### 3. Inloggad användare [(bk 1, bk 2)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
  <pre>
  3.01 -> Användare kan redigera sin epost och sitt lösenord
  3.02 -> Inloggad användare kan använda bloggradion
