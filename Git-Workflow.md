@@ -1,8 +1,6 @@
 #Git workflow
 Nedan används svengelska termer, vill man se svenska motsvarigheten kan man titta här: [Git på svenska](https://github.com/bjorne/git-pa-svenska)
 
-Erik har spelat in en kort video där han demonstrerar hur nedanstående workflow kan se ut praktiskt, se den [här](https://youtu.be/Nbt7vji9jKQ)
-
 ## Ny kod
 1. Skapa en ny branch från master. (Det går att ha nestlade branches, så om man vill testa något man känner sig osäker på när man redan befinner sig i en branch fungerar samma logik.) **Namnge branches på ett bra sätt!** "test1" är inte ett bra namn, utan namnet bör ha någonting med den funktionaliteten att göra som man skall utveckla. All funktionalitet som ska implementeras finns i Product Backlog med ett unikt id.
 
