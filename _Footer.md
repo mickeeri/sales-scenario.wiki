@@ -1,1 +1,1 @@
-[1DV411](https://coursepress.lnu.se/kurs/webbprojekt-i/), Grupp 3
+[Webbprojekt I (1DV411)](https://coursepress.lnu.se/kurs/webbprojekt-i/), Grupp 3
