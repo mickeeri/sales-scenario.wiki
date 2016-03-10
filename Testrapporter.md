@@ -299,7 +299,7 @@ Mac
 
 PC
 * Chrome ver.48.0
-* Firefox ver.?
+* Firefox
 
 Android Nexus 6.0
 * Chrome ver.48.0
