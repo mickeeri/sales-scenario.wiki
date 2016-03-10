@@ -3,7 +3,7 @@ Kontrollera att följande program är installerade:
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 * [Composer](https://getcomposer.org/download/)
 
-1. Om du inte har det sedan tidigare, skapa en ssh-nyckel genom att skriva `ssh-keygen -t rsa -C "din@mailadress.se"` i git bash eller liknande.
+1. Om du inte har det sedan tidigare, skapa en ssh-nyckel genom att skriva `ssh-keygen -t rsa -C "din@mailadress.se"` i git bash eller terminalen.
 
 2. Klona ner projektets repo. 
 
