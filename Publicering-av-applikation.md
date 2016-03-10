@@ -46,3 +46,11 @@ Masterbranchen med hela veckans arbete överförd. Databasen har inga ändringar
 ##2016-03-04 (Frida)
 
 Ändring av filen `\vendor\laravel\framework\src\Illuminate\Foundation\Application.php` rad 357 till `return $this->basePath.DIRECTORY_SEPARATOR.'public_html';`
+
+##2016-03-09 (Frida)
+
+Masterbranchen med hela veckans arbete överförd. Databasen är överflyttad i sin helhet. Mer uppdateringar kommer läggas upp under morgondagen.
+
+##2016-03-10 (Frida)
+
+Masterbranchen med uppdateringar från igår överförd. Inga felmeddelanden på servern.
