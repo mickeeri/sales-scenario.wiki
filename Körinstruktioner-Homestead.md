@@ -3,11 +3,11 @@ Kontrollera att följande program är installerade:
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 * [Composer](https://getcomposer.org/download/)
 
-1. Om du inte har det sedan tidigare, skapa en ssh-nyckel genom att skriva `ssh-keygen -t rsa -C "din@mailadress.se"` i git bash eller terminalen.
+1. Om du inte har det sedan tidigare, skapa en ssh-nyckel genom att skriva `ssh-keygen -t rsa -C "din@mailadress.se"` i git bash eller liknande.
 
 2. Klona ner projektets repo. 
 
-3. Öppna kommandotolken (eller motsvarande) och navigera till mappen /sales-scenario där koden ligger. 
+3. Öppna en kommandotolk och navigera till mappen /sales-scenario där koden ligger.  
 
 4. Kör `composer update`.
 
@@ -21,9 +21,9 @@ Kontrollera att följande program är installerade:
 
 6. Öppna filen "C:\Windows\System32\drivers\etc\hosts" i Windows, "/etc/hosts i mac". Öppna den som admin i notepad eller liknande.
 
-7. Längst ner, lägg till: "192.168.10.10  homestead.app"
+7. Längst ner i filen, lägg till: "192.168.10.10  homestead.app"
 
-8. Gå tillbaka till konsolen och kör kommandot `vagrant up`. 
+8. I konsolen, kör kommandot `vagrant up`. 
 
 9. Kontroller att startsidan nu går att nå via http://homestead.app eller http://homestead.app:8000.
 
@@ -31,13 +31,13 @@ Kontrollera att följande program är installerade:
 
 11. I filen `.env` skall fältet`DB_HOST` vara `homestead.app`. Fälet `APP_KEY` ska ändras till ett hemligt värde. Fråga någon i gruppen om värdet.
 
-12. Kör `vagrant shh` för att logga in i den virituella maskinen.
+12. I konsolen, kör kommandot `vagrant shh` för att logga in i den virituella maskinen.
 
-13. Kör `cd sales-scenario` för att navigera till rätt mapp.
+13.  I konsolen, kör kommandot `cd sales-scenario` för att navigera till rätt mapp.
 
-14. Kör `php artisan migrate` för att skapa databastabellerna i projektets `migration files`. 
+14.  I konsolen, kör kommandot `php artisan migrate` för att skapa databastabellerna i projektets `migration files`. 
 
-15. Kör `php artisan panel:install`. För att skapa databastabellerna i adminpanelens `migration files`.
+15.  I konsolen, kör kommandot `php artisan panel:install` för att skapa databastabellerna i adminpanelens `migration files`.
 
 _Nu är allt klart och du är redo att köra igång_
 ###För att avsluta
