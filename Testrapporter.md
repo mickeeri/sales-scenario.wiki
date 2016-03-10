@@ -12,7 +12,7 @@
 ## Iteration 6
 **Datum:** 2016-03-06
 
-**Version:** v0.6
+**Version:** [v.06](https://github.com/rn222cx/1DV411_Grupp3/releases/tag/v0.6)
 
 ### Manuella tester
 
@@ -121,7 +121,7 @@ Vi har skapat fler automatiska och manuella tester. Framför allt har vi arbetat
 ## Iteration 5
 **Datum:** 2016-02-28
 
-**Version:** v0.5
+**Version:** [v0.5](https://github.com/rn222cx/1DV411_Grupp3/releases/tag/v0.5)
 
 ### Manuella tester
 ##### Testmiljö
@@ -205,7 +205,7 @@ Den största delen av funktionaliteten finns på plats, men som testerna visar f
 ## Iteration 4
 **Datum:** 2016-02-19
 
-**Version:** v0.1
+**Version:** [v0.4](https://github.com/rn222cx/1DV411_Grupp3/releases/tag/v0.4)
 
 ### Systemtest
 
@@ -219,7 +219,7 @@ Mac
 
 PC
 * Chrome ver.48.0
-* Firefox ver.?
+* Firefox
 
 Android Nexus 6.0
 * Chrome ver.48.0
@@ -261,7 +261,7 @@ Fokus under iterationen var uppladdning av ljudfiler samt att dessa skulle kunna
 **Datum:** 2016-02-12
 
 
-**Version:** 0.1
+**Version:** [v0.3](https://github.com/rn222cx/1DV411_Grupp3/releases/tag/v0.3)
 
 #### Systemtest
 
@@ -286,9 +286,6 @@ Inga automatiska tester är skapade för denna iteration.
 
 ## Iteration 2
 **Datum:** 2016-02-05
-
-
-**Version:** 0.1
 
 ### Systemtest
 
