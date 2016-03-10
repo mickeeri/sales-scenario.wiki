@@ -304,7 +304,5 @@ PC
 Android Nexus 6.0
 * Chrome ver.48.0
 
-Listade tester fungerar som planerat
-
 #### Analys
 Samtliga tester fungerar som planerat.
