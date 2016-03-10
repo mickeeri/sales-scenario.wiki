@@ -11,11 +11,6 @@ Ska genom en administratörspanel kunna:
 #### Säljare
  1. Ska kunna lyssna på de olika experterna genom bloggradion.
 
-## Sekundär aktör
-
-#### Expert
- 1. Ska kunna bifoga ljudfiler samt information till administratör
-
 ## Riskkrav 
  1. Inlärning Laravel
  2. Delegera arbetsuppgifter
@@ -36,34 +31,31 @@ Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheet
 ## Kompabilitet
  1. Applikationen ska fungera väl för samtliga moderna webbläsare.
  2. Applikationen fungerar för olika enheter (smartphone, tablet och pc).
- 3. Applikation kräver aktivering av javascript i webbläsaren.
 
 ## Användbarhet
-1. Applikationen skall fungera i den senaste versionen av följande webbläsare:
-
- 1. Internet Explorer
- 2. Edge
- 3. Firefox
- 4. Chrome
- 5. Safari
- 6. iOS Safari
- 7. Android Browser
- 8. Chrome for Android
- 9. Opera
-
-2. Applikationen ska vara användarvänligt och modern.
-3. Sales Scenarios grafiska profil ska efterföljas. 
+1. Applikationen ska vara användarvänligt och modern.
+2. Sales Scenarios grafiska profil ska efterföljas. 
 
 ## Pålitlighet
  1. Om fel inträffar skall användaren presenteras med ett bra meddelande. 
- 2. Notis om applikationen ej kan nå servern.
+ 2. Applikationen skall fungera i den senaste versionen av följande webbläsare:
+
+     1. Internet Explorer
+     2. Edge
+     3. Firefox
+     4. Chrome
+     5. Safari
+     6. iOS Safari
+     7. Android Browser
+     8. Chrome for Android
+     9. Opera
 
 ## Prestanda
  1. Applikationen ska svara snabbt vid sidförfrågan.
 
-## Supportability(Underhåll)
+## Underhåll
  1. Adminpanel ska ge en enklare hantering av applikationen.
- 2. Laravel ger oss en standardiserad arbetsgång för underlätta underhållning.
+ 2. Ramverket Laravel ger oss en standardiserad arbetsgång för underlätta underhållning av framtida utvecklare.
 
 ## Framtida funktionalitet (ej i ordning)
  1. Användare kan betala en summa för att bli premiumanvändare
@@ -115,9 +107,4 @@ Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheet
  5.05 -> Redigera en experts profil
          (namn, profilbild, länk till hemsida, kunskapsområden, infotext)
  5.07 -> Inaktivera användare
- </pre>
-
-#### 6. Expert [(bk 3)](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision#baskrav)
- <pre>
- 6.01 -> Ska helt administreras av admin
  </pre>
