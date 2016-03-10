@@ -1,13 +1,3 @@
-####Visionsdokument 
-<pre>
-NOT.
-Efter godkänd vision 1.1, vilken godkänts 23/2 -16, 
-har ej ytterligare revideringar ännu påbörjats
-</pre>
-
-[Sales-Scenario Vision 1.2 (Google Drive)]
-(https://docs.google.com/document/d/1OxQWiUb_pmc8dZ8-68I_w4Zh2bR1Mfak6v6J5ziwEPc/edit)
-
 ####Vision 1.1
 
 [Sales-Scenario Vision 1.1 - Godkänd av kund (Google Drive)](https://docs.google.com/document/d/1OxQWiUb_pmc8dZ8-68I_w4Zh2bR1Mfak6v6J5ziwEPc/edit)
