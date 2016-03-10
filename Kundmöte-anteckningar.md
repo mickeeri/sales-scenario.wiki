@@ -4,7 +4,7 @@ Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.j
 
 ### 9/3 2016
 _Närvarande: Stefan och Roy_   
-Kund har fått skärmdumpar på share-buttons, tycker de ser bra ut och vill inte göra några ändringar.   
+Kund har fått skärmdumpar på share-buttons, han tycker de ser bra ut och vill inte göra några ändringar.   
 Kund fick frågan om önskemål av manualer vid slutleverans, svaret löd:
 
 <pre>
@@ -25,18 +25,18 @@ Vi kommer att implementera tags.
 Fråga kund om:
 Historik över visade ljudspår.
 
-Stefan jättenöjd med leverans och demo. Vi förklarar varför mp3 inte har fungerat.
-Stefan påpekar att mobil filtrering med tags döljer nästan hela skärmen.
+Kund är jättenöjd med leverans och demo. Vi förklarar varför mp3 inte har fungerat.
+Kund påpekar att mobil filtrering med tags döljer nästan hela skärmen.
 
-Stefan har inga anmärkningar då han tycker att det är så snyggt.
+Kund har inga anmärkningar då han tycker att det är så snyggt.
 
-Favoritmarkera ett ljudspår på en vy är högre prioriterat än historik för Stefan.
+Favoritmarkera ett ljudspår på en vy är högre prioriterat än historik för Kund.
 
-Stefan vill gärna komma in i ett skarpt system för att lägga in bilder.
+Kund vill gärna komma in i ett skarpt system för att lägga in bilder.
 
 Bonussak:
 Hinner vi lägga dit dela-funktion för Twitter eventuellt?
-Twitter prioriteras. Denna prioriteras för favoriter.
+Twitter prioriteras. Denna prioriteras före favoriter.
 
 Roy säger att vi kommer att lägga till funktionalitet för Tags.
 
@@ -46,7 +46,7 @@ Stefan är upptagen nästa vecka och kan inte ta emot veckoleverans.
 
 ### 1/3 2016 Godkännande av SoundManager
 _Närvarande: Stefan och Roy_  
-Kunden har godkänt via mail att använda SoundManager plugg-in:et som medför att ljudfilerna kommer ligga i en publik katalog.
+Kund har godkänt via mail att använda SoundManager plugg-in:et som medför att ljudfilerna kommer att ligga i en publik katalog.
 
 ### 1/3 2016 Ny extra tag önskas!
 <pre>
@@ -67,9 +67,9 @@ De som kund tyckte bäst om och som kommer att användas i projektet är bild _v
 ### 26/2 2016 Veckoleverans - Extra möte ang. Android Chrome (ogg filformat)
 Närvarande: Stefan och Andréas
 
-Vi framförde något otydligt om vad som gäller ang. filformat. Därför blev vi ombedda av gruppen att omgående ringa upp Kund och förtydliga vad det är som gäller.
+Vi framförde något otydligt vad som gäller ang. filformat. Vi blev därför ombedda av gruppen att omgående ringa upp Kund och förtydliga vad det är som gäller.
 
-Andréas har ringt upp och klargjort att, för att täcka upp för Android, krävs det förmodligen att Stefan gör en manuell konvertering och laddar upp två filformat för att spelaren ska fungera. Under samtal med kunden så gjordes en konvertering av befintlig fil till filformatet ogg som Erik kommer att utföra tester på. Vi bestämde också att Stefan ska testa Androids std. webbläsare för att se om denna eventuellt fungerar.
+Andréas har ringt upp och klargjort att, för att täcka upp för Android, krävs det förmodligen att Kund gör en manuell konvertering och laddar upp två filformat för att spelaren ska fungera. Under samtal med Kund gjordes en konvertering av befintlig fil till filformatet ogg, som vi kommer att testa. Vi bestämde också att Kund ska testa Androids std. webbläsare för att se om denna eventuellt fungerar.
 
 
 ### 26/2 2016 Veckoleverans
@@ -80,15 +80,15 @@ Ingen demofilm idag
 1. Vi förklarar att Roy visar dagens leverans live istället för video pga tidsbrist.
 2. Roy visar ändringarna för user och expert, i admin panel, och vad dessa i praktiken innebär.
 3. Roy visar upp tags och podcast, vilket är nytt för denna leveransen.
-4. För filformat så har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
-5. Kunden är helt klart nöjd med sidan för inloggning. Han uttryckte att han tycker den är snygg.
-6. Stefan vill att slidern rullar med fem sekunders intervall.
-7. Roy visar vad som händer vid klick på en säljare. Kunden har inga synpunkter.
-8. Stefan finns plats på måndag för accept av mockups. Han är tillgänglig hela nästkommande vecka. Däremot flaggar han för att han sitter i en del möte nästkommande.
-8. Stefan tycker att leveransen väl överensstämmer med vad han förväntat sig. Han vill dock in och titta runt och kommer att återkomma med synpunkter nästa vecka
-9. Roy Visar upp funktionalitet för sortering. Roy påpekar att denna inte är helt färdig ännu. Layout ska se ut som i mockupen, vilket den inte gör nu. Han säger att CSS inte är färdigt. Kunden sitter med och lyssnar säger inte så mycket.
-10. Roy visar upp funktionaliteten i vyn Profile för en inloggad user och vad denne kan göra. Här visas även den extra säkerhetsfunktionen för password. Klockrent uttrycker han sig.
-11. Under samtalet testar Stefan applikationen på en Iphone 5. Han påpekar att texter inte har någon marginal till kanter. Detta är han inte nöjd med och detta ska åtgärdas.
+4. För filformat har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
+5. Kund är helt klart nöjd med sidan för inloggning. Han uttryckte att han tycker den är snygg.
+6. Kund vill att slidern rullar med fem sekunders intervall.
+7. Roy visar vad som händer vid klick på en säljare. Kund har inga synpunkter.
+8. Kund finns plats på måndag för accept av mockups. Han är tillgänglig hela nästkommande vecka. Däremot flaggar han för att han sitter i en del möte nästkommande.
+8. Kund tycker att leveransen väl överensstämmer med vad han har förväntat sig. Han vill dock in och titta runt och kommer att återkomma med synpunkter nästa vecka
+9. Roy Visar upp funktionalitet för sortering. Roy påpekar att denna inte är helt färdig ännu. Layout ska se ut som i mockupen, vilket den inte gör nu. Han säger att CSS inte är färdigt. Kunden sitter och lyssnar men säger inte så mycket.
+10. Roy visar upp funktionaliteten i vyn Profile för en inloggad user och vad denne kan göra. Här visas även den extra säkerhetsfunktionen för password. "Klockrent" uttrycker kund.
+11. Under samtalet testar Kund applikationen på en Iphone 5. Han påpekar att texter inte har någon marginal till kanter. Detta är han inte nöjd med och detta ska åtgärdas.
 
 ### 19/2 2016 Veckoleverans
 
@@ -107,7 +107,7 @@ Rebecca - Stefan - Roy - Andréas
 * Fråga: inloggning information.
  * Svar: En mening i loginrutan eventuellt.  
 * Fråga: År ni nöjda med veckans leverans
- * Svar: Kunden är nöjda med det som levererats och frågar även om exjobb....
+ * Svar: Kund är nöjda med det som levererats och frågar även om exjobb....
 
 Roy går igenom vad som kommer att levereras nästa fredag. 
 Interaktionsdesign 1-4 implementeras. Mockups för desktop.
@@ -121,42 +121,40 @@ Stefan - Roy
 * Hur många podcast förväntas en expert ha?  
   svar: Inget klart svar men visionen är att det kommer ökas med åren och kan blir väldigt många.
 * Med tanke på testning så använder Stefan pc med explorer, edge och chrome. 
-* Stefan vill skapa expert i samband med user som vi har implementerat idag.
-* Stefan undrade om användarna kommer ha en egen profil som de kan redigera, de fanns inte som mockup.  
-  svar: jag nämnde att någon form av profil kommer
+* Kund vill skapa expert i samband med user, så som vi har implementerat idag.
+* Kund undrade om användarna kommer att ha en egen profil som de kan redigera, de fanns inte som mockup.  
+  svar: jag nämnde att någon form av profil kommer.
 
 ### 12/2 2016
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
 
-Veckans videodemo visas kund. 
+Veckans videodemo visas för Kund. 
 
 * Skype strulade för Andréas
  * Kunden undrade varför vi hårdkodat in första leverans av spelaren.
- * Utlovad innehåll nästa leverans
+ * Utlovat innehåll nästa leverans
   * CRUD för experter
-  * Stefan ska kunna ladda upp ljudklipp
+  * Kund ska kunna ladda upp ljudklipp
   * Spelaren kan läsa mp3 dynamiskt eft. uppladdning
-  * Kund har inte egen synpunkt för lämpligt bildformat (foto expert)
+  * Kund har inte egen någon synpunkt för lämpligt bildformat (foto expert)
    * Vi nämner att vi kommer att filtrera så att inte för stora bilder kan laddas upp.
    * Vi bestämde/föreslog jpg och png som lämpligt åt kunden
-   * Rebecca deltar även näst fredag under leverans. Troligen sista gången hon är med
+   * Rebecca deltar även näst fredag under leverans. Troligen sista gången hon är med.
 
 ### 5/2 2016
 ##DEMO:
 Veckoleverans avser att visa upp att implemenentation påbörjats. 
-Lite kod har skrivits med i Laravel och publicerats.
-
-BILD INLOGGNING 
+Lite kod har skrivits i Laravel och publicerats.
 
 Feedback:
 Vi diskuterade projektet i största allmänhet och kunden hade inte några egentliga spörsmål i detta läget.
 Vi meddelar kunden om målsättning för nästa leverans.
-Vi föreslog att i fortsättningen spela in demo för veckoleverans avseende veckans implementationen, detta eftersom Skype strulat. Idén mottogs väl av kund.
+Vi föreslog att i fortsättningen spela in demo för veckoleverans avseende veckans implementationen, eftersom Skype strulat. Idén mottogs väl av kund.
 
 
 ### 3/2 2013
-Mottagit en stående agend från kund som gäller för veckolevernaser i fortsättningen
+Mottagit en stående agenda från kund som gäller för veckolevernaser i fortsättningen
 <pre>
 Hej!
  
@@ -197,14 +195,12 @@ Närvarande:
 Rebecca - Stefan - Roy - Andréas
 
 ## Demo:
-Avsikten med dett möte var att gå igenom interaktionsdesign.
-Detta efterfrågades av kund förra vecka vid leverans av första mockups.
-
-BILD INTERAKTIONSDESIGN!!!
+Avsikten med detta möte var att gå igenom [interaktionsdesign](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/pdf/SalesScenario%20Designflöde.pdf).
+Detta efterfrågades av kund förra veckan vid leverans av första mockups.
 
 Sales-Scenario var nöjda med genomgången och hade inte några som helst tveksamheter mot vad vi gått igenom.
 
-1. Framtid funktionalitet, klick räknare för säljare.
+1. Framtida funktionalitet: klick räknare för säljare.
 2. Extremt nöjda med mockup
 3. Rebecca slutar :(
 4. De gillar bilden player 2.1 (Rund play/pause knapp)
@@ -226,15 +222,13 @@ Mvh Rebecca
 </pre>
 
 ### 28/1 2016
-Vi har idag mottagit viktikgt material som respons av tidigare möte med kund.
-Bla mottog vi mp3, säljkategorier. Men vi påpekar på nytt att tidigare skickad logga är av bristande kvalité, vi har utlovats leverans av en vektoriserad eps.
+Vi har idag mottagit viktigt material som respons av tidigare möte med kund.
+Bla mottog vi mp3-fil och säljkategorier. Vi påpekar på nytt att tidigare skickad logga är av bristande kvalité, vi har utlovats leverans av en vektoriserad eps.
 
 ### 27/1 2016
 Roy har skickat mockups till kunden efter brainstorming angående design.
 
-BILD MOCKUPS!!!
-
-Följande svar fick vi från svar omgående...
+Följande svar fick vi omgående...
 
 <pre>
 Hej!
@@ -285,14 +279,14 @@ viktigt i detta projekt, läggs till framtida krav.
 7. Andreas och Roy hör av sig när de vill ha nästa möte.
 
 ### 25/1 2016 Mötesförfrågan
-Efter att noga analyserat kundens kravspec. har vi nu nått fram till ett antal viktiga frågor som måste utredas innan projektet kan gå vidare. Vi har nått en punkt där vi måste ha ett nytt möte. Vi får som vanligt omgående respons och mötet är bokat redan till imorgon den 26/1 kl. 10:00. 
+Efter att noga ha analyserat kundens kravspec. har vi nu nått fram till ett antal viktiga frågor som måste utredas innan projektet kan gå vidare. Vi har nått en punkt där vi måste ha ett nytt möte. Vi får som vanligt omgående respons och mötet är bokat redan till imorgon den 26/1 kl. 10:00. 
 
 ### 22/1 2016 Laravel?
 Efter utvärdering av befintlig webbapplikation blev vårt förslag till kund den 21/1 2016 att vi utvecklar bloggradion som ett kompletterande system. Orsak var att deras aktuella webbapplikation publicerats genom ett ramverk som heter Umbraco (c#). Vi har vid mötet 21/1 föreslagit ramverket Laravel(php) för projektet.Kunden frågar idag via mail om Laravel för egen påläsning... 
 
 ### 21/1 2016 Leverans av div. material
 Mailat till kundansvarig vilket distruberas genom github för effektiv distrubition.
-Material vi fick var efterfrågning av grafisk profil, logga mm.
+Materialet vi fick var sådant vi efterfrågat; grafisk profil, logga mm.
 Även diverse inloggningar för att vi skulle kunna kika på befintlig webbapplikation.
 
 ### 21/1 2016 Uppstartsmöte
@@ -302,17 +296,17 @@ Rebecca - Stefan - Roy - Andréas
 Vi får en introduktionen till kravspecifikationen vi fått från kund.
 Följande punkter var värt att notera extra från mötet.
 
-* mobile first
-* nyare webbläsare räcker
+* Mobile first
+* Nyare webbläsare räcker
 * Ok att vi styr tekniken.
 * Focus på bloggradion
 * Lägg energi på design (Stefan gillar cool design)
-* diverse inloggnings uppgifter kommer på mail
+* Diverse inloggnings uppgifter kommer på mail
 * Befintligt grafisk profil finns. - utlovat mailas 21 jan - placeras i docs
 * Inbjudan fr. kund hälsa på 28/1 14:30, inbjudan finns http://www.crmcompetence.se/ 
 
 ### 20/1 2016
-* Sales-Scenario föreslår, via mail, ett uppstartsmöte via företags-skype den 21/1. Vilket både Roy & Andréas kund tacka ja till. 
+* Sales-Scenario föreslår, via mail, ett uppstartsmöte via företags-skype den 21/1. Vilket både Roy & Andréas kunde tacka ja till. 
 
 ### 19/1 2016
 * En första kontakt tas med Rebecca på Sales-Secenario. Vi önskar att få ett snabbt uppstartsmöte för att få en bild av projektet mm.
