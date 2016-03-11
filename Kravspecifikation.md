@@ -1,15 +1,4 @@
 # Kravspecifikation
-
-## Primära aktörer
-
-#### Administratör
-Ska genom en administratörspanel kunna:  
- 1. registrera nya experter samt ladda upp tillhörande ljudspår till dem.  
- 2. redigera eller inaktivera användare.  
-
-#### Säljare
- 1. Ska kunna lyssna på de olika experterna genom bloggradion.
-
 ## Riskkrav 
  1. Inlärning Laravel
  2. Delegera arbetsuppgifter
