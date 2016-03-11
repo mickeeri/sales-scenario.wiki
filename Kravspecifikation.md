@@ -1,14 +1,16 @@
 # Kravspecifikation
 
-## Kompabilitet
+## Icke funktionella krav
+
+### Kompabilitet
  1. Applikationen ska fungera väl för samtliga moderna webbläsare.
  2. Applikationen fungerar för olika enheter (smartphone, tablet och pc).
 
-## Användbarhet
+### Användbarhet
 1. Applikationen ska vara användarvänligt och modern.
 2. Sales Scenarios grafiska profil ska efterföljas. 
 
-## Pålitlighet
+### Pålitlighet
  1. Om fel inträffar skall användaren presenteras med ett bra meddelande. 
  2. Applikationen skall fungera i den senaste versionen av följande webbläsare:
 
@@ -22,10 +24,10 @@
      8. Chrome for Android
      9. Opera
 
-## Prestanda
+### Prestanda
  1. Applikationen ska svara snabbt vid sidförfrågan.
 
-## Underhåll
+### Underhåll
  1. Adminpanel ska ge en enklare hantering av applikationen.
  2. Ramverket Laravel ger oss en standardiserad arbetsgång och underlättar underhållning för framtida utvecklare.
 
