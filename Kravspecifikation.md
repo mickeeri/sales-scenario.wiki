@@ -1,20 +1,4 @@
 # Kravspecifikation
-## Riskkrav 
- 1. Inlärning Laravel
- 2. Delegera arbetsuppgifter
- 3. Utvecklingsmiljö
- 4. Versionshantering Git
- 5. Iterationsplanering
- 6. Hosta applikation
- 7. Frånvaro
- 8. Ljuduppspelning
- 9. Uppladdning ljudspår
- 10. Projektdeltagare slutar
- 11. Kundkommunikation
- 12. Automatiska tester
- 13. Rättvist fördelad arbetsbörda 
-
-Ytterligare information finns i [risklistan](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=688292102), för förtydliganden.
 
 ## Kompabilitet
  1. Applikationen ska fungera väl för samtliga moderna webbläsare.
