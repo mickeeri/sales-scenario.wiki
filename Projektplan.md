@@ -59,11 +59,11 @@ Projektet har totalt 1260 arbetstimmar fördelat på 7 deltagare. Varje individ 
     * ~~Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen.~~
     * ~~Skicka material till referentgrupp för Elaboration.~~
 
-Vecka 8 – 10 Construction
-* 2016-03-11 Construction Major Milestone.
-    * Mjukvaran utvecklad och färdig för slutleverans.
-    * Tillvägagångssätt för slutleverans överrenskommen med kund.
-    * Maila referentgrupp material för Construction.
+~~Vecka 8 – 10 Construction~~
+* ~~2016-03-11 Construction Major Milestone.~~
+    * ~~Mjukvaran utvecklad och färdig för slutleverans.~~
+    * ~~Tillvägagångssätt för slutleverans överrenskommen med kund.~~
+    * ~~Maila referentgrupp material för Construction.~~
 
 Vecka 11 Transition
 
