@@ -1,3 +1,13 @@
+###11/3 2016
+* Uppdatera testklasser som nästan är duplicerade
+* Tester på enheter måste göras även i liggande format - det har vi glömt
+* Favicon och ikoner - små grafiska detaljer kanske behövs - loggan till iphone bör ej ha transparent bakgrund
+* Test för slutanvändare: Be användaren att specificera enheten
+* Vill vi ändra upplägget för sluttest för användare? Vi röstade och valde nej
+* Manual för slutleverans klar i början av veckan så Stefan hinner ge feedback
+* Vi vill nämna parprogrammering i slutrapporten för att motivera att commithistoriken stundtals är ojämnt fördelat
+
+
 ###9/3 2016
 _Alla närvarande_
 * Genomgång av vad alla gjort
