@@ -2,6 +2,11 @@
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
+### 12/3 2016 Veckoleverans
+_Närvarande: Stefan och Roy_  
+Inget kundmöte denna vecka, endast demo med kortfattat mail.  
+I mailet stäldes frågan om det ska finnas någon länk till den befintliga sidan, svaret löd: Kanske länk på loggan längst upp?
+
 ### 9/3 2016
 _Närvarande: Stefan och Roy_   
 Kund har fått skärmdumpar på share-buttons, han tycker de ser bra ut och vill inte göra några ändringar.   
