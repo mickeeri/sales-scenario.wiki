@@ -5,12 +5,42 @@
 * [Iteration 4](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-4)
 * [Iteration 5](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-5)
 * [Iteration 6](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-6)
+* [Iteration 7](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-6)
 
 
 ***
 ## Iteration 7
 
-### Manuella tester
+**Datum:** 2016-03-11
+
+**Version:** [v.07](https://github.com/rn222cx/1DV411_Grupp3/releases/tag/v0.7)
+
+##### Testmiljö
+* Windows 10, Chrome ver.49.0
+* Windows 10, Microsoft Edge 20.1
+* [Publik version av applikationen](http://utbildning.fridaholmstrom.se/login)
+
+#### Användare
+![Iteration 5 Användare testrapport](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_user_testrapport.PNG)
+
+#### Administratör
+![Testrapport admin](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_admin_testrapport.PNG)
+
+#### Säljexpert
+![Testrapport iteration 5 expert](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_expert_testrapport.PNG)
+
+#### Podcast
+![Podcast testrapport iteration 5](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_podcast_testrapport.PNG)
+
+#### Ljuduppspelning
+Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
+
+![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_audioplayer_testrapport.PNG)
+
+#### Test av layout
+Genomgång av alla vyer i flera olika enheter och webbläsare. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
+
+![Testrapport layout](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_layout_testrapport.PNG)
 
 ### Automatiska tester
 <pre>
