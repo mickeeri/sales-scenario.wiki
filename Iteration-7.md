@@ -1,4 +1,4 @@
-# Iteration 6 Construction
+# Iteration 7 Construction
 
 ## Hur gick föregående vecka/reflektion
 Vi tagit ett stort beslut att ändra js-plugin för att få mp3-filer att fungera i alla enheter. Detta tog mer tid än vi hade trott, då vi uppskattade att det skulle fungera med att lägga till filformatet ogg i den dåvarande js-playern. 
