@@ -17,7 +17,7 @@ Dokumentationen finns samlad på två platser: Github och Google Kalkylblad. I w
 
 **[Projektplan](https://github.com/rn222cx/1DV411_Grupp3/wiki/Projektplan)** - Grovplanering och information om projektet
  
-**[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)** - Länk till den aktuell vision signerad av kund samt länkar till eventuella revisioner ännu ej signerade.
+**[Vision](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision)** - Länk till den senaste aktuella visionen signerad av kund samt länkar till eventuella revisioner ännu ej signerade.
 
 **[Kravspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/kravspecifikation)** - Sammanfattad lista över olika typer av krav
 
