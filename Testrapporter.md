@@ -5,7 +5,7 @@
 * [Iteration 4](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-4)
 * [Iteration 5](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-5)
 * [Iteration 6](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-6)
-* [Iteration 7](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-6)
+* [Iteration 7](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-7)
 
 
 ***
