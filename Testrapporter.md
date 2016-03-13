@@ -177,7 +177,7 @@ OK (54 tests, 763 assertions)
 :white_check_mark: test get profile return 200
 
 ### Analys 
-Efter noggrann testning uppfyller applikationen alla funktionella krav. Ljudspelaren fungerar också i alla enheter. Överlag känns systemet stabilt när det gäller det funktionella. Men det som har framkommit i testerna av layout är att det finns problem med vissa vyer i mindre skärmstorlekar. Därför har vi planerat att lägga 20 timmar på att ordna detta nästa iteration. Vi kommer även att publicera och testa kontinuerligt. Dessa åtgärder gör att vi kommer att leverera en applikation som fungerar bra och ser bra ut till det slutliga acceptanstestet. 
+Efter noggrann testning uppfyller applikationen alla funktionella krav. Ljudspelaren fungerar också i alla enheter. Överlag känns systemet stabilt när det gäller det funktionella. Men det som har framkommit i testerna av layout är att det finns problem med vissa vyer i mindre skärmstorlekar. Därför har vi planerat att lägga 20 timmar på att ordna detta nästa iteration. Vi kommer även att publicera och testa kontinuerligt. Dessa åtgärder gör att vi med största sannolikhet kommer att leverera en applikation som fungerar bra och ser bra ut till det slutliga acceptanstestet. 
 
 ***
 ## Iteration 6
