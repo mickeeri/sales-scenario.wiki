@@ -38,9 +38,15 @@ Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://
 ![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_audioplayer_testrapport.PNG)
 
 #### Test av layout
-Genomgång av alla vyer i flera olika enheter och webbläsare. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
+Genomgång av alla vyer i flera olika enheter och webbläsare. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i ett antal issues:
 
-![Testrapport layout](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_layout_testrapport.PNG)
+* [Kommer inte åt logout i menyn på mobila enhter.](https://github.com/rn222cx/1DV411_Grupp3/issues/167)
+* [Expert-info hamnar fel om för mycket text. ](https://github.com/rn222cx/1DV411_Grupp3/issues/164)
+* [Mellanrum mellan innehållet och menylisten i iPad](https://github.com/rn222cx/1DV411_Grupp3/issues/163)
+* [Högermarginalen stämmer inte i mobila enheter. ](https://github.com/rn222cx/1DV411_Grupp3/issues/147)
+* [För lite utrymme för att stänga popup-ruta](https://github.com/rn222cx/1DV411_Grupp3/issues/168)
+* [Svart bakgrund går inte hela vägen ut i player-vyn. ](https://github.com/rn222cx/1DV411_Grupp3/issues/148)
+
 
 ### Automatiska tester
 <pre>
@@ -107,7 +113,7 @@ OK (54 tests, 763 assertions)
 
 :white_check_mark: test if invalid expert slug redirects to explore view
 
-#### PartialViewLists
+#### PlayerExtraFunctions
 :white_check_mark: test expert with most podcasts show
 
 :white_check_mark: test expert not most contributing not show
@@ -171,6 +177,7 @@ OK (54 tests, 763 assertions)
 :white_check_mark: test get profile return 200
 
 ### Analys 
+Efter noggrann testning uppfyller applikationen alla funktionella krav. Ljudspelaren fungerar också i alla enheter. Överlag känns systemet stabilt när det gäller det funktionella. Men det som har framkommit i testerna av layout är att det finns problem med vissa vyer i mindre skärmstorlekar. Därför har vi planerat att lägga 20 timmar på att ordna detta nästa iteration. Vi kommer även att publicera och testa kontinuerligt. Dessa åtgärder gör att vi kommer att leverera en applikation som fungerar bra och ser bra ut till det slutliga acceptanstestet. 
 
 ***
 ## Iteration 6
