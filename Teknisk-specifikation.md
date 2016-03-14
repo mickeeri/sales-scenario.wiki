@@ -18,7 +18,7 @@ För viss funktionalitet används externa bibliotek, såsom [Slick](http://kenwh
 Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Vagrantmaskin. Detta ger en likadan utvecklingsmiljö till alla i projektet, oavsett om utvecklarna använder Mac/Windows/Linux. För dokumentation om hur man kommer igång med homestead med applikationen, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
 
 ####Publik delning av utvecklingsmljö för testning
-1. Skapa [konto](https://atlas.https://atlas.hashicorp.com/session.com/session)
+1. Skapa [konto](https://atlas.hashicorp.com/session)
 2. <code>vagrant login</code> (användhttps://atlas.hashicorp.com/session)
 3. <code>vagrant share</code>
 4. En åtta timmars giltig url, med http, går nu att nå publikt åtkomlig
