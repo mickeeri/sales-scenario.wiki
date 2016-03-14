@@ -1,3 +1,15 @@
+###14/3 2016
+_Erik frånvarande_
+* Andreas har suttit mycket med CSS i helgen - bra jobbat
+* Migrationsfilerna skall ej förändras
+* Sherif: Där Tobias missat att hitta våra dokument, förslag att slänga iväg ett mail och påpeka så han ej tror att vi glömt
+* Ta bort abstrakta krav, t.ex. att applikationen ska vara "snabb" (vadå snabb? Ej mätbar)
+* Andréas visar Vagrant Share som gör det lätt att testa på server
+* Tester behöver dokumenteras, Matilda skapar en ny wikisida och länkar in i testspecifikation
+* Slutrapport - Den som önskar kan tilldela sig själv en rubrik (skriv i dokumentet under rubriken)
+* Slutrapport - skriv under ditt eget stycke med namn så att Sofia vem som skrivit
+* Testning kl 9-12 tisdag - viktigt att alla testar
+
 ###11/3 2016
 * Uppdatera testklasser som nästan är duplicerade
 * Tester på enheter måste göras även i liggande format - det har vi glömt
