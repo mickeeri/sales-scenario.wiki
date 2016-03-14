@@ -19,7 +19,7 @@ Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Va
 
 ####Publik delning av utvecklingsmljö för testning
 1. Skapa [konto](https://atlas.hashicorp.com/session)
-2. <code>vagrant login</code> (användhttps://atlas.hashicorp.com/session)
+2. <code>vagrant login</code> (använd https://atlas.hashicorp.com/session)
 3. <code>vagrant share</code>
 4. En åtta timmars giltig url, med http, går nu att nå publikt åtkomlig
 
