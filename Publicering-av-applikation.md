@@ -54,3 +54,11 @@ Masterbranchen med hela veckans arbete överförd. Databasen är överflyttad i 
 ##2016-03-10 (Frida)
 
 Masterbranchen med uppdateringar från igår överförd. Inga felmeddelanden på servern.
+
+##2016-03-14 (Frida)
+
+Masterbranchen med uppdateringar från dagen överförd. Databasen uppdaterad. Inga felmeddelanden på servern.
+
+##2016-03-15 (Frida)
+
+Flertalet små uppdateringar av enskilda filer samt hela Masterbranchen med uppdateringar från dagen överförd. Inga felmeddelanden på servern.
