@@ -13,6 +13,7 @@ Börjar med stor bokstav. Inga streck i namnet.
 ***Funktioner***
 
 Skrivs med camelCase, börjar med en gemen (liten bokstav).
+Tester skrivs med snake_case.
 
 ***Variabelnamn***
 
