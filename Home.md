@@ -37,6 +37,8 @@ Varje medlem fyller själv i arbetad tid på varje uppgift och detta sammanstäl
 
 **[Mockups](https://github.com/rn222cx/1DV411_Grupp3/blob/master/design/README.md)** - Samtliga mockups godkända av kund. Även länk till designflöde för applikationen.
 
+**[Manual Slutleverans](https://github.com/rn222cx/1DV411_Grupp3/wiki/Manual-Slutleverans) - Länk till dokument som kund får vid slutleverans. En teknisk manual för framtida utvecklare och en manual för administratören av systemet.
+
 ### Testdokument
 **[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)** - Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrapporter. Innehåller även beskrivning för hur automatiska tester körs.
 
