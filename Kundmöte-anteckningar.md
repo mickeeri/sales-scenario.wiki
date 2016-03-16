@@ -7,7 +7,7 @@ _Närvarande: Stefan, Roy och Andréas_
 
 Vi har idag 16/3 2016 begärt om kundmöte för signering av slutleverans.
 
-Protokoll på genomgång:
+####Protokoll på genomgång
 1. Roy påpekar att vi denna vecka åtgärdat ett antal buggar.
 2. Kunden säger att han varit inne och testat att lägga upp experter mm. Han har efter detta inget att anmärka på.
 3. Roy säger att Laravelpanel begränsat oss vad gäller skräddarsydda rätt-/felmeddelanden. Kunden säger sig dock vara nöjd med även detta.
