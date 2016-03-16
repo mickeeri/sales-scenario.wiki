@@ -3,7 +3,12 @@ _Alla närvarande_
 * Vi behöver Stefans e-post för inloggning till adminpanelen
 * Peer Review: "Kan ej ladda upp podcast" - troligtvis vid import i panel. Undersök om knapparna kan tas bort
 * Readme.md behöver uppdateras, eventuellt länka mot wikin - Erik fixar
-* Bugg: Redigera podcast & byta fil
+* Bugg: Redigera podcast & byta fil. Filnamnet ska motsvara id men det sker inte med nya filen vilket gör att den inte går att spela. Erik och Mikael ska göra ett försök att fixa buggen. 
+* Tobias mailsvar: Hade inte hittat testrapporten i wikin innan. Mikael lägger in länk. 
+* Vi ska fråga kund vad han vill ha för tidszon för projektet. 
+* Användartestning: Två bortfall. Har fått två svar av tre.
+* Diskuterade när den här kursen börjar och när nästa slutar. Nästa kurs börjar tydligen 21/3. Men man kan lämna in projekt till 31/3 kl 10.00. Vi strävar efter att bli klara nu på fredag 18/3. 
+* Finns tomma rubriker i slutrapport b.la. Slutsats och Övertagande. 
 
 ###14/3 2016
 _Erik frånvarande_
