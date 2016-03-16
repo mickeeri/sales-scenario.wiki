@@ -3,7 +3,7 @@
 ##Vad är målen för denna iteration
 
 Syftet med denna iteration är att lära känna varandra samt vår kund.
-För att komma igång snabb kommer möte att hållas via skype med anledning
+För att komma igång snabb kommer möte att hållas via Skype med anledning
 av den kravspecifikation som vi mottagit. Ett lyckat möte bör innebära att 
 vi förstått vilken produkt som ska utvecklas. Likaså att vi får en hint om kommande teknikval, 
 för att vi ska kunna styra arbetet i rätt riktning från start.
