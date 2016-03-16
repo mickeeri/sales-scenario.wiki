@@ -4,7 +4,7 @@ Sales Scenario
 ### Kund med kontaktuppgifter
 
 Beställare: Stefan Johansson  
-e-post: Stefan.johansson@crmcompetence.se  
+Epost: Stefan.johansson@crmcompetence.se  
 Tel. +46 (0)70 378 44 70
 
 Företag: CRM Competence Industry Solutions AB
