@@ -10,7 +10,7 @@ Tel. +46 (0)70 378 44 70
 Företag: CRM Competence Industry Solutions AB
 
 ### Uppdragstagare med kontaktuppgifter
-| Namn | Email | Skype |
+| Namn | Epost | Skype |
 |------|-------|-------|
 | Erik Hamrin | [erik.hmrn@gmail.com](mailto:erik.hmrn@gmail.com) | erik-hamrin |
 | Andreas Anemyr | [aa223ig@student.lnu.se](mailto:aa223ig@student.lnu.se) | andreasanemyr |
