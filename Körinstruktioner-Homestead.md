@@ -42,3 +42,13 @@ Kontrollera att följande program är installerade:
 _Nu är allt klart och du är redo att köra igång_
 ###För att avsluta
 * Kör `exit` följt av `Vagrant halt` för att avsluta. 
+
+####Publik delning av utvecklingsmljö på MAC
+För att underlätta testning av olika enheter i en lokal utvecklings är ett väldigt kraftfullt verktyg att publikt dela ut sin lokala vagrant homestead. Genom att skaffa ett användarkonto hos Hashicorp ges möjligheten, att genom en automatgenererad url, att ansluta till datorer utanför lokalt nätverk.
+
+1. Skapa [konto](https://atlas.hashicorp.com/account/new), hos hashicorp
+2. Öppna ett nytt i Terminalen, kör kommandot vagrant shh för att logga in i den virituella maskinen.
+3. Terminalen, kör kommandot cd sales-scenario för att navigera till rätt mapp.
+4. Kör kommandot <code>vagrant login</code>.
+5. Kör kommandot <code>vagrant share</code>.
+6. En åtta timmars giltig url, med http, är nu publikt åtkomlig.
