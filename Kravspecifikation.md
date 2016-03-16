@@ -24,12 +24,9 @@
      8. Chrome for Android
      9. Opera
 
-### Prestanda
- 1. Applikationen ska svara snabbt vid sidförfrågan.
-
 ### Underhåll
  1. Adminpanel ska ge en enklare hantering av applikationen.
- 2. Ramverket Laravel ger oss en standardiserad arbetsgång och underlättar underhållning för framtida utvecklare.
+ 2. Då projektet kommer att vidareutvecklas ska applikationen vara smidig att underhålla och bygga ut av nya utvecklare.
 
 ## Framtida funktionalitet (ej i ordning)
  1. Användare kan betala en summa för att bli premiumanvändare
