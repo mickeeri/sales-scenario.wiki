@@ -1,7 +1,7 @@
 # Iteration 8 Transition
 
 ## Hur gick föregående vecka/reflektion
-Iteration 7 har till stor del ägnats åt testning och att ta hand om buggar och småfix. Detta hanterar vi via Issues-funktionen i GitHub. Även ny funktionalitet har lagts till. Vi har också reviderat alla dokument vi har i projektet så de är klara för granskning och examination. Våra interna deadlines har hållits och vi har slutfört iterationens uppgifter.
+Iteration 7 har till stor del ägnats åt testning och att ta hand om buggar och småfix. Detta hanterar vi via Issues-funktionen i Github. Även ny funktionalitet har lagts till. Vi har också reviderat alla dokument vi har i projektet så de är klara för granskning och examination. Våra interna deadlines har hållits och vi har slutfört iterationens uppgifter.
 
 Då kunden varit bortrest denna vecka har vi endast haft kontakt mail-ledes. Leverans har skett ändå med hjälp av en film.   
 
