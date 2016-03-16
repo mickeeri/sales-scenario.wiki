@@ -15,7 +15,7 @@ För att förbättra användarupplevelsen används JavaScript för att modifiera
 För viss funktionalitet används externa bibliotek, såsom [Slick](http://kenwheeler.github.io/slick/) för bildspel och [Sound Manager 2](http://www.schillmania.com/projects/soundmanager2/) för ljuduppspelning.
 
 ##Utvecklingsmiljö
-Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Vagrantmaskin. Detta ger en likadan utvecklingsmiljö för alla i projektet, oavsett om utvecklarna använder Mac/Windows/Linux. För dokumentation om hur man kommer igång med homestead med applikationen, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
+Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Vagrantmaskin. Detta ger en likadan utvecklingsmiljö för alla i projektet, oavsett om utvecklarna använder Mac/Windows/Linux. För dokumentation om hur man kommer igång med Homestead med applikationen, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
 
 ##Testning
 Automatiska tester skrivs i Laravels miljö Integrated som bygger på PHPUnit. För mer information om tester, se [testspecifikationen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation). Dessa tester finns i [denna katalog](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario/tests) i projektet
