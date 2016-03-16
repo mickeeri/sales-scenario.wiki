@@ -3,7 +3,7 @@
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
 ### 16/3 2016 SLUTLEVERANS - ACCEPTERAD
-_Närvarande: Stefan, Roy och Andréas
+Närvarande: Stefan, Roy och Andréas
 Kontakas Stefan vi mail tidigare idag pga att vill vill få accept av slutleverans.
 
 1. Roy påpekar att vi denna vecka åtgärdat ett antal buggar.
