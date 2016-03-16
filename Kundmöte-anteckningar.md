@@ -116,7 +116,7 @@ Ingen demofilm idag
 
 ### 22/2 2016 [Signering av vision 1.1](https://github.com/rn222cx/1DV411_Grupp3/tree/master/docs/vision_documents/signerade/2016-02-23_ver1.1)
 Efter omarbetad/förbättrad vision så har vi idag fått denna signerad.
-Andréas var i telefonkontakt med kunden om detta. Kund uttryckte sig då att vara så nöjd med inledande delen av vision 1.1 att de i princip kommer att planka texten då den var så bra och träffsäker.
+Andréas var i telefonkontakt med kunden om detta. Kund uttryckte sig då att vara så nöjd med inledande delen av vision 1.1 att Sales Scenario i princip kommer att planka texten då den var så bra och träffsäker.
 
 
 ### 19/2 2016 Veckoleverans
