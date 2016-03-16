@@ -100,10 +100,10 @@ Ansvarsfördelningen gällande kund-/kravansvariga samt projektledare bestämdes
 * Projektledare: Sofia Johansson & Roy Nilsson  
 * Testansvarig: 
     * Matilda Ingman (Iteration 2-4)
-    * Mikael Eriksson (Iteration 5+)
-* Tekniskt-ansvarig: 
+    * Mikael Eriksson (Iteration 5-8)
+* Tekniskt ansvarig: 
     * Erik Hamrin (Iteration 2-3)
-    * Frida Holmström (Iteration 3+)  
+    * Frida Holmström (Iteration 3-8)  
 * Kund-/kravansvariga: Andréas Anemyr & Roy Nilsson  
 
 ### Roller
