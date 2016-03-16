@@ -41,8 +41,8 @@ Kontrollera att följande program är installerade:
 
 _Nu är allt klart och du är redo att köra igång_
 ###För att avsluta
-* Kör `exit` följt av `Vagrant halt` för att avsluta. 
-
+* Kör `exit` följt av `Vagrant halt` för att avsluta.   
+  
 
 ##Publik delning av utvecklingsmljö på MAC
 För att underlätta testning av olika enheter i en lokal utvecklings är ett väldigt kraftfullt verktyg att publikt dela ut sin lokala vagrant homestead. Genom att skaffa ett användarkonto hos Hashicorp ges möjligheten, att genom en automatgenererad url, att ansluta till datorer utanför lokalt nätverk.
