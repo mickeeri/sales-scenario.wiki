@@ -4,7 +4,8 @@ Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.j
 
 ### 16/3 2016 SLUTLEVERANS - ACCEPTERAD
 Närvarande: Stefan, Roy och Andréas
-Kontakas Stefan vi mail tidigare idag pga att vill vill få accept av slutleverans.
+
+Vi har idag 16/3 2016 begärt om kundmöte för signering av slutleverans.
 
 1. Roy påpekar att vi denna vecka åtgärdat ett antal buggar.
 2. Kunden säger att han varit inne och testat att lägga upp experter mm. Han har efter detta inget att anmärka på.
