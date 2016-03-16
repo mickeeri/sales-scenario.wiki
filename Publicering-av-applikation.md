@@ -13,7 +13,7 @@
 `/public/js`
 `/public/packages`
 1. Gå tillbaka till applikationsroten
-1. Kolla att filen `.env`har korrekta värden för databasanslutning. Om det ser felaktigt ut, kontakta ansvarig för produktionsservern. Kolla att `APP_ENV` inte har "local" som värde och att `APP_DEBUG`är satt till "false".
+1. Kolla att filen `.env` har korrekta värden för databasanslutning. Om det ser felaktigt ut, kontakta ansvarig för produktionsservern. Kolla att `APP_ENV` inte har "local" som värde och att `APP_DEBUG` är satt till "false".
 1. Exportera den lokala databasen om det har skett migrationer sedan den senaste överföringen.
 1. Säkerställ att filen `\vendor\laravel\framework\src\Illuminate\Foundation\Application.php` rad 357  motsvarar `return $this->basePath.DIRECTORY_SEPARATOR.'public_html';` Detta görs för att mapparna `public` resp. `public_html` heter olika lokalt och på servern. (Ändringen bör ej behöva göras vid en vanlig "veckopublicering")
 
