@@ -2,6 +2,23 @@
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
+### 16/3 2016 SLUTLEVERANS - ACCEPTERAD
+_Närvarande: Stefan, Roy och Andréas
+Kontakas Stefan vi mail tidigare idag pga att vill vill få accept av slutleverans.
+
+1. Roy påpekar att vi denna vecka åtgärdat ett antal buggar.
+2. Kunden säger att han varit inne och testat att lägga upp experter mm. Han har efter detta inget att anmärka på.
+3. Roy säger att Laravelpanel begränsat oss vad gäller skräddarsydda rätt-/felmeddelanden. Kunden säger sig dock vara nöjd med även detta.
+4. Roy går ännu en gång igenom adminpanelen för att säkerställa att kunden förstår funktionaliteten.
+5. Roy säger att vi nu leverarar med endast en administratör, men att man i db kan lägga till fler. Kunden säger att detta är helt i linje med beställning.
+6. Roy visar CRUD-funktionaliteten för kunden. Kunder säger att detta är perfekt. Mycket bra.
+7. Tittar snabbt på podcast i adminpanelen.
+8. Vi frågar Stefan om han är beredd att signera och godkänna leveransen. Vilket han gör omgående.
+9. Vi tackar kunden för att vi fått vara delaktiga i arbetet med Sales Scenarios nya plattformsoberoende applikation.
+10. Kunden säger att han tycker att vi jobbat professionellt, och att vi ska hälsa detta till gruppen. 
+
+[Sales Scenario - Signerad Slutleverans](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/docs_from_customer/godka%CC%88nd-slutleverans.jpg)
+
 ### 12/3 2016 Veckoleverans
 _Närvarande: Stefan och Roy_  
 Inget kundmöte denna vecka, endast demo med kortfattat mail.  
