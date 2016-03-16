@@ -12,7 +12,7 @@ Vi har idag 16/3 2016 begärt om kundmöte för signering av slutleverans.
 2. Kunden säger att han varit inne och testat att lägga upp experter mm. Han har efter detta inget att anmärka på.
 3. Roy säger att Laravelpanel begränsat oss vad gäller skräddarsydda rätt-/felmeddelanden. Kunden säger sig dock vara nöjd med även detta.
 4. Roy går ännu en gång igenom adminpanelen för att säkerställa att kunden förstår funktionaliteten.
-5. Roy säger att vi nu leverarar med endast en administratör, men att man i db kan lägga till fler. Kunden säger att detta är helt i linje med beställning.
+5. Roy säger att vi nu leverarar med endast en administratör, men att man i db kan lägga till fler om så önskas. Kunden säger att detta är helt i linje med beställning. Behövs bara en tills vidare.
 6. Roy visar CRUD-funktionaliteten för kunden. Kunder säger att detta är perfekt. Mycket bra.
 7. Tittar snabbt på podcast i adminpanelen.
 8. Vi frågar Stefan om han är beredd att signera och godkänna leveransen. Vilket han gör omgående.
