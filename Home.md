@@ -40,6 +40,8 @@ Varje medlem fyller själv i arbetad tid på varje uppgift och detta sammanstäl
 ### Testdokument
 **[Testspecifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation)** - Utförlig beskrivning om hur testfall dokumenteras samt var man hittar testrapporter. Innehåller även beskrivning för hur automatiska tester körs.
 
+**[Testrapport](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter)** - Testresultat från varje iteration. 
+
 **[Manuella tester](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?pref=2&pli=1#gid=1913271607)** - Lista över projektets manuella testfall samt instrukutioner om hur dessa genomförs.
 
 **[Testrapport manuella testfall](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit?usp=sharing)** - Rapport över genomförda manuella testfall. Samtliga manuella tester gås igenom varje iteration. 
