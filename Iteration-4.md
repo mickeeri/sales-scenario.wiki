@@ -22,4 +22,6 @@ Vi har arbetat med en hög risk och uppfyllt krav som att kunna spela upp ljud. 
 
 ### Uppgifter
 
-[Detaljerad tidsrapport & product backlog finns i externt dokument](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
+[Detaljerad tidsrapport & product backlog finns i externt dokument.](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0)
+
+[Testrapporter finns här.](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter)
