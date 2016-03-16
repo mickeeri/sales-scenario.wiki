@@ -20,8 +20,8 @@ Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Va
 ####Publik delning av utvecklingsmljö för testning
 För att underlätta testning av olika enheter i en lokal utvecklings är ett väldigt kraftfullt verktyg att publikt dela ut sin lokala vagrant homestead. Genom att skaffa ett användarkonto hos Hashicorp ges möjligheten, att genom en automatgenererad url, att ansluta till datorer utanför lokalt nätverk.
 
-1. konsolen, kör kommandot vagrant shh för att logga in i den virituella maskinen.
-2. konsolen, kör kommandot cd sales-scenario för att navigera till rätt mapp.
+1. Öppna ett nytt fönster för konsolen/gitbash(PC) eller Terminalen(mac), kör kommandot vagrant shh för att logga in i den virituella maskinen.
+2. konsolen/gitbash alt. terminalen, kör kommandot cd sales-scenario för att navigera till rätt mapp.
 3. Skapa [konto](https://atlas.hashicorp.com/account/new), hos hashicorp
 4. <code>vagrant login</code>
 5. <code>vagrant share</code>
