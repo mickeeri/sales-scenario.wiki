@@ -19,7 +19,7 @@ Vissa funktioner, så som ljuduppspelning, behöver bli testade i flera enheter 
 ### Automatiska testfall
 Testerna körs genom att i terminalen ange kommandot `/vendor/bin/phpunit`. Det går även att exekvera enskilda tester genom att ange sökvägen till testfilen efter kommandot. 
 
-Testerna använder sig av en separat databas som enligt standardinställningarna skall heta homestead_test, denna måste skapas manuellt (i din databashanterare såsom PHPMyAdmin), alternativt läggas in i Homestead.yaml om man använder homestead. Om du redan har satt upp projektet innan denna databas skapades, behöver du även kopiera över de nya inställningarna från .env.example till din .env-fil.
+Testerna använder sig av en separat databas som enligt standardinställningarna skall heta homestead_test, denna måste skapas manuellt (i din databashanterare såsom PHPMyAdmin), alternativt läggas in i Homestead.yaml om man använder homestead under rubriken "databases". Om du redan har satt upp projektet innan denna databas skapades, behöver du även kopiera över de nya inställningarna från .env.example till din .env-fil.
 
 Vi strävar efter att ha så beskrivande namn på testfunktionerna att de ska vara självdokumenterande. Dessutom går det att ange `/vendor/bin/phpunit --testdox` för att få en lista över testfall med namn och utfall. Detta redovisas i varje iterations testrapport. 
 
