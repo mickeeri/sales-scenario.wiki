@@ -29,7 +29,7 @@ Sedan fortsätter man som beskrivet ovan.
 
 * Öppna master
 * Gör en pull
-* Öpnna den branschen som har konflikten
+* Öppna den branschen som har konflikten
 * Merga in master i den 
 * Löser konflikten och pushar upp ändringen i branschen, då uppdateras pull requesten till att den kan mergas
 
