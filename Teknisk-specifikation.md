@@ -17,12 +17,12 @@ För viss funktionalitet används externa bibliotek, såsom [Slick](http://kenwh
 ##Utvecklingsmiljö
 Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Vagrantmaskin. Detta ger en likadan utvecklingsmiljö för alla i projektet, oavsett om utvecklarna använder Mac/Windows/Linux. För dokumentation om hur man kommer igång med homestead med applikationen, [se detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)
 
-####Publik delning av utvecklingsmljö för testning
+####Publik delning av utvecklingsmljö på MAC
 För att underlätta testning av olika enheter i en lokal utvecklings är ett väldigt kraftfullt verktyg att publikt dela ut sin lokala vagrant homestead. Genom att skaffa ett användarkonto hos Hashicorp ges möjligheten, att genom en automatgenererad url, att ansluta till datorer utanför lokalt nätverk.
 
-1. Öppna ett nytt fönster för konsolen/gitbash(PC) eller Terminalen(mac), kör kommandot vagrant shh för att logga in i den virituella maskinen.
-2. konsolen/gitbash alt. terminalen, kör kommandot cd sales-scenario för att navigera till rätt mapp.
-3. Skapa [konto](https://atlas.hashicorp.com/account/new), hos hashicorp
+1. Skapa [konto](https://atlas.hashicorp.com/account/new), hos hashicorp
+2. Öppna ett nytt i Terminalen, kör kommandot vagrant shh för att logga in i den virituella maskinen.
+3. Terminalen, kör kommandot cd sales-scenario för att navigera till rätt mapp.
 4. <code>vagrant login</code>
 5. <code>vagrant share</code>
 6. En åtta timmars giltig url, med http, går nu att nå publikt åtkomlig
