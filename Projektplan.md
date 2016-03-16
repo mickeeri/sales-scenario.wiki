@@ -26,7 +26,7 @@ Kunden har i dagsläget applikationer för iPad och iPhone vid namn Sales Scenar
 Projektet ingår i kursen [Webbprojekt I (1DV411)](https://coursepress.lnu.se/kurs/webbprojekt-i/) som ges vid Linnéuniversitetet i Kalmar. 
 
 ### Syfte med projektet
-Projektets syfte är att utveckla en webbtjänst oberoende av plattform, där säljare kan registera sig och logga in, för att ta del av podcasts från berömda säljexperter. Tanken är att användaren, via [den befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
+Projektets syfte är att utveckla en webbtjänstoberoende av plattform, där säljare kan registrera sig och logga in, för att ta del av podcasts från berömda säljexperter. Tanken är att användaren, via [den befintliga webbsidan]( http://salesscenario.com/), ska komma åt tjänsten via länken "Listen to Blog Radio". Tjänsten syftar till att bli en del i ett kommande community för säljare. 
 
 ### Projektets mål
 Projektets medlemmar (uppdragstagarna) skall leverera en färdig applikation, som når de krav som finns specificerade i [visionen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Vision) och [kravspecifikationen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation).
@@ -79,7 +79,7 @@ Projektet kommer att bestå utav cirka 20 användningsfall. Projektet beräknas 
 * Podcast
 * Tag
 
-En vanlig användare kommer att ha tillgång till 9 webbsidor (vyer), därutöver tillkommer en adminpanel.  
+En vanlig användare kommer att ha tillgång till 9 webbsidor (vyer), därutöver tillkommer en admin panel.  
 
 ### Kommunikationsplan
 Möten kommer att ske med Skype. För skriftlig kommunikation har gruppen en egen kanal i Slack. Där publiceras även realtidsuppdateringar från Github. Slack tillåter även privat kommunikation mellan två medlemmar. 
