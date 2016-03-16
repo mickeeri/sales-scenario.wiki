@@ -3,7 +3,7 @@
 ## Hur gick föregående vecka/reflektion
 Föregående iteration har i sin helhet gått väl. Vi har fått alla uppgifter klara som vi beslutat oss för att göra. Arbetet med dokumentation har kommit igång, möte med kund har genomförts, arbetsflöden har arbetats fram och stora tekniska risker har undanröjts. 
 
-Vi har haft diskussioner om hur vi ska minska mötestid i helgrupp, och hur vi ska arbeta med arbetsfördelning och tidsrapportering så det blir bättre till nästa iteration. Vi har beslutat hur gruppen ska hantera sjuk- & vabfrånvaro.
+Vi har haft diskussioner om hur vi ska minska mötestid i helgrupp, och hur vi ska arbeta med arbetsfördelning och tidsrapportering så det blir bättre till nästa iteration. Vi har beslutat hur gruppen ska hantera sjuk- & vabbfrånvaro.
 
 Denna iteration har Frida, Matilda och Sofia haft frånvaro, vilket till viss del avspeglar sig i tidsrapporten. 
 
