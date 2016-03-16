@@ -29,7 +29,7 @@ Resultat av Iteration 3 uppladdat, databas uppdaterad, inga felmeddelanden på p
 
 ##2016-02-17 (Erik)
 
-Masterbranch överförd på uppdrag av projektgruppen för att testa hittils gjorda implementationer då fel uppstått lokalt, databas uppdaterad, inga felmeddelanden på produktionsserver. 
+Masterbranch överförd på uppdrag av projektgruppen för att testa hittills gjorda implementationer då fel uppstått lokalt, databasen är uppdaterad. Inga felmeddelanden på produktionsserver. 
 
 ##2016-02-19 (Erik & Frida)
 
