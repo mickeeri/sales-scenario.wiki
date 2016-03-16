@@ -27,10 +27,10 @@ Som utvecklingsmiljö har vi valt att använda oss utav Homestead, som är en Va
 Automatiska tester skrivs i Laravels miljö Integrated som bygger på PHPUnit. För mer information om tester, se [testspecifikationen](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testspecifikation). Dessa tester finns i [denna katalog](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario/tests) i projektet
 
 ##Versionshantering
-All kod och de flesta dokument och filer versionshanteras på Github, se [detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) för rekommenderat arbetsflöde. För vissa dokument, som mestadels består av tabeller, använder vi Google Sheets. Se dokument som rör risker och planering [här](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0) och dokument för testning [här](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=1422966507) (kräver tillåtelse för att kunna ses).
+All kod samt de flesta dokument och filer versionshanteras på Github, se [detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Git-Workflow) för rekommenderat arbetsflöde. För vissa dokument, som mestadels består av tabeller, använder vi Google Sheets. Se dokument som rör risker och planering [här](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=0) och dokument för testning [här](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=1422966507) (kräver tillåtelse för att kunna ses).
 
 ##Publicering
-Efter varje iteration är avslutad publiceras den nya applikationen publikt, enligt [detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Publicering-av-applikation), av den tekniskt ansvariga för den veckan. Under utveckling sker publicering på [Binero](http://www.binero.se) på domänen [utbildning.fridaholmstrom.se/](http://utbildning.fridaholmstrom.se/) 
+Efter att varje iteration är avslutad publiceras applikationen publikt, enligt [detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Publicering-av-applikation), av den tekniskt ansvariga för den veckan. Under utveckling sker publicering på [Binero](http://www.binero.se) på domänen [utbildning.fridaholmstrom.se/](http://utbildning.fridaholmstrom.se/) 
 
 ##Modeller
 Samtliga modeller finns att tillhandahålla [här](https://github.com/rn222cx/1DV411_Grupp3/tree/master/docs/models)
