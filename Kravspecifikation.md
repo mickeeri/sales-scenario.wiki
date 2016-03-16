@@ -25,7 +25,7 @@
      9. Opera
 
 ### Underhåll
- 1. Adminpanel ska ge en enklare hantering av applikationen.
+ 1. En administratörspanel som ska ge en enklare hantering av applikationen.
  2. Då projektet kommer att vidareutvecklas ska applikationen vara smidig att underhålla och bygga ut av nya utvecklare.
 
 ## Framtida funktionalitet (ej i ordning)
