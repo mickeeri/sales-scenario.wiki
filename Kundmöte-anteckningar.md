@@ -114,6 +114,11 @@ Ingen demofilm idag
 10. Roy visar upp funktionaliteten i vyn Profile för en inloggad user och vad denne kan göra. Här visas även den extra säkerhetsfunktionen för password. "Klockrent" uttrycker kund.
 11. Under samtalet testar Kund applikationen på en Iphone 5. Han påpekar att texter inte har någon marginal till kanter. Detta är han inte nöjd med och detta ska åtgärdas.
 
+### 22/2 2016 Signer av vision 1.1
+Efter omarbetad/förbättrad vision så har vi idag fått denna signerad.
+Andréas var i telefonkontakt med kunden om detta. Kund uttryckte sig då att vara så nöjd med inledande delen av vision 1.1 att de i princip kommer att planka texten då den var så bra och träffsäker.
+
+
 ### 19/2 2016 Veckoleverans
 
 DEMOFILM!!!
