@@ -10,9 +10,9 @@ Vi har idag 16/3 2016 begärt om kundmöte för signering av slutleverans.
 ####Protokoll på genomgång
 1. Roy påpekar att vi denna vecka åtgärdat ett antal buggar.
 2. Kunden säger att han varit inne och testat att lägga upp experter mm. Han har efter detta inget att anmärka på.
-3. Roy säger att Laravelpanel begränsat oss vad gäller skräddarsydda rätt-/felmeddelanden. Kunden säger sig dock vara nöjd med även detta.
-4. Roy går ännu en gång igenom adminpanelen för att säkerställa att kunden förstår funktionaliteten.
-5. Roy säger att vi nu leverarar med endast en administratör, men att man i db kan lägga till fler om så önskas. Kunden säger att detta är helt i linje med beställning. Behövs bara en tills vidare.
+3. Roy säger att admin panel begränsat oss vad gäller skräddarsydda rätt-/felmeddelanden. Kunden säger sig dock vara nöjd även med detta.
+4. Roy går ännu en gång igenom admin panel för att säkerställa att kunden förstår funktionaliteten.
+5. Roy säger att vi nu leverarar med endast en administratör, men att man i db kan lägga till fler om så önskas. Kunden säger att detta är helt i linje med beställning. Det behövs bara en tills vidare.
 6. Roy visar CRUD-funktionaliteten gällande Tags för kunden. Kunder säger att detta är perfekt. Mycket bra.
 7. Tittar snabbt på podcast i adminpanelen.
 8. Vi frågar Stefan om han är beredd att signera och godkänna leveransen. Vilket han gör omgående.
@@ -24,7 +24,7 @@ Vi har idag 16/3 2016 begärt om kundmöte för signering av slutleverans.
 ### 12/3 2016 Veckoleverans
 _Närvarande: Stefan och Roy_  
 Inget kundmöte denna vecka, endast demo med kortfattat mail.  
-I mailet stäldes frågan om det ska finnas någon länk till den befintliga sidan, svaret löd: Kanske länk på loggan längst upp?
+I mailet ställdes frågan om det ska finnas någon länk till den befintliga sidan, svaret löd: Kanske länk på loggan längst upp?
 
 ### 9/3 2016
 _Närvarande: Stefan och Roy_   
