@@ -25,7 +25,7 @@ Gör sedan en merge från huvud-branchen (master, om du inte jobbar i nestlade b
 Detta gör man för att se till att koden är uppdaterad innan man börjar göra ändringar.
 Sedan fortsätter man som beskrivet ovan. 
 
-##Om konflikt uppstår vid merging
+##Om konflikt uppstår vid mergning
 
 * Öppna master
 * Gör en pull
