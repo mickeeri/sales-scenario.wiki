@@ -1,3 +1,10 @@
+###16/3 2016
+_Alla närvarande_
+* Vi behöver Stefans e-post för inloggning till adminpanelen
+* Peer Review: "Kan ej ladda upp podcast" - troligtvis vid import i panel. Undersök om knapparna kan tas bort
+* Readme.md behöver uppdateras, eventuellt länka mot wikin - Erik fixar
+* Bugg: Redigera podcast & byta fil
+
 ###14/3 2016
 _Erik frånvarande_
 * Andreas har suttit mycket med CSS i helgen - bra jobbat
