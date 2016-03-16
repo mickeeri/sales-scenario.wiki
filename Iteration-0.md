@@ -5,7 +5,7 @@
 Syftet med denna iteration är att lära känna varandra samt vår kund.
 För att komma igång snabb kommer möte att hållas via Skype med anledning
 av den kravspecifikation som vi mottagit. Ett lyckat möte bör innebära att 
-vi förstått vilken produkt som ska utvecklas. Likaså att vi får en hint om kommande teknikval, 
+vi förstått vilken produkt som ska utvecklas samt att vi får en hint om kommande teknikval, 
 för att vi ska kunna styra arbetet i rätt riktning från start.
 
 * Introduktionsföreläsning Tisdag 19/1 9:15-10:00, Ny105 och online/li>
