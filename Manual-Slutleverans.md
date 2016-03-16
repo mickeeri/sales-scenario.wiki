@@ -4,4 +4,4 @@ Information om vilka tekniker vi använt, installation på server och annat som 
 
 ##[Manual för administratör](https://docs.google.com/document/d/1pIfpeAmylxtSnqsDy3PARImmnOFJZKUYnFzD_lYtw6Y/edit?usp=sharing)
 
-Information till administratör av systemet. Genomgång av funktioner, adminpanel och annat viktigt en administratör kan behöva veta.
+Information till administratör av systemet. Genomgång av funktioner, admin panel och annat viktigt en administratör kan behöva veta.
