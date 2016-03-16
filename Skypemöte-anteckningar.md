@@ -81,7 +81,7 @@ _Alla närvarande_
 * Matilda fixar read me-fil till wikin om vilka mockups som är aktuella
 * Lite strul med checkboxes på kategorier
 
-###24/2 2016
+###26/2 2016
 _Alla närvarande_
 * Testdokument - Mikael har ändrat en del och fortsätter att göra det
 * Kodstandard och namngivning - Sofia sammanställer
