@@ -25,9 +25,9 @@ Dokumentationen finns samlad på två platser: Github och Google Kalkylblad. I w
 
 **[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)** - Samtliga iterationer med uppgiftsfördelning, tidsuppskattning och tidsåtgång. Kolumnen ID syfter på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
 
-Inför nästkommande iteration förbereder projektledaren dokumentet med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503). Planeringen presenteras för gruppen på fredagsmötet. Planeringen gås igenom gemensamt och det beslutas om punkter behöver tillkomma, om något skall skjutas på samt vem som skall göra vad.
+Inför nästkommande iteration förbereder projektledaren iterationsplanen med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503). Planeringen presenteras för gruppen på fredagsmötet. Planeringen gås igenom gemensamt och det beslutas om punkter behöver tillkomma, om något skall skjutas på samt vem som skall göra vad.
 
-Varje medlem fyller själv i arbetad tid på varje uppgift och detta sammanställs sedan automatiskt i  kalkylbladet.
+Varje medlem fyller själv i arbetad tid på varje uppgift och detta sammanställs sedan automatiskt i iterationsplanen och backloggen.
 
 **[Product Backlog](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503)** - Samtliga uppgifter som behöver göras innan projektet är färdigt. Detta dokument fylls kontinuerligt på med nya punkter som uppkommer under iterationerna. Alla medlemmar kan fylla i nya uppgifter med ID och namn. Projektledaren fyller sedan i övriga fält såsom prioritering, status, krav och tidsomfattning m.m. 
 
