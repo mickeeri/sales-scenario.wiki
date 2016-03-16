@@ -23,13 +23,13 @@ Vi har idag 16/3 2016 begärt om kundmöte för signering av slutleverans.
 
 ### 12/3 2016 Veckoleverans
 _Närvarande: Stefan och Roy_  
-Inget kundmöte denna vecka, endast demo med kortfattat mail.  
-I mailet ställdes frågan om det ska finnas någon länk till den befintliga sidan, svaret löd: Kanske länk på loggan längst upp?
+Inget kundmöte denna vecka, endast demo med kortfattat email.  
+I emailet ställdes frågan om det ska finnas någon länk till den befintliga sidan, svaret löd: Kanske länk på loggan längst upp?
 
 ### 9/3 2016
 _Närvarande: Stefan och Roy_   
 Kund har fått skärmdumpar på share-buttons, han tycker de ser bra ut och vill inte göra några ändringar.   
-Kund fick frågan om önskemål av manualer vid slutleverans, svaret löd:
+Kund fick en fråga om önskemål av manualer vid slutleverans, svaret löd:
 
 <pre>
 Leverans bör kanske innefatta en dokumentation av vad som är kodat, vilka moduler som finns, hur de är installerade, hur man kommer åt koden, hur arkitekturen ser ut, eventuella lösenord, sammanställning av url:er eller websidor mm. Jag vet inte hur mycket ni redan har gjort eller i vilken form. Kanske ni inte hinner med allt heller. Tänkte i alla fall att den som tar vid och fortsätter har en bra introduktion till att fortsätta med betalversionen, därav den mer tekniska typen av dokumentation som jag önskar.
@@ -70,7 +70,7 @@ Stefan är upptagen nästa vecka och kan inte ta emot veckoleverans.
 
 ### 1/3 2016 Godkännande av SoundManager
 _Närvarande: Stefan och Roy_  
-Kund har godkänt via mail att använda SoundManager plugg-in:et som medför att ljudfilerna kommer att ligga i en publik katalog.
+Kund har via email godkänt att vi använder SoundManager plugg-in:et som medför att ljudfilerna kommer att ligga i en publik katalog.
 
 ### 1/3 2016 Ny extra tag önskas!
 <pre>
@@ -91,9 +91,9 @@ De som kund tyckte bäst om och som kommer att användas i projektet är bild _v
 ### 26/2 2016 Veckoleverans - Extra möte ang. Android Chrome (ogg filformat)
 Närvarande: Stefan och Andréas
 
-Vi framförde något otydligt vad som gäller ang. filformat. Vi blev därför ombedda av gruppen att omgående ringa upp Kund och förtydliga vad det är som gäller.
+Vi framförde något otydligt vad som gäller angående filformat. Vi blev därför ombedda av gruppen att omgående ringa upp Kund och förtydliga vad det är som gäller.
 
-Andréas har ringt upp och klargjort att, för att täcka upp för Android, krävs det förmodligen att Kund gör en manuell konvertering och laddar upp två filformat för att spelaren ska fungera. Under samtal med Kund gjordes en konvertering av befintlig fil till filformatet ogg, som vi kommer att testa. Vi bestämde också att Kund ska testa Androids std. webbläsare för att se om denna eventuellt fungerar.
+Andréas har ringt upp och klargjort att, för att täcka upp för Android, krävs det förmodligen att Kund gör en manuell konvertering och laddar upp två filformat för att spelaren ska fungera. Under samtal med Kund gjordes en konvertering av befintlig fil till filformatet ogg, som vi kommer att testa. Vi bestämde också att Kund ska testa Androids standardwebbläsare för att se om denna eventuellt fungerar.
 
 
 ### 26/2 2016 Veckoleverans
@@ -103,7 +103,7 @@ Ingen demofilm idag
 
 1. Vi förklarar att Roy visar dagens leverans live istället för video pga tidsbrist.
 2. Roy visar ändringarna för user och expert, i admin panel, och vad dessa i praktiken innebär.
-3. Roy visar upp tags och podcast, vilket är nytt för denna leveransen.
+3. Roy visar upp tags och podcast, vilket är nytt för denna leverans.
 4. För filformat har ett nytt möte kompletterat detta möte - Vi har framfört oklara uppgifter!
 5. Kund är helt klart nöjd med sidan för inloggning. Han uttryckte att han tycker den är snygg.
 6. Kund vill att slidern rullar med fem sekunders intervall.
@@ -165,7 +165,7 @@ Veckans videodemo visas för Kund.
  * Utlovat innehåll nästa leverans
   * CRUD för experter
   * Kund ska kunna ladda upp ljudklipp
-  * Spelaren kan läsa mp3 dynamiskt eft. uppladdning
+  * Spelaren kan läsa mp3 dynamiskt efter uppladdning
   * Kund har inte egen någon synpunkt för lämpligt bildformat (foto expert)
    * Vi nämner att vi kommer att filtrera så att inte för stora bilder kan laddas upp.
    * Vi bestämde/föreslog jpg och png som lämpligt åt kunden
@@ -183,7 +183,7 @@ Vi föreslog att i fortsättningen spela in demo för veckoleverans avseende vec
 
 
 ### 3/2 2013
-Mottagit en stående agenda från kund som gäller för veckolevernaser i fortsättningen
+Mottagit en stående agenda från kund som gäller för veckoleveranser i fortsättningen
 <pre>
 Hej!
  
@@ -308,13 +308,13 @@ viktigt i detta projekt, läggs till framtida krav.
 7. Andreas och Roy hör av sig när de vill ha nästa möte.
 
 ### 25/1 2016 Mötesförfrågan
-Efter att noga ha analyserat kundens kravspec. har vi nu nått fram till ett antal viktiga frågor som måste utredas innan projektet kan gå vidare. Vi har nått en punkt där vi måste ha ett nytt möte. Vi får som vanligt omgående respons och mötet är bokat redan till imorgon den 26/1 kl. 10:00. 
+Efter att noga ha analyserat kundens kravspecifikation har vi nu nått fram till ett antal viktiga frågor som måste utredas innan projektet kan gå vidare. Vi har nått en punkt där vi måste ha ett nytt möte. Vi får som vanligt omgående respons och mötet är bokat redan till imorgon den 26/1 kl. 10:00. 
 
 ### 22/1 2016 Laravel?
 Efter utvärdering av befintlig webbapplikation blev vårt förslag till kund den 21/1 2016 att vi utvecklar bloggradion som ett kompletterande system. Orsak var att deras aktuella webbapplikation publicerats genom ett ramverk som heter Umbraco (c#). Vi har vid mötet 21/1 föreslagit ramverket Laravel(php) för projektet.Kunden frågar idag via mail om Laravel för egen påläsning... 
 
 ### 21/1 2016 Leverans av div. material
-Mailat till kundansvarig vilket distruberas genom github för effektiv distrubition.
+Mailat till kundansvarig vilket distriuberas genom Github för effektiv distrubition.
 Materialet vi fick var sådant vi efterfrågat; grafisk profil, logga mm.
 Även diverse inloggningar för att vi skulle kunna kika på befintlig webbapplikation.
 
@@ -322,7 +322,7 @@ Materialet vi fick var sådant vi efterfrågat; grafisk profil, logga mm.
 Närvarande:
 Rebecca - Stefan - Roy - Andréas
 
-Vi får en introduktionen till kravspecifikationen vi fått från kund.
+Vi får en introduktion till kravspecifikationen vi fått från kund.
 Följande punkter var värt att notera extra från mötet.
 
 * Mobile first
