@@ -23,6 +23,8 @@ Testerna använder sig av en separat databas som enligt standardinställningarna
 
 Vi strävar efter att ha så beskrivande namn på testfunktionerna att de ska vara självdokumenterande. Dessutom går det att ange `/vendor/bin/phpunit --testdox` för att få en lista över testfall med namn och utfall. Detta redovisas i varje iterations testrapport. 
 
+###Användartester
+Under slutet av projektet genomförde vi ett mindre användartest för att testa applikationen skarpt mot riktiga användare. Testerna sammanfattas i detta [dokument](https://docs.google.com/document/d/1mpQxGGDCxJvYhQqxsxm8IFyja8FyvmvzA6DAP_-e5-4/edit?usp=sharing)
 ### Testrapport
 [Kalkylblad med testrapport](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=1422966507)
 
