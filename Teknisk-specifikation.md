@@ -28,5 +28,9 @@ Efter att varje iteration är avslutad publiceras applikationen publikt, enligt 
 
 ##Arkitektur och systemdesign
 Samtliga modell-diagram finns att tillhandahålla [här](https://github.com/rn222cx/1DV411_Grupp3/tree/master/docs/models)
+###Kataloger
+[Models](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario/app)
+[Views](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario/resources/views)
+[Controllers](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario/app/Http/Controllers)
 
 ![MVC](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/models/MvcModel.png)
