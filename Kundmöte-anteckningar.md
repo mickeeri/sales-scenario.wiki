@@ -2,6 +2,25 @@
 
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
+### 17/3 2016 Applikation har publicerats 
+Efter att Erik & Frida gjort presentation av projektet i sin helhet genomfördes
+därefter ett KORT möte, för att förbereda skarp leveransen på http://blogradio.salesscenario.com/login.
+Dessutom testades systemet, på rätt plats, ytterligare en gång. Efter detta skickades följande mail till kunden. Vilket kan ses som den slutliga kontakten mellan vårt team och kunden.
+
+<pre>Hej Stefan!
+Först vill vi tacka Dig för ett gott samarbete.
+Samtliga från vårt håll har haft en stor behållning 
+genom att ha fått vara med och jobba med 
+den nu publicerade applikationen. 
+Sales Scenario Bloggradio.
+
+Vi hoppas att du gillar resultatet lika mycket som vi!
+
+Mvh Utvecklingsteamet bakom Sales scenario Bloggradio.
+</pre>
+
+__Vi bifogade även två manual som hjälper fortsatt utveckling och drift av system.__
+
 ### 16/3 2016 SLUTLEVERANS - ACCEPTERAD
 _Närvarande: Stefan, Roy och Andréas_
 
