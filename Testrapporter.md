@@ -6,9 +6,53 @@
 * [Iteration 5](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-5)
 * [Iteration 6](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-6)
 * [Iteration 7](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-7)
+* [Iteration 8](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter#iteration-8)
+
+***
+
+## Iteration 8
+
+**Datum:** 2016-03-17
+
+**Version:** [v.08](https://github.com/rn222cx/1DV411_Grupp3/releases/tag/v0.8)
+
+##### Testmiljö
+* Windows 10, Chrome ver.49.0
+* Windows 10, Firefox ver.44.0.2
+* [Publik version av applikationen](http://utbildning.fridaholmstrom.se/login)
+
+#### Användare
+![Iteration 5 Användare testrapport](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_user_testrapport.PNG)
+
+#### Administratör
+![Testrapport admin](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_admin_testrapport.PNG)
+
+#### Säljexpert
+![Testrapport iteration 5 expert](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_expert_testrapport.PNG)
+
+#### Podcast
+![Podcast testrapport iteration 5](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_podcast_testrapport.PNG)
+
+#### Ljuduppspelning
+Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
+
+![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_audioplayer_testrapport.PNG)
+
+#### Test av layout
+Genomgång av alla vyer i flera olika enheter och webbläsare. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i ett antal issues:
+
+
+### Automatiska tester
+<pre>
+
+</pre>
+
+
+### Analys 
 
 
 ***
+
 ## Iteration 7
 
 **Datum:** 2016-03-11
