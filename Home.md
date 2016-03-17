@@ -1,12 +1,36 @@
+# 1DV411_Grupp3
+
 #Sales Scenario
 Projektet ingår i kursen [Webbprojekt I](https://coursepress.lnu.se/kurs/webbprojekt-i/) (1DV411) som ges vid Linnéuniversitetet i Kalmar
+
+##Gruppmedlemmar
+
+Andreas Anemyr
+
+Erik Hamrin
+
+Frida Holmström
+
+Matilda Ingman
+
+Mikael Eriksson
+
+Roy Nilsson
+
+Sofia Johansson
+
+
+##Publik applikation
+Kundens slutleverans: [blogradio.salesscenario.com](http://blogradio.salesscenario.com)
+
+Gruppens dev-server: [utbildning.fridaholmstrom.se](http://utbildning.fridaholmstrom.se)
 
 ###Källkod
 Applikationen finns i katalogen [/sales-scenario](https://github.com/rn222cx/1DV411_Grupp3/tree/master/sales-scenario).
 
 **[Körinstruktioner Homestead](https://github.com/rn222cx/1DV411_Grupp3/wiki/K%C3%B6rinstruktioner-Homestead)** - Instruktioner för hur en fungerande utvecklingsmiljö sätts upp.
 
-**[Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)** - Information om tekniker som används i applikationen, hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
+**[Teknisk specifikation](https://github.com/rn222cx/1DV411_Grupp3/wiki/Teknisk-specifikation)** - Information om tekniker som används i applikationen, arkitektur, systemdesign och hur man kommer igång med utvecklingsmiljön samt rekommenderat arbetssätt med Github.
 
 **[Kodstandard](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kodstandard)** - Sammanfattning över vilken kodstandard vi skall följa i projektet.
 
@@ -23,7 +47,9 @@ Dokumentationen finns samlad på två platser: Github och Google Kalkylblad. I w
 
 **[Kundmöte anteckningar](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kundmöte-anteckningar)** - De kundansvarigas sammanfattning över sina möten med kund.
 
-**[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)** - Samtliga iterationer med uppgiftsfördelning, tidsuppskattning och tidsåtgång. Kolumnen ID syfter på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. 
+**[Iterationsplan med tidsrapport](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=0)** - Samtliga iterationer med uppgiftsfördelning, tidsuppskattning och tidsåtgång. Kolumnen ID syfter på vilken rad i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503) som avses. Detta dokument innehåller detaljerad indivduell tidsrapportering, för summering se [individuella tidsrapporter summering](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit#gid=615172291).
+
+
 
 Inför nästkommande iteration förbereder projektledaren iterationsplanen med de viktigaste punkterna i [backloggen](https://docs.google.com/spreadsheets/d/1-D76faNc3Kuc74oD8OJzH_HKf5gSesR88i4GvBXw2cM/edit?pref=2&pli=1#gid=2040506503). Planeringen presenteras för gruppen på fredagsmötet. Planeringen gås igenom gemensamt och det beslutas om punkter behöver tillkomma, om något skall skjutas på samt vem som skall göra vad.
 
