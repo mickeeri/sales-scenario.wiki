@@ -1,3 +1,8 @@
+##17/3 3016 - Extra avstämning efter redovisning
+_Alla närvarande_
+* Applikationen är uppladdad på kundens server
+* Nu ska vi testa: Alla kör igenom på sina enheter, Erik och Roy sätter sig och testar adminpanelen på mac och pc
+
 ###16/3 2016
 _Alla närvarande_
 * Vi behöver Stefans e-post för inloggning till adminpanelen
