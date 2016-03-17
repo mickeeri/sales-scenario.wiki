@@ -19,7 +19,7 @@ Vi hoppas att du gillar resultatet lika mycket som vi!
 Mvh Utvecklingsteamet bakom Sales scenario Bloggradio.
 </pre>
 
-__Vi bifogade även två manualer, som vi tror är till er hjälp, vid den fortsatta utvecklingen och driften av systemet.__
+__Vi bifogade även två manualer, som vi tror är till hjälp, för den fortsatta utvecklingen och driften av systemet.__
 
 ### 16/3 2016 SLUTLEVERANS - ACCEPTERAD
 _Närvarande: Stefan, Roy och Andréas_
