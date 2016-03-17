@@ -77,6 +77,6 @@
  5.04 -> Redigera en användares E-post och lösenord
  5.05 -> Redigera en experts profil
          (namn, profilbild, länk till hemsida, kunskapsområden, infotext)
-5.06 -> Det ska finnas möjlighet att redigera podcast
-5.07 -> Inaktivera användare
+ 5.06 -> Det ska finnas möjlighet att redigera podcast
+ 5.07 -> Inaktivera användare
  </pre>
