@@ -1,6 +1,6 @@
 ####Vision 1.1
 
-[Sales-Scenario Vision 1.1 - Godkänd av kund]
+[Sales-Scenario Vision 1.1 PDF - Godkänd av kund]
 (https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/vision_documents/signerade/2016-02-23_ver1/Vision_1.1.pdf)
 
 [Sales-Scenario Vision 1.1 Scannad Kopia m. signatur](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/vision_documents/signerade/2016-02-23_ver1.1/Signerad_Visions_1.1-2016-02-22.zip
