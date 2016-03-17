@@ -40,16 +40,133 @@ Testas i flera enheter och webbläsare. Krav som testas är 2.01 - 2.05. För me
 
 #### Tester av icke funktionella krav
 Genomgång av alla vyer i flera olika enheter och webbläsare. Krav som testas är främst de [icke funktionella kraven](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation#icke-funktionella-krav) i kravspecifikationen. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i ett antal issues:
-
+* [Expert-info popup väldigt smal i desktop](https://github.com/rn222cx/1DV411_Grupp3/issues/197)
 
 ### Automatiska tester
 <pre>
+PHPUnit 4.8.22 by Sebastian Bergmann and contributors.
 
+Time: 33.36 seconds, Memory: 34.00Mb
+
+OK (51 tests, 765 assertions)
 </pre>
-
 
 ### Analys 
 
+#### Auth
+:white_check_mark: test if new user can register
+
+:white_check_mark: test if new user can register without name
+
+:white_check_mark: test if new user can register without email
+
+:white_check_mark: test if new user can register without password
+
+:white_check_mark: test if new user can register without password confirmation
+
+:white_check_mark: can user login
+
+:white_check_mark: invalid user can not login
+
+:white_check_mark: user can not login without password
+
+:white_check_mark: user can not login without username
+
+:white_check_mark: test if user can register with existing email
+
+:white_check_mark: test if user can register with existing username
+
+:white_check_mark: test if user can register with special character in password
+
+:white_check_mark: email is sent when forgot password
+
+#### ExpertPic
+:white_check_mark: test expert img is showing
+
+:white_check_mark: test expert img is dummy
+
+#### Explore
+:white_check_mark: test explore returns correct url
+
+:white_check_mark: test explore returns 200
+
+:white_check_mark: test expert without podcast does not list
+
+:white_check_mark: test expert with podcast does list
+
+:white_check_mark: test expert view displays expert info and podcast
+
+:white_check_mark: test if valid expert slug dont redirect
+
+:white_check_mark: test if invalid expert slug redirects to explore view
+
+#### ExploreTopics
+:white_check_mark: test 5 tags always show
+
+#### MostContributing
+:white_check_mark: test expert with most podcasts show
+
+:white_check_mark: test expert not most contributing not show
+
+:white_check_mark: test expert without podcast not show
+
+#### Slug
+:white_check_mark: test expert slugs iterates
+
+:white_check_mark: test model with soft delete does not break constraint
+
+:white_check_mark: test tag slugs iterates
+
+:white_check_mark: test podcast slugs iterates
+
+#### SoftDelete
+:white_check_mark: test user exists in database after delete
+
+:white_check_mark: test expert exists in database after delete
+
+#### UserProfile
+:white_check_mark: test if user can update email
+
+:white_check_mark: try to update user without entering current password
+
+:white_check_mark: try to update user with wrong current password
+
+:white_check_mark: test if user can change password
+
+:white_check_mark: test if user can change to existing email
+
+#### Dashboard
+:white_check_mark: test headings and links in dashboard view
+
+#### History
+:white_check_mark: test a visit to player adds history
+
+:white_check_mark: test latest history is shown
+
+:white_check_mark: test invalid arguments
+
+:white_check_mark: test history limit
+
+:white_check_mark: test history days
+
+#### Route
+:white_check_mark: test get dashboard return 200
+
+:white_check_mark: test get explore return 200
+
+:white_check_mark: test get explore with tag return 200
+
+:white_check_mark: test get expert return 200
+
+:white_check_mark: test get player return 200
+
+:white_check_mark: test get history return 200
+
+:white_check_mark: test get history with parameters return 200
+
+:white_check_mark: test get profile return 200
+
+### Analys 
 
 ***
 
