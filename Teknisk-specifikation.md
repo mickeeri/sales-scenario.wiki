@@ -26,5 +26,7 @@ All kod samt de flesta dokument och filer versionshanteras på Github, se [detta
 ##Publicering
 Efter att varje iteration är avslutad publiceras applikationen publikt, enligt [detta dokument](https://github.com/rn222cx/1DV411_Grupp3/wiki/Publicering-av-applikation), av den tekniskt ansvariga för den veckan. Under utveckling sker publicering på [Binero](http://www.binero.se) på domänen [utbildning.fridaholmstrom.se/](http://utbildning.fridaholmstrom.se/) 
 
-##Modeller
-Samtliga modeller finns att tillhandahålla [här](https://github.com/rn222cx/1DV411_Grupp3/tree/master/docs/models)
+##Arkitektur och systemdesign
+Samtliga modell-diagram finns att tillhandahålla [här](https://github.com/rn222cx/1DV411_Grupp3/tree/master/docs/models)
+
+![MVC](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/models/MvcModel.png)
