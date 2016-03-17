@@ -3,7 +3,7 @@
 Länk till kundmöte https://meet.lync.com/crmcompetence2-crmcompetence/stefan.johansson/YP5WHKFQ
 
 ### 17/3 2016 Applikation har publicerats 
-Efter att Erik & Frida gjort presentation av projektet i sin helhet. Genomförde
+Efter att Erik & Frida presenterat slutresultat för projektet. Genomförde
 vi ett KORT möte, för att förbereda den skarpa leveransen effektivt på http://blogradio.salesscenario.com/login.
 Dessutom testades systemet, på rätt plats, ytterligare en gång. Efter detta skickades följande mail till kunden. Vilket kan ses som den slutliga kontakten mellan vårt team och kunden.
 
