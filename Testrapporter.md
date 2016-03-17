@@ -34,12 +34,12 @@
 ![Podcast testrapport iteration 5](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_podcast_testrapport.PNG)
 
 #### Ljuduppspelning
-Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
+Testas i flera enheter och webbläsare. Krav som testas är 2.01 - 2.05. För mer detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585).
 
 ![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_audioplayer_testrapport.PNG)
 
-#### Test av layout
-Genomgång av alla vyer i flera olika enheter och webbläsare. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i ett antal issues:
+#### Tester av icke funktionella krav
+Genomgång av alla vyer i flera olika enheter och webbläsare. Krav som testas är främst de [icke funktionella kraven](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation#icke-funktionella-krav) i kravspecifikationen. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i ett antal issues:
 
 
 ### Automatiska tester
