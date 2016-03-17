@@ -167,6 +167,7 @@ OK (51 tests, 765 assertions)
 :white_check_mark: test get profile return 200
 
 ### Analys 
+Efter förra iterationens testning hade vi ganska många problem med css:en men de har vi vid det här laget tagit hand om. Under veckan har vi testat väldigt mycket redan från början. Vi hittade en ganska allvarlig bugg som inte kommit med i tidigare testningen, men vi lyckades lösa det problemet. Efter ännu mera testning känns systemet stabilt och redo för slutleverans. 
 
 ***
 
