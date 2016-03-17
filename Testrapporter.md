@@ -39,7 +39,7 @@ Testas i flera enheter och webbläsare. Krav som testas är 2.01 - 2.05. För me
 ![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_audioplayer_testrapport.PNG)
 
 #### Tester av icke funktionella krav
-Genomgång av alla vyer i flera olika enheter och webbläsare. Krav som testas är främst de [icke funktionella kraven](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation#icke-funktionella-krav) i kravspecifikationen. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i ett antal issues:
+Genomgång av alla vyer i flera olika enheter och webbläsare. Krav som testas är främst de [icke funktionella kraven](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation#icke-funktionella-krav) i kravspecifikationen. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i följande issues.
 * [Expert-info popup väldigt smal i desktop](https://github.com/rn222cx/1DV411_Grupp3/issues/197)
 
 ### Automatiska tester
@@ -167,7 +167,8 @@ OK (51 tests, 765 assertions)
 :white_check_mark: test get profile return 200
 
 ### Analys 
-Efter förra iterationens testning hade vi ganska många problem med css:en men de har vi vid det här laget tagit hand om. Under veckan har vi testat väldigt mycket redan från början. Vi hittade en ganska allvarlig bugg som inte kommit med i tidigare testningen, men vi lyckades lösa det problemet. Efter ännu mera testning känns systemet stabilt och redo för slutleverans. 
+Efter förra iterationens testning hade vi ganska många problem med css:en men de har vi vid det här laget tagit hand om. Under veckan har vi testat väldigt mycket redan från början. Vi hittade en ganska allvarlig bugg som inte kommit med i tidigare testning, men vi lyckades lösa det problemet. Efter ännu mera testning känns systemet stabilt och redo för slutleverans. 
+
 
 ***
 
