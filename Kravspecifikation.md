@@ -74,8 +74,9 @@
  5.01 -> Skapa nya experter
  5.02 -> Kan ladda upp nya ljudfiler som kopplas till expert
  5.03 -> En uppladdad podcast har en titel
- 5.04 -> Redigera en användares E-post och lösenord.
+ 5.04 -> Redigera en användares E-post och lösenord
  5.05 -> Redigera en experts profil
          (namn, profilbild, länk till hemsida, kunskapsområden, infotext)
- 5.07 -> Inaktivera användare
+5.06 -> Det ska finnas möjlighet att redigera podcast
+5.07 -> Inaktivera användare
  </pre>
