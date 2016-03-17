@@ -26,6 +26,6 @@ Vi strävar efter att ha så beskrivande namn på testfunktionerna att de ska va
 ###Användartester
 Under slutet av projektet genomförde vi ett mindre användartest för att testa applikationen skarpt mot riktiga användare. Testerna sammanfattas i detta [dokument](https://docs.google.com/document/d/1mpQxGGDCxJvYhQqxsxm8IFyja8FyvmvzA6DAP_-e5-4/edit?usp=sharing)
 ### Testrapport
-[Kalkylblad med testrapport](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/Anv%C3%A4ndartest.pdf)
+[Kalkylblad med testrapport](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=1422966507)
 
 [Testrapporter för varje iteration](https://github.com/rn222cx/1DV411_Grupp3/wiki/Testrapporter)
