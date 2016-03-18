@@ -1,4 +1,12 @@
-##17/3 3016 - Extra avstämning efter redovisning
+##18/3 2016
+_Alla närvarande_
+* Kund har börjat ladda upp saker och allt verkar funka
+* Skriv in sista publicering i publiceringsrapporten
+* Sista releasen görs efter mötet
+* Frida skriver en sista iterationssammanfattning
+* Typ allt är klart, HURRA!
+
+##17/3 2016 - Extra avstämning efter redovisning
 _Alla närvarande_
 * Applikationen är uppladdad på kundens server
 * Nu ska vi testa: Alla kör igenom på sina enheter, Erik och Roy sätter sig och testar adminpanelen på mac och pc
