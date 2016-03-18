@@ -65,7 +65,7 @@ Projektet har totalt 1260 arbetstimmar fördelat på 7 deltagare. Varje individ 
     * ~~Tillvägagångssätt för slutleverans överrenskommen med kund.~~
     * ~~Maila referentgrupp material för Construction.~~
 
-Vecka 11 Transition
+~~Vecka 11 Transition~~
 
 Vecka 12 Avslut
 
