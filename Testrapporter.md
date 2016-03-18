@@ -19,7 +19,7 @@
 ##### Testmiljö
 * Windows 10, Chrome ver.49.0
 * Windows 10, Firefox ver.44.0.2
-* [Publik version av applikationen](http://utbildning.fridaholmstrom.se/login)
+* [Slutlevererad version av applikationen publicerad på kundens webbhotell](http://blogradio.salesscenario.com/login)
 
 #### Användare
 ![Iteration 5 Användare testrapport](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration8_user_testrapport.PNG)
