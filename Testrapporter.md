@@ -42,6 +42,9 @@ Testas i flera enheter och webbläsare. Krav som testas är 2.01 - 2.05. För me
 Genomgång av alla vyer i flera olika enheter och webbläsare. Krav som testas är främst de [icke funktionella kraven](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation#icke-funktionella-krav) i kravspecifikationen. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i följande issues.
 * [Expert-info popup väldigt smal i desktop](https://github.com/rn222cx/1DV411_Grupp3/issues/197)
 
+#### Användartester
+Under denna iteration har det även utförts tester med slutanvändare. Rapport från detta finns i externt [pdf-dokument.](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/Anv%C3%A4ndartest.pdf).
+
 ### Automatiska tester
 <pre>
 PHPUnit 4.8.22 by Sebastian Bergmann and contributors.
@@ -200,8 +203,8 @@ Testas i flera enheter och webbläsare. För mer detaljer se [dokument](https://
 
 ![Testrapport ljuduppspelning](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/iteration7_audioplayer_testrapport.PNG)
 
-#### Test av layout
-Genomgång av alla vyer i flera olika enheter och webbläsare. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i ett antal issues:
+#### Tester av icke funktionella krav
+Genomgång av alla vyer i flera olika enheter och webbläsare. Krav som testas är främst de [icke funktionella kraven](https://github.com/rn222cx/1DV411_Grupp3/wiki/Kravspecifikation#icke-funktionella-krav) i kravspecifikationen. För detaljer se [dokument](https://docs.google.com/spreadsheets/d/1dDWbZILeAmRntMPzCi-98c64xXvfXwfCxUklWVjcEzI/edit#gid=903271585). Testningen har resulterat i följande issues:
 
 * [Kommer inte åt logout i menyn på mobila enhter.](https://github.com/rn222cx/1DV411_Grupp3/issues/167)
 * [Expert-info hamnar fel om för mycket text. ](https://github.com/rn222cx/1DV411_Grupp3/issues/164)
