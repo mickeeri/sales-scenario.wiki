@@ -6,7 +6,7 @@ Iteration 7 har till stor del ägnats åt testning och att ta hand om buggar och
 Då kunden varit bortrest denna vecka har vi endast haft kontakt mail-ledes. Leverans har skett ändå med hjälp av en film. 
 
 ## Hur gick den sista veckan/reflektion
-Iteration 8 har genomförts och därmed är projektet avslutat. Vi har fixat lite små-buggar i början på iterationen. Sedan har vi fått kundens slutgodkännande samt publicerat applikationen på kundens server. Slutrapporten och teknisk dokumentation till kunden har också skrivits.    
+Iteration 8 har genomförts och därmed är projektet avslutat. Vi har fixat lite småbuggar i början av iterationen. Sedan har vi fått kundens slutgiltiga godkännande samt publicerat applikationen på kundens server. Slutrapporten och teknisk dokumentation till kunden har också skrivits.    
 
 ## Vad är målen för denna iteration
 Denna iteration har vi planerat fler timmar än normalt då vi vill säkerställa att vi blir klara i tid med projektet. Vi har timmar sparade från tidigare iterationer som vi nu tänker utnyttja.
