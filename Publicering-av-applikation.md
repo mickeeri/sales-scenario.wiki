@@ -62,3 +62,8 @@ Masterbranchen med uppdateringar från dagen överförd. Databasen uppdaterad. I
 ##2016-03-15 (Frida)
 
 Flertalet små uppdateringar av enskilda filer samt hela Masterbranchen med uppdateringar från dagen överförd. Inga felmeddelanden på servern.
+
+
+##2016-03-17 (Erik och Frida)
+
+Applikation är publicerad på kundens server med en tom databas. Alla manuella tester har gåtts igenom utan problem.
