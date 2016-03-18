@@ -43,7 +43,7 @@ Genomgång av alla vyer i flera olika enheter och webbläsare. Krav som testas �
 * [Expert-info popup väldigt smal i desktop](https://github.com/rn222cx/1DV411_Grupp3/issues/197)
 
 #### Användartester
-Under denna iteration har det även utförts tester med slutanvändare. Rapport från detta finns i externt [pdf-dokument.](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/Anv%C3%A4ndartest.pdf).
+Under denna iteration har det även utförts tester med slutanvändare. Rapport från detta finns i externt [pdf-dokument](https://github.com/rn222cx/1DV411_Grupp3/blob/master/docs/test_reports/Anv%C3%A4ndartest.pdf).
 
 ### Automatiska tester
 <pre>
