@@ -34,7 +34,7 @@ Vi har idag 16/3 2016 begärt om kundmöte för signering av slutleverans.
 5. Roy säger att vi nu leverarar med endast en administratör, men att man i db kan lägga till fler om så önskas. Kunden säger att detta är helt i linje med beställning. Det behövs bara en tills vidare.
 6. Roy visar CRUD-funktionaliteten gällande Tags för kunden. Kunder säger att detta är perfekt. Mycket bra.
 7. Tittar snabbt på podcast i adminpanelen.
-8. Vi frågar Stefan om han är beredd att signera och godkänna leveransen. Vilket han gör omgående.
+8. Vi frågar kunden om han är beredd att signera och godkänna leveransen. Vilket han gör omgående.
 9. Vi tackar kunden för att vi fått vara delaktiga i arbetet med Sales Scenarios nya plattformsoberoende applikation.
 10. Kunden säger att han tycker att vi jobbat professionellt, och att vi ska hälsa detta till gruppen. 
 
