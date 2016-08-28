@@ -1,6 +1,6 @@
 ##Iterationsplaner
 
-[Iteration 6](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-6)
+[Iteration 6](https://github.com/mickeeri/sales-scenario/wiki/Iteration-6)
 
 [Iteration 7](https://github.com/rn222cx/1DV411_Grupp3/wiki/Iteration-7)
 
